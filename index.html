@@ -1578,7 +1578,7 @@ function mInitEarth(v){
   ME={R,S,C,pins,st,dirty:true,wrap,cv,v,goal,anim:{from:{...st},to:{...st,...goal},t0:performance.now(),dur:2400}};
   ME.fly=(to,dur=1200)=>{ME.anim={from:{...st},to:{...st,...to},t0:performance.now(),dur};ME.dirty=true};
   const ease=t=>t<.5?4*t*t*t:1-((-2*t+2)**3)/2;
-  const size=()=>{const w=wrap.clientWidth,h=wrap.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();ME.dirty=true};
+  const size=()=>{if(!ME||ME.cv!==cv||!document.body.contains(cv))return;const w=wrap.clientWidth,h=wrap.clientHeight;if(!w||!h)return;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();ME.dirty=true};
   new ResizeObserver(size).observe(wrap);size();
   const lab=$('#melabels');
   lab.innerHTML=pins.map(p=>`<button type="button" class="el" data-mid="${esc(p.id)}">${esc((q=>q.name.replace(/, .*/,'')+(q.zoom?` (see ${MVIEWS[q.zoom].name} map)`:''))(MB.places.find(x=>x.id===p.id)))}</button>`).join('')+tl.map(t=>`<span class="et">${esc(t.n)}</span>`).join('');
@@ -2432,7 +2432,7 @@ function initEarth(){
   const fly=(to,dur=1200)=>{E.anim={from:{...st},to:{...st,...to},t0:performance.now(),dur};E.dirty=true};
   E.fly=fly;
   const ease=t=>t<.5?4*t*t*t:1-((-2*t+2)**3)/2;
-  const size=()=>{const w=wrap.clientWidth,h=wrap.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();E.dirty=true};
+  const size=()=>{if(!E||E.cv!==cv||!document.body.contains(cv))return;const w=wrap.clientWidth,h=wrap.clientHeight;if(!w||!h)return;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();E.dirty=true};
   new ResizeObserver(size).observe(wrap);size();
   const lab=$('#elabels');
   lab.innerHTML=pins.map(p=>`<button type="button" class="el" data-id="${esc(p.id)}">${esc(p.id==='away0'?'To Portsmouth prison →':(F.places.find(x=>x.id===p.id).name.replace(' (County Asylum)','')))}</button>`).join('')+towns.map(t=>`<span class="et">${esc(t.n)}</span>`).join('');
