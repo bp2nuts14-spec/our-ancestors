@@ -1740,7 +1740,9 @@ function closeIntro(){iPlaying=false;clearInterval(iTick);try{if(iAud){iAud.paus
 const SHARE_URL=()=>location.origin+location.pathname.replace(/index\.html$/,'');
 const isApp=()=>{try{return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}catch(e){return false}};
 const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-let instEvt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEvt=e});
+let instEvt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEvt=e;
+  /* if the steps are already showing, swap in the one-tap Install button */
+  const d=document.getElementById('appdlg');if(d&&d.open&&d.dataset.guide)setTimeout(()=>showGuide(d.dataset.guide,d.dataset.auto==='1'),0)});
 window.addEventListener('appinstalled',()=>{instEvt=null;toast('Our Ancestors is on your home screen now');if(location.hash==='#home'||!location.hash)route()});
 const IC={share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',add:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>',easy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 19 9 5l5 14M6 14h6M15 19l3-8 3 8M16 17h4"/></svg>'};
 function easyOn(){return document.documentElement.classList.contains('easy')}
@@ -1749,7 +1751,7 @@ function appBar(){return `<section class="appbar"><div class="wrap"><span class=
   <button type="button" class="abtn p" data-app="share">${IC.share}Share this app</button>
   ${isApp()?'':`<button type="button" class="abtn" data-app="install">${IC.add}Add to home screen</button>`}
   <button type="button" class="abtn" data-app="easy" aria-pressed="${easyOn()}">${IC.easy}Easy mode: ${easyOn()?'on':'off'}</button></div></section>`}
-function appDlg(html,own){const d=$('#appdlg');try{d.close()}catch(e){}d.innerHTML=`<div class="in">${html}${own?'':`<div class="row"><button type="button" class="abtn" data-app="close">Close</button></div>`}</div>`;try{d.showModal()}catch(e){d.setAttribute('open','')}}
+function appDlg(html,own){const d=$('#appdlg');try{d.close()}catch(e){}d.dataset.guide='';d.innerHTML=`<div class="in">${html}${own?'':`<div class="row"><button type="button" class="abtn" data-app="close">Close</button></div>`}</div>`;try{d.showModal()}catch(e){d.setAttribute('open','')}}
 function toast(t,ms=3500){const el=$('#apptoast');if(!el)return;el.textContent=t;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>el.hidden=true,ms)}
 function shareApp(){const url=SHARE_URL(),text="Our Ancestors: our family history, all in one app. Tap the link to open it, then pick your name.",msg=text+"\n"+url;
   const sms=isIOS()?'sms:&body=':'sms:?body=';
@@ -1779,6 +1781,10 @@ const PIC={
  iosChrome(){return this.frame(`<rect x="52" y="16" width="176" height="24" fill="#ececec"/><rect x="60" y="21" width="130" height="14" rx="7" fill="#fff"/>${this.share(208,28)}${this.ring(208,28)}`,true)},
  andTop(){return this.frame(`<rect x="52" y="16" width="176" height="24" fill="#ececec"/><rect x="60" y="21" width="140" height="14" rx="7" fill="#fff"/><text x="214" y="34" font-size="18" font-weight="700" fill="#333">&#8942;</text>${this.ring(216,28)}`,true)},
  andMenu(){return this.frame(`<rect x="52" y="16" width="176" height="24" fill="#ececec"/><rect x="110" y="22" width="114" height="110" rx="6" fill="#fff" stroke="#bbb"/><text x="120" y="42" font-family="Figtree,sans-serif" font-size="10" fill="#555">New tab</text><text x="120" y="60" font-family="Figtree,sans-serif" font-size="10" fill="#555">Bookmarks</text><text x="120" y="78" font-family="Figtree,sans-serif" font-size="10" fill="#555">Share…</text><rect x="114" y="88" width="106" height="22" rx="5" fill="#fff3d6" stroke="#e8453c" stroke-width="2"/><text x="119" y="103" font-family="Figtree,sans-serif" font-size="9.5" font-weight="700" fill="#111">Add to Home screen</text>`,true)},
+ samTop(){return this.frame(`<rect x="52" y="16" width="176" height="24" fill="#ececec"/><rect x="60" y="21" width="138" height="14" rx="7" fill="#fff"/><text x="66" y="31" font-family="Figtree,sans-serif" font-size="8" fill="#777">bp2nuts14-spec.github.io</text><g transform="translate(204,19)" fill="none" stroke="#5b4bd6" stroke-width="1.8" stroke-linecap="round"><rect x="1" y="3" width="14" height="11" rx="2"/><path d="M8 0v8M5 5l3 3 3-3"/></g>${this.ring(212,28)}`,true)},
+ samMenu(){const it=(x,y,t,hl)=>`<g><rect x="${x}" y="${y}" width="52" height="34" rx="6" fill="${hl?'#fff3d6':'#fff'}" stroke="${hl?'#e8453c':'#ddd'}" stroke-width="${hl?2:1}"/><text x="${x+26}" y="${y+21}" text-anchor="middle" font-family="Figtree,sans-serif" font-size="7.5" font-weight="${hl?700:400}" fill="#222">${t}</text></g>`;
+   return this.frame(`<rect x="52" y="52" width="176" height="86" fill="#f7f7f7"/>${it(58,58,'Bookmarks')}${it(114,58,'Downloads')}${it(170,58,'History')}${it(58,98,'Add page to',1)}${it(114,98,'Share')}${it(170,98,'Settings')}`)},
+ samAdd(){return this.frame(`<rect x="52" y="52" width="176" height="86" fill="#fff" stroke="#ddd"/><text x="64" y="72" font-family="Figtree,sans-serif" font-size="10" fill="#555">Bookmarks</text><text x="64" y="92" font-family="Figtree,sans-serif" font-size="10" fill="#555">Quick access</text><rect x="58" y="102" width="164" height="22" rx="6" fill="#fff3d6" stroke="#e8453c" stroke-width="2"/><text x="66" y="117" font-family="Figtree,sans-serif" font-size="10.5" font-weight="700" fill="#111">Home screen</text>`)},
  samsung(){return this.frame(`<rect x="52" y="104" width="176" height="34" fill="#ececec"/><text x="66" y="126" font-size="16" fill="#555">&#8249;</text><text x="92" y="126" font-size="16" fill="#bbb">&#8250;</text><text x="118" y="126" font-size="14" fill="#555">&#8962;</text><text x="150" y="126" font-size="14" fill="#555">&#9734;</text><text x="200" y="127" font-size="17" font-weight="700" fill="#333">&#9776;</text>${this.ring(206,121)}`)},
  computer(){return `<svg viewBox="0 0 280 120" class="ipic" aria-hidden="true"><rect x="10" y="8" width="260" height="104" rx="8" fill="#f4f1ea" stroke="#333" stroke-width="3"/><rect x="18" y="16" width="244" height="22" rx="5" fill="#fff" stroke="#ccc"/><text x="28" y="31" font-family="Figtree,sans-serif" font-size="10" fill="#777">bp2nuts14-spec.github.io/our-ancestors</text><g transform="translate(234,19)" fill="none" stroke="#333" stroke-width="1.8"><rect x="1" y="2" width="14" height="11" rx="2"/><path d="M8 5v5M5.5 7.5H10.5"/></g>${this.ring(242,27)}<text x="140" y="80" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#1d3157">Our Ancestors</text></svg>`}
 };
@@ -1804,15 +1810,16 @@ const GUIDES={
    STEP(1,`Tap the <b>Share</b> button ${SHI()} (in some browsers it's inside the ${K('&#9776;')} or ${K('&bull;&bull;&bull;')} menu).`),
    STEP(2,`Tap ${K('Add to Home Screen')}, then ${K('Add')}. Done!`,PIC.iosShareSheet()),
    STEP(3,`Can't find it? Open the link in <b>Safari</b> and follow the iPhone steps.`)]},
- android:{name:'Android (Pixel, Samsung, Motorola…) in Chrome',steps:()=>[
+ android:{name:'Android in Chrome (Samsung, Pixel, Motorola…)',steps:()=>[
    STEP(1,`Make sure you're in <b>Chrome</b>. If the link opened inside WhatsApp, tap ${K('&#8942;')} then <b>Open in Chrome</b> (or <b>Open in browser</b>) first.`),
    STEP(2,`Tap the three dots ${K('&#8942;')} at the top right.`,PIC.andTop()),
    STEP(3,`Tap ${K('Add to Home screen')} or ${K('Install app')}.`,PIC.andMenu()),
    STEP(4,`Tap ${K('Install')} (or ${K('Add')}). Done! The icon is on your home screen.`)]},
- samsung:{name:'Samsung Internet browser',steps:()=>[
-   STEP(1,`Tap the menu button ${K('&#9776;')} at the <b>bottom right</b>.`,PIC.samsung()),
-   STEP(2,`Tap ${K('Add page to')} (or ${K('Add to')}).`),
-   STEP(3,`Tap ${K('Home screen')}, then ${K('Add')}. Done!`)]},
+ samsung:{name:'Samsung phone: the purple "Internet" app',steps:()=>[
+   STEP(1,`<b>Quickest way:</b> look at the web address bar at the top. If you see this little icon (an arrow going into a box), tap it, then tap ${K('Add')} or ${K('Install')}. Done! If you can't see it, carry on to step 2.`,PIC.samTop()),
+   STEP(2,`Scroll the page <b>up a tiny bit</b> so the bar at the bottom of the screen appears. Tap the menu button ${K('&#9776;')} (three lines) at the <b>bottom right</b>.`,PIC.samsung()),
+   STEP(3,`Tap ${K('+ Add page to')}. (On some phones swipe the menu left to find it.)`,PIC.samMenu()),
+   STEP(4,`Tap ${K('Home screen')}, then tap ${K('Add')}. Done! The Our Ancestors icon is on your home screen.`,PIC.samAdd())]},
  firefox:{name:'Firefox on Android',steps:()=>[
    STEP(1,`Tap the three dots ${K('&#8942;')}.`,PIC.andTop()),
    STEP(2,`Tap ${K('Add app to Home screen')} or ${K('Install')}.`),
@@ -1830,20 +1837,20 @@ const GUIDES={
    STEP(2,`On a <b>Mac with Safari</b>: click <b>File</b>, then <b>Add to Dock</b>.`),
    STEP(3,`No install button? Just bookmark the page instead.`)]}
 };
-const GORDER=['iphone','ipad','android','samsung','ios-chrome','firefox','edge','computer'];
+const GORDER=['iphone','samsung','android','ipad','ios-chrome','firefox','edge','computer'];
 function guideHtml(kind,auto){const g=GUIDES[kind]||GUIDES.android;
   const head=`<div style="display:flex;gap:14px;align-items:center;margin:0 0 12px"><img src="icons/icon-192.png" alt="" style="width:60px;height:60px;border-radius:14px;flex:none"><div><h2 style="margin:0">Get the app</h2><div class="small">Put Our Ancestors on your home screen, like any other app</div></div></div>`;
   const one=instEvt&&!/^(iphone|ipad|ios-|inapp)/.test(kind)?`<p>Just tap the button, then tap <b>Install</b>.</p><div class="row" style="flex-direction:column;align-items:stretch;margin-bottom:14px"><button type="button" class="abtn p" style="justify-content:center;min-height:60px;font-size:20px" data-app="install">Install Our Ancestors</button></div><p class="small" style="margin:0 0 6px">Button not working? Follow these steps instead:</p>`:'';
   return `${head}<div class="glbl">${auto?'Steps for this phone: ':'Steps for: '}<b>${esc(g.name)}</b></div>${one}<ol class="isteps">${g.steps().join('')}</ol>
-   <details class="gother"><summary>Different phone or browser? Tap here</summary><div class="gbtns">${GORDER.filter(k=>k!==kind).map(k=>`<button type="button" class="abtn" data-guide="${k}">${esc(GUIDES[k].name)}</button>`).join('')}</div></details>
+   <details class="gother"><summary>Different phone or browser? Tap here</summary><p class="small" style="margin:0 12px 10px">Not sure which browser opened the link? On Samsung phones, a <b>purple planet</b> icon means Samsung "Internet". A <b>red, yellow and green circle</b> means Chrome.</p><div class="gbtns">${GORDER.filter(k=>k!==kind).map(k=>`<button type="button" class="abtn" data-guide="${k}">${esc(GUIDES[k].name)}</button>`).join('')}</div></details>
    <div class="row"><button type="button" class="abtn" data-app="close">${auto?'Not now':'Close'}</button></div>`}
-function showGuide(kind,auto){appDlg(guideHtml(kind,auto),true);const d=$('#appdlg');if(d)d.scrollTop=0}
+function showGuide(kind,auto){appDlg(guideHtml(kind,auto),true);const d=$('#appdlg');if(d){d.scrollTop=0;d.dataset.guide=kind;d.dataset.auto=auto?'1':''}}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-guide]');if(g){showGuide(g.dataset.guide,false)}});
 /* pops up by itself when the app is opened in a browser (not yet on the home screen) */
 function offerInstall(force){if(isApp())return;let last=0;try{last=+localStorage.getItem('instAsk')||0}catch(e){}
   if(!force&&Date.now()-last<2*86400000)return;try{localStorage.setItem('instAsk',String(Date.now()))}catch(e){}
   const k=devKind();if(k==='computer'&&!instEvt)return;
-  if(/^(android|samsung|edge)$/.test(k)&&!instEvt){let n=0;const t=setInterval(()=>{if(instEvt||++n>12){clearInterval(t);showGuide(k,true)}},250)}else showGuide(k,true)}
+  if(/^(android|samsung|edge)$/.test(k)&&!instEvt){let n=0;const t=setInterval(()=>{if(instEvt||++n>20){clearInterval(t);showGuide(k,true)}},250)}else showGuide(k,true)}
 function installHelp(){
   if(instEvt){const e=instEvt;instEvt=null;try{$('#appdlg').close()}catch(x){}e.prompt();e.userChoice.then(c=>{if(c&&c.outcome==='accepted')toast('Adding Our Ancestors to your home screen…')}).catch(()=>{});return}
   showGuide(devKind(),false)}
