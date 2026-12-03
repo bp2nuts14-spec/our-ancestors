@@ -1,0 +1,5976 @@
+{
+ "updated": "3 December 2026",
+ "sides": [
+  {
+   "id": "dads-dad",
+   "label": "Paul's birth father's family",
+   "status": "Not started yet. This is the family of Paul's birth father (Kenneth Mahoney is his stepdad)",
+   "started": false
+  },
+  {
+   "id": "dads-mum",
+   "label": "The Pitmans",
+   "surname": "Vera's family",
+   "status": "9 generations back from Paul, to a wedding in 1737",
+   "started": true
+  },
+  {
+   "id": "mums-dad",
+   "label": "The Bournes",
+   "status": "The Bourne Book: 5 chapters, back to about 1800",
+   "started": true,
+   "surname": "Terence's family"
+  },
+  {
+   "id": "mums-mum",
+   "label": "The Jameses",
+   "status": "Just started, with lots of family photos",
+   "started": true,
+   "surname": "Shirley's family"
+  }
+ ],
+ "couples": [
+  {
+   "id": "thomas-mary-anne",
+   "chapter": 1,
+   "side": "dads-mum",
+   "gen": "Paul's 4x great-grandparents",
+   "span": "1796 to 1873",
+   "home": "Winterborne Stickland",
+   "line": "Farm workers in a chalk-downs village. Eight children, all baptised in Stickland.",
+   "him": {
+    "name": "Thomas Pitman",
+    "short": "Thomas",
+    "born": "about 1800",
+    "bornAt": "Winterborne Stickland",
+    "died": "1873, aged 75",
+    "diedAt": "Blandford district",
+    "work": "Farm labourer",
+    "parents": "Mother: Martha Pitman (father not named)"
+   },
+   "her": {
+    "name": "Mary Anne Riggs",
+    "short": "Mary Anne",
+    "born": "1796 (baptised 7 Aug)",
+    "bornAt": "Alton Pancras",
+    "died": "1870, aged 74",
+    "diedAt": "Blandford district; buried at Winterborne Stickland",
+    "work": "Farm labourer, still in the fields in her sixties",
+    "parents": "Andrew and Ann Riggs"
+   },
+   "married": "8 October 1821, Winterborne Stickland",
+   "children": "Joseph, Henry, William, Elisha, Ann, Jane, Aaron, Hannah",
+   "next": "Elisha"
+  },
+  {
+   "id": "elisha-louisa",
+   "chapter": 2,
+   "side": "dads-mum",
+   "gen": "Paul's 3x great-grandparents",
+   "span": "1827 to 1912",
+   "home": "White Cliff Mill Street, Blandford",
+   "line": "A rabbit dealer often in trouble with the police, and a button maker who raised eight children.",
+   "him": {
+    "name": "Elisha Pitman",
+    "short": "Elisha",
+    "born": "1827 (baptised 26 Aug)",
+    "bornAt": "Winterborne Stickland",
+    "died": "28 December 1887, aged 60",
+    "diedAt": "Blandford",
+    "work": "Labourer, shopkeeper, rabbit dealer and poulterer",
+    "photo": "elisha-1876",
+    "parents": "Thomas and Mary Anne Pitman"
+   },
+   "her": {
+    "name": "Louisa Cox",
+    "short": "Louisa",
+    "born": "1828 (baptised 14 Sep)",
+    "bornAt": "Winterborne Stickland",
+    "died": "early 1912, aged 84",
+    "diedAt": "Dorchester district, where the County Asylum stood",
+    "work": "Button maker",
+    "parents": "Richard and Elizabeth Cox"
+   },
+   "married": "11 August 1851, Winterborne Stickland",
+   "children": "Andrew, Emma Jane, Ann, Alfred (Fred), Rose, James, Frank, Sidney",
+   "next": "Andrew"
+  },
+  {
+   "id": "andrew-martha",
+   "chapter": 3,
+   "side": "dads-mum",
+   "gen": "Paul's 2x great-grandparents",
+   "span": "1848 to 1906",
+   "home": "Salisbury Street, Blandford",
+   "line": "A short marriage in the back streets of Blandford. Andrew died at 28, before his youngest son was born.",
+   "him": {
+    "name": "Andrew Pitman",
+    "short": "Andrew",
+    "born": "autumn 1851 (baptised Christmas Day)",
+    "bornAt": "Winterborne Stickland",
+    "died": "30 March 1880, aged 28",
+    "diedAt": "Blandford",
+    "work": "Labourer and rabbit dealer",
+    "parents": "Elisha and Louisa Pitman"
+   },
+   "her": {
+    "name": "Martha Butt",
+    "short": "Martha",
+    "born": "early 1848 (baptised 2 Feb)",
+    "bornAt": "Blandford Forum",
+    "died": "spring 1906, aged 57",
+    "diedAt": "Blandford",
+    "work": "Farm labourer, later a charwoman",
+    "parents": "George and Eliza Butt"
+   },
+   "married": "early 1872, Blandford district",
+   "children": "Louisa, William Charles, Ann Eliza, Andrew James",
+   "next": "Andrew James"
+  },
+  {
+   "id": "andrew-james-beatrice",
+   "chapter": 4,
+   "side": "dads-mum",
+   "gen": "Paul's great-grandparents",
+   "span": "1880 to 1946",
+   "home": "Broad Oak, Sturminster Newton",
+   "line": "A bricklayer who volunteered in 1914 and went missing at Gallipoli. Beatrice raised the family as \"Wife now Widow\".",
+   "him": {
+    "name": "Andrew James Pitman",
+    "short": "Andrew James",
+    "born": "late 1880",
+    "bornAt": "Blandford",
+    "died": "21 August 1915, aged 34",
+    "diedAt": "Gallipoli (Helles Memorial)",
+    "work": "Bricklayer, then Lance-Corporal 12581, 5th Dorsets",
+    "photo": "andrew-james-1915",
+    "parents": "Andrew and Martha Pitman"
+   },
+   "her": {
+    "name": "Beatrice Louise Short",
+    "short": "Beatrice",
+    "born": "summer 1881",
+    "bornAt": "Hinton St Mary",
+    "died": "summer 1946, aged 65",
+    "diedAt": "Sturminster district; buried at Sturminster Newton",
+    "work": "Domestic servant, then home duties",
+    "parents": "William Short and Mary Jane Newman"
+   },
+   "married": "Christmas Day 1902, Sturminster Newton",
+   "children": "May Louisa, Philip, Andrew Leonard, Harold, Lilian Mary, Percy",
+   "next": "Andrew Leonard"
+  },
+  {
+   "id": "leonard-elsie",
+   "chapter": 5,
+   "side": "dads-mum",
+   "gen": "Paul's grandparents (Vera's mum and dad)",
+   "span": "1906 to 1976",
+   "home": "Dairy House, Trent",
+   "line": "A dairy family. Leonard managed a dairy and died of TB at 40. Elsie kept the Pitman name for 29 more years.",
+   "him": {
+    "name": "Andrew Leonard Pitman",
+    "short": "Leonard",
+    "born": "28 Oct or 28 Nov 1906",
+    "bornAt": "Blandford",
+    "died": "15 July 1947, aged 40",
+    "diedAt": "Salisbury infirmary",
+    "work": "Dairy manager, then journeyman dairyman",
+    "photo": "leonard",
+    "parents": "Andrew James and Beatrice Pitman"
+   },
+   "her": {
+    "name": "Elsie May Legg (Collins)",
+    "short": "Elsie",
+    "born": "7 July 1908",
+    "bornAt": "Bradford Abbas",
+    "died": "January 1976, aged 67",
+    "diedAt": "Yeovil district",
+    "work": "Dairy help",
+    "photo": "elsie",
+    "parents": "Mother: Florence Beatrice Legg (later Short). Father not named in any record. Grandparents: Ann Emily Davis and John Legg"
+   },
+   "married": "spring 1928 (28 May), Beaminster district",
+   "children": "Roy, Sheila and others, including Vera",
+   "next": "Vera",
+   "branch": "elsies-family"
+  }
+ ],
+ "places": [
+  {
+   "id": "yeovil",
+   "name": "Yeovil, Somerset",
+   "lat": 50.942,
+   "lon": -2.633,
+   "couples": [],
+   "today": [
+    "vera",
+    "kenneth",
+    "paul",
+    "nicky",
+    "vanessa",
+    "kenny",
+    "shirrelle",
+    "jamie",
+    "bradley",
+    "thomas-we",
+    "daniel-we",
+    "emily-we",
+    "maddison",
+    "ernie",
+    "jasper",
+    "elizabeth-rose"
+   ],
+   "note": "Home today. Vera and Kenneth, Paul and Nicky, their children and grandchildren all live here. Trent, where Vera's mum and dad ran the Dairy House in 1939, is only 3 miles away, and Bradford Abbas, where her mum Elsie was born, is 4."
+  },
+  {
+   "id": "stickland",
+   "name": "Winterborne Stickland",
+   "lat": 50.8875,
+   "lon": -2.2265,
+   "couples": [
+    "thomas-mary-anne",
+    "elisha-louisa",
+    "andrew-martha"
+   ],
+   "note": "The home village. Thomas and Mary Anne married here in 1821 and raised eight children in West Street. Elisha and Louisa grew up under one roof here and married here in 1851."
+  },
+  {
+   "id": "alton",
+   "name": "Alton Pancras",
+   "lat": 50.8115,
+   "lon": -2.4525,
+   "couples": [
+    "thomas-mary-anne"
+   ],
+   "note": "Mary Anne Riggs was baptised here on 7 August 1796."
+  },
+  {
+   "id": "blandford",
+   "name": "Blandford Forum",
+   "lat": 50.8566,
+   "lon": -2.1636,
+   "couples": [
+    "elisha-louisa",
+    "andrew-martha",
+    "andrew-james-beatrice"
+   ],
+   "note": "White Cliff Mill Street was the Pitman home for 40 years. Martha grew up in Salisbury Street and the workhouse. Andrew James was born here in 1880."
+  },
+  {
+   "id": "hilton",
+   "name": "Hilton",
+   "lat": 50.8235,
+   "lon": -2.3195,
+   "couples": [
+    "elisha-louisa"
+   ],
+   "note": "In 1865 a policeman stopped Elisha on the road from Hilton with fourteen rabbits."
+  },
+  {
+   "id": "turnworth",
+   "name": "Turnworth",
+   "lat": 50.8805,
+   "lon": -2.2505,
+   "couples": [
+    "elisha-louisa"
+   ],
+   "note": "The stolen fowls of 1872 came from here."
+  },
+  {
+   "id": "charminster",
+   "name": "Charminster (County Asylum)",
+   "lat": 50.73,
+   "lon": -2.461,
+   "couples": [
+    "elisha-louisa"
+   ],
+   "note": "Louisa was admitted to the Dorset County Asylum in 1907, aged 79, and was still there in 1911. Her death in 1912 was registered in the Dorchester district, where the asylum stood."
+  },
+  {
+   "id": "dorchester",
+   "name": "Dorchester",
+   "lat": 50.7155,
+   "lon": -2.437,
+   "couples": [
+    "elisha-louisa",
+    "andrew-james-beatrice",
+    "elsies-family"
+   ],
+   "note": "Elisha was tried at the Dorset Assizes here in 1872 and 1874. Andrew James did his first Army duty here in 1914. Ann Emily married John Legg (1885) and Robert Collins (1889) in this registration district."
+  },
+  {
+   "id": "sturminster",
+   "name": "Sturminster Newton",
+   "lat": 50.9265,
+   "lon": -2.305,
+   "couples": [
+    "andrew-james-beatrice",
+    "leonard-elsie",
+    "elsies-family"
+   ],
+   "note": "Andrew James and Beatrice married here on Christmas Day 1902. Leonard lived with his Short grandparents at Glue Hill in 1921, and Florence married Walter Short here in 1930. Beatrice, Leonard and Elsie are buried in the cemetery."
+  },
+  {
+   "id": "hinton",
+   "name": "Hinton St Mary",
+   "lat": 50.9425,
+   "lon": -2.3085,
+   "couples": [
+    "andrew-james-beatrice"
+   ],
+   "note": "Beatrice's birthplace. The family lived here in 1911, and Lilian Mary was born here."
+  },
+  {
+   "id": "bradford-abbas",
+   "name": "Bradford Abbas",
+   "lat": 50.942,
+   "lon": -2.5875,
+   "couples": [
+    "leonard-elsie",
+    "elsies-family"
+   ],
+   "note": "Elsie was born here in 1908. The Collins family lived at North Street in 1911 and Manor Farm in 1921."
+  },
+  {
+   "id": "trent",
+   "name": "Trent",
+   "lat": 50.97,
+   "lon": -2.574,
+   "couples": [
+    "leonard-elsie"
+   ],
+   "note": "In 1939 Leonard managed the Dairy House here, with Elsie and her aunt Elizabeth as dairy help."
+  },
+  {
+   "id": "beaminster",
+   "name": "Beaminster",
+   "lat": 50.809,
+   "lon": -2.74,
+   "couples": [
+    "leonard-elsie"
+   ],
+   "note": "Leonard and Elsie's marriage was registered in the Beaminster district in 1928."
+  },
+  {
+   "id": "downton",
+   "name": "Downton, Wiltshire",
+   "lat": 50.9935,
+   "lon": -1.747,
+   "couples": [
+    "leonard-elsie"
+   ],
+   "note": "By 1947 the family lived at 1 Pembroke Terrace, Downton."
+  },
+  {
+   "id": "salisbury",
+   "name": "Salisbury",
+   "lat": 51.069,
+   "lon": -1.795,
+   "couples": [
+    "leonard-elsie"
+   ],
+   "note": "Leonard died in the infirmary here on 15 July 1947."
+  },
+  {
+   "id": "piddletrenthide",
+   "name": "Piddletrenthide",
+   "lat": 50.7985,
+   "lon": -2.4275,
+   "couples": [
+    "elsies-family"
+   ],
+   "note": "Ann Emily Davis was baptised here on 14 June 1859 and grew up here."
+  },
+  {
+   "id": "martinstown",
+   "name": "Winterborne St Martin",
+   "lat": 50.712,
+   "lon": -2.504,
+   "couples": [
+    "elsies-family"
+   ],
+   "note": "In 1881 Ann Davis, 21, a domestic servant, was visiting the house where a Robert Davis, almost certainly her father, worked as a groom."
+  },
+  {
+   "id": "chebbard",
+   "name": "Chebbard, Dewlish",
+   "lat": 50.793,
+   "lon": -2.338,
+   "couples": [
+    "elsies-family"
+   ],
+   "note": "Florence Legg was born here in 1887. The Collins family lived at Cheselbourne and Dewlish nearby in 1891 and 1901."
+  },
+  {
+   "id": "upwey",
+   "name": "Upwey",
+   "lat": 50.664,
+   "lon": -2.473,
+   "couples": [
+    "elsies-family"
+   ],
+   "note": "Robert Collins, Elsie's step-grandfather, was born here in about 1867."
+  }
+ ],
+ "away": [
+  {
+   "name": "Portsmouth convict prison",
+   "dir": "east",
+   "couples": [
+    "elisha-louisa"
+   ],
+   "note": "Elisha was prisoner A1103 here, and was photographed here on 7 June 1876. Earlier research says he was held at Pentonville and Brixton in London first."
+  },
+  {
+   "name": "Gallipoli, Turkey",
+   "dir": "far",
+   "couples": [
+    "andrew-james-beatrice"
+   ],
+   "note": "The 5th Dorsets landed at Suvla Bay on 6 August 1915. Andrew James went missing on 21 August. His name is on the Helles Memorial."
+  }
+ ],
+ "events": [
+  {
+   "y": 1737,
+   "d": "13 Apr 1737",
+   "t": "Joshua Hathaway marries Hannah French at Shapwick",
+   "c": "earlier",
+   "p": [
+    "joshua-hathaway",
+    "hannah-french"
+   ],
+   "new": true
+  },
+  {
+   "y": 1737,
+   "d": "24 Apr 1737",
+   "t": "Robert Pitman marries Mary Jones at Spetisbury",
+   "c": "earlier",
+   "p": [
+    "robert-pitman",
+    "mary-jones"
+   ],
+   "new": true
+  },
+  {
+   "y": 1740,
+   "d": "Jan 1740",
+   "t": "Melchisedec Pitman baptised at Charlton Marshall",
+   "c": "earlier",
+   "p": [
+    "melchisedec-pitman",
+    "robert-pitman",
+    "mary-jones"
+   ],
+   "new": true
+  },
+  {
+   "y": 1758,
+   "d": "10 Mar 1758",
+   "t": "Ann Hathaway baptised at Shapwick",
+   "c": "earlier",
+   "p": [
+    "ann-hathaway"
+   ],
+   "new": true
+  },
+  {
+   "y": 1762,
+   "d": "2 Jul 1762",
+   "t": "Melchizedek Pitman marries Jane Ellis at Winterborne Stickland",
+   "c": "earlier",
+   "p": [
+    "melchisedec-pitman",
+    "jane-ellis"
+   ],
+   "new": true
+  },
+  {
+   "y": 1771,
+   "d": "28 Sep 1771",
+   "t": "Martha Pitman born at Winterborne Stickland",
+   "c": "earlier",
+   "p": [
+    "martha-pitman",
+    "melchisedec-pitman",
+    "jane-ellis"
+   ],
+   "new": true
+  },
+  {
+   "y": 1780,
+   "d": "6 Jul 1780",
+   "t": "Andrew Riggs marries Ann Hathaway at Shapwick",
+   "c": "earlier",
+   "p": [
+    "andrew-riggs",
+    "ann-hathaway"
+   ],
+   "new": true
+  },
+  {
+   "y": 1796,
+   "d": "7 Aug 1796",
+   "t": "Mary Anne Riggs baptised at Alton Pancras",
+   "c": "thomas-mary-anne",
+   "p": [
+    "mary-anne"
+   ]
+  },
+  {
+   "y": 1800,
+   "d": "1800",
+   "t": "Thomas Pitman baptised at Winterborne Stickland",
+   "c": "thomas-mary-anne",
+   "p": [
+    "thomas"
+   ]
+  },
+  {
+   "y": 1812,
+   "d": "21 Apr 1812",
+   "t": "Richard Cox marries Elizabeth Eyres at Okeford Fitzpaine",
+   "c": "earlier",
+   "p": [
+    "richard-cox",
+    "elizabeth-eyres"
+   ],
+   "new": true
+  },
+  {
+   "y": 1821,
+   "d": "8 Oct 1821",
+   "t": "Thomas and Mary Anne marry in Stickland. He signs with a cross",
+   "c": "thomas-mary-anne",
+   "p": [
+    "mary-anne",
+    "thomas"
+   ]
+  },
+  {
+   "y": 1826,
+   "d": "Jul 1826",
+   "t": "George Butt marries Elizabeth Kail at Blandford Forum",
+   "c": "earlier",
+   "p": [
+    "george-butt",
+    "eliza-kail"
+   ],
+   "new": true
+  },
+  {
+   "y": 1826,
+   "d": "27 Sep 1826",
+   "t": "Robert Davis baptised at Piddletrenthide",
+   "c": "earlier",
+   "p": [
+    "robert-davis"
+   ],
+   "new": true
+  },
+  {
+   "y": 1827,
+   "d": "26 Aug 1827",
+   "t": "Elisha baptised, the fourth of eight children",
+   "c": "elisha-louisa",
+   "p": [
+    "elisha",
+    "mary-anne",
+    "thomas"
+   ]
+  },
+  {
+   "y": 1828,
+   "d": "14 Sep 1828",
+   "t": "Louisa Cox baptised in the same church",
+   "c": "elisha-louisa",
+   "p": [
+    "louisa"
+   ]
+  },
+  {
+   "y": 1834,
+   "d": "1834",
+   "t": "New Poor Law: workhouses for families who cannot get by",
+   "w": true,
+   "p": []
+  },
+  {
+   "y": 1837,
+   "d": "1837",
+   "t": "Victoria becomes queen",
+   "w": true,
+   "p": []
+  },
+  {
+   "y": 1841,
+   "d": "6 Jun 1841",
+   "t": "First full census. Pitmans and Coxes under one roof in West Street",
+   "c": "thomas-mary-anne",
+   "p": [
+    "thomas",
+    "mary-anne"
+   ]
+  },
+  {
+   "y": 1848,
+   "d": "2 Feb 1848",
+   "t": "Martha Butt baptised at Blandford",
+   "c": "andrew-martha",
+   "p": [
+    "martha"
+   ]
+  },
+  {
+   "y": 1851,
+   "d": "1851",
+   "t": "Dorset hand-made button trade collapses",
+   "w": true,
+   "p": []
+  },
+  {
+   "y": 1851,
+   "d": "Mar 1851",
+   "t": "Martha, aged 3, in Blandford workhouse with her mother",
+   "c": "andrew-martha",
+   "p": [
+    "martha"
+   ]
+  },
+  {
+   "y": 1851,
+   "d": "11 Aug 1851",
+   "t": "Elisha and Louisa marry in Stickland",
+   "c": "elisha-louisa",
+   "p": [
+    "elisha",
+    "louisa"
+   ]
+  },
+  {
+   "y": 1851,
+   "d": "25 Dec 1851",
+   "t": "Andrew baptised on Christmas Day",
+   "c": "andrew-martha",
+   "p": [
+    "andrew",
+    "elisha",
+    "louisa"
+   ]
+  },
+  {
+   "y": 1857,
+   "d": "27 Sep 1857",
+   "t": "Mary Jane Newman baptised at Hinton St Mary",
+   "c": "earlier",
+   "p": [
+    "mary-jane-newman"
+   ],
+   "new": true
+  },
+  {
+   "y": 1859,
+   "d": "14 Jun 1859",
+   "t": "Ann Emily Davis baptised at Piddletrenthide",
+   "c": "elsies-family",
+   "p": [
+    "ann-emily"
+   ]
+  },
+  {
+   "y": 1861,
+   "d": "1861",
+   "t": "Family now in White Cliff Mill Street, Blandford",
+   "c": "elisha-louisa",
+   "p": [
+    "elisha",
+    "louisa"
+   ]
+  },
+  {
+   "y": 1865,
+   "d": "26 Jan 1865",
+   "t": "Elisha fined over fourteen rabbits",
+   "c": "elisha-louisa",
+   "p": [
+    "elisha"
+   ]
+  },
+  {
+   "y": 1870,
+   "d": "Sep 1870",
+   "t": "Mary Anne buried at Stickland, aged 74",
+   "c": "thomas-mary-anne",
+   "p": [
+    "mary-anne"
+   ]
+  },
+  {
+   "y": 1871,
+   "d": "7 Nov 1871",
+   "t": "Pheasants found under the eggs. Case dismissed",
+   "c": "elisha-louisa",
+   "p": [
+    "andrew",
+    "elisha"
+   ]
+  },
+  {
+   "y": 1872,
+   "d": "Mar 1872",
+   "t": "Elisha gets six months' hard labour over stolen fowls",
+   "c": "elisha-louisa",
+   "p": [
+    "elisha"
+   ]
+  },
+  {
+   "y": 1872,
+   "d": "early 1872",
+   "t": "Andrew marries Martha Butt",
+   "c": "andrew-martha",
+   "p": [
+    "andrew",
+    "martha"
+   ]
+  },
+  {
+   "y": 1873,
+   "d": "5 Apr 1873",
+   "t": "The fight in \"Bedlam\". Andrew fined",
+   "c": "andrew-martha",
+   "p": [
+    "andrew"
+   ]
+  },
+  {
+   "y": 1873,
+   "d": "1873",
+   "t": "Thomas dies, aged 75",
+   "c": "thomas-mary-anne",
+   "p": [
+    "thomas"
+   ]
+  },
+  {
+   "y": 1874,
+   "d": "5 Mar 1874",
+   "t": "The barley sack: Elisha gets seven years",
+   "c": "elisha-louisa",
+   "p": [
+    "elisha"
+   ]
+  },
+  {
+   "y": 1876,
+   "d": "7 Jun 1876",
+   "t": "Elisha photographed at Portsmouth prison",
+   "c": "elisha-louisa",
+   "p": [
+    "elisha"
+   ]
+  },
+  {
+   "y": 1879,
+   "d": "Sep 1879",
+   "t": "Elisha released on licence",
+   "c": "elisha-louisa",
+   "p": [
+    "elisha"
+   ]
+  },
+  {
+   "y": 1880,
+   "d": "30 Mar 1880",
+   "t": "Andrew dies at 28. Martha is pregnant",
+   "c": "andrew-martha",
+   "p": [
+    "andrew",
+    "martha"
+   ]
+  },
+  {
+   "y": 1880,
+   "d": "Nov 1880",
+   "t": "Andrew James born, months after his father died",
+   "c": "andrew-james-beatrice",
+   "p": [
+    "andrew-james",
+    "martha"
+   ]
+  },
+  {
+   "y": 1881,
+   "d": "summer 1881",
+   "t": "Beatrice Louise Short born",
+   "c": "andrew-james-beatrice",
+   "p": [
+    "beatrice"
+   ]
+  },
+  {
+   "y": 1881,
+   "d": "Apr 1881",
+   "t": "Ann Davis, 21, a servant at Winterborne St Martin",
+   "c": "elsies-family",
+   "p": [
+    "ann-emily"
+   ]
+  },
+  {
+   "y": 1885,
+   "d": "late 1885",
+   "t": "Ann Emily Davis marries John Legg",
+   "c": "elsies-family",
+   "p": [
+    "ann-emily",
+    "john-legg"
+   ]
+  },
+  {
+   "y": 1887,
+   "d": "28 Dec 1887",
+   "t": "Elisha dies in Blandford, aged 60",
+   "c": "elisha-louisa",
+   "p": [
+    "elisha"
+   ]
+  },
+  {
+   "y": 1887,
+   "d": "1887",
+   "t": "Florence Beatrice Legg born at Chebbard, Dewlish",
+   "c": "elsies-family",
+   "p": [
+    "florence"
+   ]
+  },
+  {
+   "y": 1889,
+   "d": "30 Jun 1889",
+   "t": "Martha marries William Mantell",
+   "c": "andrew-martha",
+   "p": [
+    "martha"
+   ]
+  },
+  {
+   "y": 1889,
+   "d": "early 1889",
+   "t": "Ann Emily Legg marries Robert Collins",
+   "c": "elsies-family",
+   "p": [
+    "ann-emily",
+    "robert-collins"
+   ]
+  },
+  {
+   "y": 1896,
+   "d": "27 Oct 1896",
+   "t": "Andrew James's brother Charles joins the Dorsetshire Regiment (likely him)",
+   "c": "andrew-martha",
+   "p": [
+    "charles-pitman-1876"
+   ]
+  },
+  {
+   "y": 1902,
+   "d": "25 Dec 1902",
+   "t": "Andrew James and Beatrice marry on Christmas Day",
+   "c": "andrew-james-beatrice",
+   "p": [
+    "andrew-james",
+    "beatrice"
+   ]
+  },
+  {
+   "y": 1906,
+   "d": "spring 1906",
+   "t": "Martha dies, aged 57",
+   "c": "andrew-martha",
+   "p": [
+    "martha"
+   ]
+  },
+  {
+   "y": 1906,
+   "d": "late 1906",
+   "t": "Andrew Leonard born in Blandford",
+   "c": "leonard-elsie",
+   "p": [
+    "andrew-james",
+    "beatrice",
+    "leonard"
+   ]
+  },
+  {
+   "y": 1907,
+   "d": "Jun 1907",
+   "t": "Louisa admitted to the County Asylum, aged 79",
+   "c": "elisha-louisa",
+   "p": [
+    "louisa"
+   ]
+  },
+  {
+   "y": 1908,
+   "d": "7 Jul 1908",
+   "t": "Elsie May born at Bradford Abbas",
+   "c": "leonard-elsie",
+   "p": [
+    "elsie",
+    "florence"
+   ]
+  },
+  {
+   "y": 1911,
+   "d": "Apr 1911",
+   "t": "Leonard, 4, staying with his Short grandparents",
+   "c": "leonard-elsie",
+   "p": [
+    "beatrice",
+    "leonard"
+   ]
+  },
+  {
+   "y": 1912,
+   "d": "early 1912",
+   "t": "Louisa dies, aged 84",
+   "c": "elisha-louisa",
+   "p": [
+    "louisa"
+   ]
+  },
+  {
+   "y": 1914,
+   "d": "4 Aug 1914",
+   "t": "Britain goes to war with Germany",
+   "w": true,
+   "p": []
+  },
+  {
+   "y": 1914,
+   "d": "7 Dec 1914",
+   "t": "Andrew James volunteers at Sturminster Newton",
+   "c": "andrew-james-beatrice",
+   "p": [
+    "andrew-james"
+   ]
+  },
+  {
+   "y": 1915,
+   "d": "21 Aug 1915",
+   "t": "Andrew James wounded and missing at Gallipoli",
+   "c": "andrew-james-beatrice",
+   "p": [
+    "andrew-james"
+   ]
+  },
+  {
+   "y": 1917,
+   "d": "8 Dec 1917",
+   "t": "Lilian Mary dies, aged 6",
+   "c": "andrew-james-beatrice",
+   "p": [
+    "andrew-james",
+    "beatrice"
+   ]
+  },
+  {
+   "y": 1918,
+   "d": "Nov 1918",
+   "t": "First World War ends",
+   "w": true,
+   "p": []
+  },
+  {
+   "y": 1921,
+   "d": "Jun 1921",
+   "t": "Beatrice signs \"Wife now Widow\"",
+   "c": "andrew-james-beatrice",
+   "p": [
+    "beatrice"
+   ]
+  },
+  {
+   "y": 1921,
+   "d": "Jun 1921",
+   "t": "Leonard, 14, at Glue Hill with his grandparents and uncle Walter",
+   "c": "leonard-elsie",
+   "p": [
+    "beatrice",
+    "leonard"
+   ]
+  },
+  {
+   "y": 1928,
+   "d": "spring 1928",
+   "t": "Leonard and Elsie marry",
+   "c": "leonard-elsie",
+   "p": [
+    "elsie",
+    "leonard"
+   ]
+  },
+  {
+   "y": 1930,
+   "d": "23 Aug 1930",
+   "t": "Florence Legg marries Walter Short, Leonard's uncle",
+   "c": "elsies-family",
+   "p": [
+    "elsie",
+    "florence",
+    "leonard"
+   ]
+  },
+  {
+   "y": 1939,
+   "d": "Sep 1939",
+   "t": "Second World War begins",
+   "w": true,
+   "p": []
+  },
+  {
+   "y": 1939,
+   "d": "29 Sep 1939",
+   "t": "Dairy House, Trent, in the 1939 Register",
+   "c": "leonard-elsie",
+   "p": [
+    "leonard",
+    "elsie"
+   ]
+  },
+  {
+   "y": 1939,
+   "d": "Sep 1939",
+   "t": "Walter and Florence Short at 96 Glue Hill",
+   "c": "elsies-family",
+   "p": [
+    "florence"
+   ]
+  },
+  {
+   "y": 1940,
+   "d": "28 Sep 1940",
+   "t": "Leonard advertises for a new dairy job at Trent: \"Leaving through sale\"",
+   "c": "leonard-elsie",
+   "p": [
+    "leonard"
+   ]
+  },
+  {
+   "y": 1946,
+   "d": "summer 1946",
+   "t": "Beatrice dies, aged 65",
+   "c": "andrew-james-beatrice",
+   "p": [
+    "beatrice"
+   ]
+  },
+  {
+   "y": 1947,
+   "d": "15 Jul 1947",
+   "t": "Leonard dies of TB in Salisbury, aged 40",
+   "c": "leonard-elsie",
+   "p": [
+    "leonard"
+   ]
+  },
+  {
+   "y": 1948,
+   "d": "Jul 1948",
+   "t": "The NHS begins",
+   "w": true,
+   "p": []
+  },
+  {
+   "y": 1976,
+   "d": "Jan 1976",
+   "t": "Elsie dies, aged 67",
+   "c": "leonard-elsie",
+   "p": [
+    "elsie"
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "id": "elsies-family",
+   "chapter": 6,
+   "side": "dads-mum",
+   "gen": "Elsie's mum and grandparents",
+   "span": "1859 to 1961",
+   "home": "Chebbard, Dewlish and Bradford Abbas",
+   "line": "Elsie's mother Florence Legg, her grandparents Ann Emily Davis and John Legg, and the cowman Robert Collins who raised them all.",
+   "title": "Florence Legg, Ann Emily Davis and John Legg",
+   "people": [
+    {
+     "name": "Florence Beatrice Legg",
+     "short": "Florence",
+     "role": "Elsie's mother (Paul's great-grandmother)",
+     "born": "early 1887 (birth registered Jan to Mar 1887; other records disagree)",
+     "bornAt": "Chebbard, Dewlish",
+     "died": "probably early 1961, aged 73 (not yet checked)",
+     "diedAt": "Chard district, Somerset",
+     "work": "At home and in the dairy",
+     "parents": "John Legg and Ann Emily Davis",
+     "extra": "Married Walter Short, Beatrice Short's brother, on 23 August 1930"
+    },
+    {
+     "name": "Ann Emily Davis",
+     "short": "Ann Emily",
+     "role": "Elsie's grandmother (Paul's 2x great-grandmother)",
+     "born": "1859 (baptised 14 Jun)",
+     "bornAt": "Piddletrenthide",
+     "died": "not yet confirmed",
+     "diedAt": "",
+     "work": "Domestic servant, later helped in the dairy",
+     "parents": "Robert and Edith Davis",
+     "extra": "Married John Legg in 1885, then Robert Collins in 1889"
+    },
+    {
+     "name": "John Legg",
+     "short": "John",
+     "role": "Elsie's grandfather (Paul's 2x great-grandfather)",
+     "born": "not known",
+     "bornAt": "",
+     "died": "not known (possibly 1888)",
+     "diedAt": "Dorchester district?",
+     "work": "Not known",
+     "parents": "Not known",
+     "extra": "Married Anne Davis late in 1885. Named as Florence's father in 1930"
+    },
+    {
+     "name": "Robert Collins",
+     "short": "Robert",
+     "role": "Elsie's step-grandfather",
+     "born": "about 1867",
+     "bornAt": "Upwey",
+     "died": "possibly early 1928 (not yet checked)",
+     "diedAt": "Sturminster district?",
+     "work": "Farm labourer, cowman, head cowman",
+     "parents": "Not yet researched",
+     "extra": "Married Ann Emily in 1889. Not the Robert James Collins who died in 1909"
+    }
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "thomas",
+   "name": "Thomas Pitman",
+   "short": "Thomas",
+   "rel": "Paul's 4x great-grandfather",
+   "group": "thomas-mary-anne",
+   "chapter": 1,
+   "born": "about 1800",
+   "bornAt": "Winterborne Stickland",
+   "died": "1873, aged 75",
+   "diedAt": "Blandford district",
+   "work": "Farm labourer",
+   "parentsText": "Mother: Martha Pitman (father not named)",
+   "by": 1800,
+   "dy": 1873,
+   "age": 75,
+   "face": null,
+   "married": "8 October 1821, Winterborne Stickland",
+   "parents": [],
+   "spouse": [
+    "mary-anne"
+   ],
+   "child": "elisha",
+   "gen": 1,
+   "keys": [
+    "Thomas Pitman",
+    "Thomas"
+   ],
+   "chapters": [
+    1
+   ],
+   "photos": [
+    "census-1841-stickland"
+   ],
+   "bio": "A farm labourer who signed his wedding entry with a cross, and the father of eight children in West Street, Winterborne Stickland.",
+   "match": [
+    "Thomas Pitman",
+    "Thomas and Mary"
+   ],
+   "parentsKin": [
+    "martha-pitman"
+   ],
+   "parentsOther": "father not named"
+  },
+  {
+   "id": "mary-anne",
+   "name": "Mary Anne Riggs",
+   "short": "Mary Anne",
+   "rel": "Paul's 4x great-grandmother",
+   "group": "thomas-mary-anne",
+   "chapter": 1,
+   "born": "1796 (baptised 7 Aug)",
+   "bornAt": "Alton Pancras",
+   "died": "1870, aged 74",
+   "diedAt": "Blandford district; buried at Winterborne Stickland",
+   "work": "Farm labourer, still in the fields in her sixties",
+   "parentsText": "Andrew and Ann Riggs",
+   "by": 1796,
+   "dy": 1870,
+   "age": 74,
+   "face": null,
+   "married": "8 October 1821, Winterborne Stickland",
+   "parents": [],
+   "spouse": [
+    "thomas"
+   ],
+   "child": "elisha",
+   "gen": 1,
+   "keys": [
+    "Mary Anne Riggs",
+    "Mary Anne",
+    "Mary Ann"
+   ],
+   "chapters": [
+    1
+   ],
+   "photos": [
+    "census-1841-stickland"
+   ],
+   "bio": "Born at Alton Pancras, she married Thomas in 1821 and was still working in the fields in her sixties.",
+   "match": [
+    "Mary Anne Riggs",
+    "Mary Anne",
+    "Mary Ann Pitman"
+   ],
+   "parentsKin": [
+    "andrew-riggs",
+    "ann-hathaway"
+   ]
+  },
+  {
+   "id": "elisha",
+   "name": "Elisha Pitman",
+   "short": "Elisha",
+   "rel": "Paul's 3x great-grandfather",
+   "group": "elisha-louisa",
+   "chapter": 2,
+   "born": "1827 (baptised 26 Aug)",
+   "bornAt": "Winterborne Stickland",
+   "died": "28 December 1887, aged 60",
+   "diedAt": "Blandford",
+   "work": "Labourer, shopkeeper, rabbit dealer and poulterer",
+   "parentsText": "Thomas and Mary Anne Pitman",
+   "by": 1827,
+   "dy": 1887,
+   "age": 60,
+   "face": "face-elisha",
+   "married": "11 August 1851, Winterborne Stickland",
+   "parents": [
+    "thomas",
+    "mary-anne"
+   ],
+   "spouse": [
+    "louisa"
+   ],
+   "child": "andrew",
+   "gen": 2,
+   "keys": [
+    "Elisha Pitman",
+    "Elisha"
+   ],
+   "chapters": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "photos": [
+    "elisha-1876",
+    "portsmouth-register-1879",
+    "elisha-death-1887",
+    "census-1841-stickland"
+   ],
+   "bio": "A rabbit dealer and poulterer who was often in trouble with the police, and spent more than five years in convict prisons over a sack of stolen barley.",
+   "match": [
+    "Elisha"
+   ]
+  },
+  {
+   "id": "louisa",
+   "name": "Louisa Cox",
+   "short": "Louisa",
+   "rel": "Paul's 3x great-grandmother",
+   "group": "elisha-louisa",
+   "chapter": 2,
+   "born": "1828 (baptised 14 Sep)",
+   "bornAt": "Winterborne Stickland",
+   "died": "early 1912, aged 84",
+   "diedAt": "Dorchester district, where the County Asylum stood",
+   "work": "Button maker",
+   "parentsText": "Richard and Elizabeth Cox",
+   "by": 1828,
+   "dy": 1912,
+   "age": 84,
+   "face": null,
+   "married": "11 August 1851, Winterborne Stickland",
+   "parents": [],
+   "spouse": [
+    "elisha"
+   ],
+   "child": "andrew",
+   "gen": 2,
+   "keys": [
+    "Louisa Cox",
+    "Louisa"
+   ],
+   "chapters": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "photos": [
+    "census-1841-stickland",
+    "elisha-death-1887"
+   ],
+   "bio": "A button maker from Stickland who raised eight children and kept the family going while Elisha was in prison.",
+   "match": [
+    "Louisa Cox",
+    "Elisha and Louisa"
+   ],
+   "parentsKin": [
+    "richard-cox",
+    "elizabeth-eyres"
+   ]
+  },
+  {
+   "id": "andrew",
+   "name": "Andrew Pitman",
+   "short": "Andrew",
+   "rel": "Paul's 2x great-grandfather",
+   "group": "andrew-martha",
+   "chapter": 3,
+   "born": "autumn 1851 (baptised Christmas Day)",
+   "bornAt": "Winterborne Stickland",
+   "died": "30 March 1880, aged 28",
+   "diedAt": "Blandford",
+   "work": "Labourer and rabbit dealer",
+   "parentsText": "Elisha and Louisa Pitman",
+   "by": 1851,
+   "dy": 1880,
+   "age": 28,
+   "face": null,
+   "married": "early 1872, Blandford district",
+   "parents": [
+    "elisha",
+    "louisa"
+   ],
+   "spouse": [
+    "martha"
+   ],
+   "child": "andrew-james",
+   "gen": 3,
+   "keys": [
+    "Andrew Pitman"
+   ],
+   "chapters": [
+    3,
+    4,
+    5
+   ],
+   "photos": [],
+   "bio": "A labourer who worked in his father's rabbit trade and died at 28, months before his son was born.",
+   "match": [
+    "his son Andrew",
+    "eldest son Andrew",
+    "his father Andrew",
+    "father as Andrew Pitman",
+    "Andrew Pitman and Martha"
+   ]
+  },
+  {
+   "id": "martha",
+   "name": "Martha Butt",
+   "short": "Martha",
+   "rel": "Paul's 2x great-grandmother",
+   "group": "andrew-martha",
+   "chapter": 3,
+   "born": "early 1848 (baptised 2 Feb)",
+   "bornAt": "Blandford Forum",
+   "died": "spring 1906, aged 57",
+   "diedAt": "Blandford",
+   "work": "Farm labourer, later a charwoman",
+   "parentsText": "George and Eliza Butt",
+   "by": 1848,
+   "dy": 1906,
+   "age": 57,
+   "face": null,
+   "married": "early 1872, Blandford district",
+   "parents": [],
+   "spouse": [
+    "andrew"
+   ],
+   "child": "andrew-james",
+   "gen": 3,
+   "keys": [
+    "Martha Butt",
+    "Martha"
+   ],
+   "chapters": [
+    3
+   ],
+   "photos": [
+    "census-1881-martha"
+   ],
+   "bio": "Spent part of her childhood in the Blandford workhouse, was widowed at 32 with three children and a fourth on the way, and married again in 1889.",
+   "match": [
+    "Martha Butt",
+    "mother Martha",
+    "Martha Mantle"
+   ],
+   "parentsKin": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  {
+   "id": "andrew-james",
+   "name": "Andrew James Pitman",
+   "short": "Andrew James",
+   "rel": "Paul's great-grandfather",
+   "group": "andrew-james-beatrice",
+   "chapter": 4,
+   "born": "late 1880",
+   "bornAt": "Blandford",
+   "died": "21 August 1915, aged 34",
+   "diedAt": "Gallipoli (Helles Memorial)",
+   "work": "Bricklayer, then Lance-Corporal 12581, 5th Dorsets",
+   "parentsText": "Andrew and Martha Pitman",
+   "by": 1880,
+   "dy": 1915,
+   "age": 34,
+   "face": "face-andrew",
+   "married": "Christmas Day 1902, Sturminster Newton",
+   "parents": [
+    "andrew",
+    "martha"
+   ],
+   "spouse": [
+    "beatrice"
+   ],
+   "child": "leonard",
+   "gen": 4,
+   "keys": [
+    "Andrew James Pitman",
+    "Andrew James",
+    "A. J. Pitman"
+   ],
+   "chapters": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "photos": [
+    "census-1881-martha",
+    "descriptive-report-1914",
+    "attestation-1914",
+    "andrew-james-1915",
+    "andrew-james-uniform",
+    "beatrice-wife-now-widow-1921",
+    "grave-lilian"
+   ],
+   "bio": "A six-foot bricklayer who volunteered in 1914 and went missing at Gallipoli in August 1915.",
+   "match": [
+    "Andrew James",
+    "A. J. Pitman"
+   ]
+  },
+  {
+   "id": "beatrice",
+   "name": "Beatrice Louise Short",
+   "short": "Beatrice",
+   "rel": "Paul's great-grandmother",
+   "group": "andrew-james-beatrice",
+   "chapter": 4,
+   "born": "summer 1881",
+   "bornAt": "Hinton St Mary",
+   "died": "summer 1946, aged 65",
+   "diedAt": "Sturminster district; buried at Sturminster Newton",
+   "work": "Domestic servant, then home duties",
+   "parentsText": "William Short and Mary Jane Newman",
+   "by": 1881,
+   "dy": 1946,
+   "age": 65,
+   "face": null,
+   "married": "Christmas Day 1902, Sturminster Newton",
+   "parents": [],
+   "spouse": [
+    "andrew-james"
+   ],
+   "child": "leonard",
+   "gen": 4,
+   "keys": [
+    "Beatrice Louise Short",
+    "Beatrice"
+   ],
+   "chapters": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "photos": [
+    "descriptive-report-1914",
+    "beatrice-wife-now-widow-1921",
+    "grave-lilian",
+    "grave-beatrice"
+   ],
+   "bio": "A domestic servant from Hinton St Mary who was left a widow with five children when Andrew James was killed.",
+   "match": [
+    "Beatrice"
+   ],
+   "parentsKin": [
+    "william-short",
+    "mary-jane-newman"
+   ]
+  },
+  {
+   "id": "leonard",
+   "name": "Andrew Leonard Pitman",
+   "short": "Leonard",
+   "rel": "Paul's grandfather (Vera's dad)",
+   "group": "leonard-elsie",
+   "chapter": 5,
+   "born": "28 Oct or 28 Nov 1906",
+   "bornAt": "Blandford",
+   "died": "15 July 1947, aged 40",
+   "diedAt": "Salisbury infirmary",
+   "work": "Dairy manager, then journeyman dairyman",
+   "parentsText": "Andrew James and Beatrice Pitman",
+   "by": 1906,
+   "dy": 1947,
+   "age": 40,
+   "face": "face-leonard",
+   "married": "spring 1928 (28 May), Beaminster district",
+   "parents": [
+    "andrew-james",
+    "beatrice"
+   ],
+   "spouse": [
+    "elsie"
+   ],
+   "child": null,
+   "gen": 5,
+   "keys": [
+    "Andrew Leonard Pitman",
+    "Leonard Pitman",
+    "Leonard"
+   ],
+   "childOther": "Vera Lucy Pitman, born 1945, and her brother and sisters Roy, Sheila and Patricia",
+   "chapters": [
+    5,
+    6
+   ],
+   "photos": [
+    "descriptive-report-1914",
+    "leonard",
+    "grave-leonard-elsie",
+    "census-1911-short-leonard",
+    "census-1921-glue-hill",
+    "leonard-advert-1940"
+   ],
+   "bio": "Lost his father at eight, was living with his Short grandparents by the age of 14, became a dairy manager, and died of TB at 40.",
+   "match": [
+    "Leonard"
+   ]
+  },
+  {
+   "id": "elsie",
+   "name": "Elsie May Legg (Collins)",
+   "short": "Elsie",
+   "rel": "Paul's grandmother (Vera's mum)",
+   "group": "leonard-elsie",
+   "chapter": 5,
+   "born": "7 July 1908",
+   "bornAt": "Bradford Abbas",
+   "died": "January 1976, aged 67",
+   "diedAt": "Yeovil district",
+   "work": "Dairy help",
+   "parentsText": "Mother: Florence Beatrice Legg (later Short). Father not named in any record. Grandparents: Ann Emily Davis and John Legg",
+   "by": 1908,
+   "dy": 1976,
+   "age": 67,
+   "face": "face-elsie",
+   "married": "spring 1928 (28 May), Beaminster district",
+   "parents": [
+    "florence"
+   ],
+   "spouse": [
+    "leonard"
+   ],
+   "child": null,
+   "gen": 5,
+   "keys": [
+    "Elsie May",
+    "Elsie"
+   ],
+   "parentsOther": "father not named in any record",
+   "childOther": "Vera Lucy Pitman, born 1945, and her brother and sisters Roy, Sheila and Patricia",
+   "chapters": [
+    4,
+    5,
+    6
+   ],
+   "photos": [
+    "census-1921-elsie",
+    "elsie",
+    "grave-leonard-elsie",
+    "census-1911-bradford-abbas"
+   ],
+   "bio": "Born a Legg, brought up in her grandmother's Collins dairy family, and a Pitman for 48 years.",
+   "match": [
+    "Elsie"
+   ]
+  },
+  {
+   "id": "florence",
+   "name": "Florence Beatrice Legg",
+   "short": "Florence",
+   "rel": "Paul's great-grandmother (Elsie's mum)",
+   "group": "elsies-family",
+   "chapter": 6,
+   "born": "early 1887 (birth registered Jan to Mar 1887; other records disagree)",
+   "bornAt": "Chebbard, Dewlish",
+   "died": "probably early 1961, aged 73 (not yet checked)",
+   "diedAt": "Chard district, Somerset",
+   "work": "At home and in the dairy",
+   "parentsText": "John Legg and Ann Emily Davis",
+   "by": 1887,
+   "dy": 1961,
+   "age": 73,
+   "face": null,
+   "note": "Married Walter Short, Beatrice Short's brother, on 23 August 1930",
+   "parents": [
+    "john-legg",
+    "ann-emily"
+   ],
+   "spouse": [],
+   "child": "elsie",
+   "gen": 4,
+   "uncertainDeath": true,
+   "keys": [
+    "Florence Beatrice Legg",
+    "Florence"
+   ],
+   "spouseOther": "Walter Short (married 1930), Beatrice Short's brother",
+   "chapters": [
+    6
+   ],
+   "photos": [
+    "census-1921-elsie",
+    "census-1891-cheselbourne",
+    "census-1911-bradford-abbas",
+    "register-1939-glue-hill"
+   ],
+   "bio": "Elsie's mother. She lived with her mother and stepfather into her thirties, then married Walter Short, Leonard's uncle, in 1930.",
+   "match": [
+    "Florence"
+   ]
+  },
+  {
+   "id": "ann-emily",
+   "name": "Ann Emily Davis",
+   "short": "Ann Emily",
+   "rel": "Paul's 2x great-grandmother (Elsie's gran)",
+   "group": "elsies-family",
+   "chapter": 6,
+   "born": "1859 (baptised 14 Jun)",
+   "bornAt": "Piddletrenthide",
+   "died": "not yet confirmed",
+   "diedAt": "",
+   "work": "Domestic servant, later helped in the dairy",
+   "parentsText": "Robert and Edith Davis",
+   "by": 1859,
+   "dy": null,
+   "age": null,
+   "face": null,
+   "note": "Married John Legg in 1885, then Robert Collins in 1889",
+   "parents": [],
+   "spouse": [
+    "john-legg",
+    "robert-collins"
+   ],
+   "child": "florence",
+   "gen": 3,
+   "keys": [
+    "Ann Emily Davis",
+    "Ann Emily"
+   ],
+   "chapters": [
+    5,
+    6
+   ],
+   "photos": [
+    "census-1921-elsie",
+    "census-1891-cheselbourne",
+    "census-1911-bradford-abbas"
+   ],
+   "bio": "A servant girl from Piddletrenthide who married twice and later helped in the dairies where her second husband was a cowman.",
+   "match": [
+    "Ann Emily"
+   ],
+   "parentsKin": [
+    "robert-davis",
+    "edith-davis"
+   ]
+  },
+  {
+   "id": "john-legg",
+   "name": "John Legg",
+   "short": "John",
+   "rel": "Paul's 2x great-grandfather (Elsie's grandad)",
+   "group": "elsies-family",
+   "chapter": 6,
+   "born": "not known",
+   "bornAt": "",
+   "died": "not known (possibly 1888)",
+   "diedAt": "Dorchester district?",
+   "work": "Not known",
+   "parentsText": "Not known",
+   "by": null,
+   "dy": null,
+   "age": null,
+   "face": null,
+   "note": "Married Anne Davis late in 1885. Named as Florence's father in 1930",
+   "parents": [],
+   "spouse": [
+    "ann-emily"
+   ],
+   "child": "florence",
+   "gen": 3,
+   "keys": [
+    "John Legg"
+   ],
+   "parentsOther": "not yet known",
+   "chapters": [
+    5,
+    6
+   ],
+   "photos": [],
+   "bio": "Florence's father. He married Ann Davis in 1885, and almost nothing else is known about him yet.",
+   "match": [
+    "John Legg"
+   ]
+  },
+  {
+   "id": "robert-collins",
+   "name": "Robert Collins",
+   "short": "Robert",
+   "rel": "Elsie's step-grandfather (not a blood relative)",
+   "group": "elsies-family",
+   "chapter": 6,
+   "born": "about 1867",
+   "bornAt": "Upwey",
+   "died": "possibly early 1928 (not yet checked)",
+   "diedAt": "Sturminster district?",
+   "work": "Farm labourer, cowman, head cowman",
+   "parentsText": "Not yet researched",
+   "by": 1867,
+   "dy": null,
+   "age": null,
+   "face": null,
+   "note": "Married Ann Emily in 1889. Not the Robert James Collins who died in 1909",
+   "parents": [],
+   "spouse": [
+    "ann-emily"
+   ],
+   "child": null,
+   "gen": 3,
+   "step": true,
+   "keys": [
+    "Robert Collins"
+   ],
+   "parentsOther": "not yet researched",
+   "childOther": "Florence was his stepdaughter; he and Ann Emily had eight children of their own",
+   "chapters": [
+    5,
+    6
+   ],
+   "photos": [
+    "census-1921-elsie",
+    "census-1891-cheselbourne",
+    "census-1911-bradford-abbas"
+   ],
+   "bio": "A cowman from Upwey who married Ann Emily in 1889 and brought up Florence and Elsie in his household.",
+   "match": [
+    "Robert Collins"
+   ]
+  }
+ ],
+ "photoPeople": {
+  "elisha-1876": [
+   "elisha"
+  ],
+  "portsmouth-register-1879": [
+   "elisha"
+  ],
+  "census-1841-stickland": [
+   "thomas",
+   "mary-anne",
+   "elisha",
+   "louisa"
+  ],
+  "census-1881-martha": [
+   "martha",
+   "andrew-james"
+  ],
+  "descriptive-report-1914": [
+   "andrew-james",
+   "beatrice",
+   "leonard"
+  ],
+  "attestation-1914": [
+   "andrew-james"
+  ],
+  "andrew-james-1915": [
+   "andrew-james"
+  ],
+  "beatrice-wife-now-widow-1921": [
+   "beatrice",
+   "andrew-james"
+  ],
+  "grave-lilian": [
+   "beatrice",
+   "andrew-james"
+  ],
+  "grave-beatrice": [
+   "beatrice"
+  ],
+  "census-1921-elsie": [
+   "elsie",
+   "florence",
+   "ann-emily",
+   "robert-collins"
+  ],
+  "leonard": [
+   "leonard"
+  ],
+  "elsie": [
+   "elsie"
+  ],
+  "grave-leonard-elsie": [
+   "leonard",
+   "elsie"
+  ],
+  "census-1911-short-leonard": [
+   "leonard"
+  ],
+  "census-1921-glue-hill": [
+   "leonard"
+  ],
+  "census-1891-cheselbourne": [
+   "florence",
+   "ann-emily",
+   "robert-collins"
+  ],
+  "census-1911-bradford-abbas": [
+   "ann-emily",
+   "robert-collins",
+   "florence",
+   "elsie"
+  ],
+  "register-1939-glue-hill": [
+   "florence"
+  ],
+  "andrew-james-uniform": [
+   "andrew-james"
+  ],
+  "elisha-death-1887": [
+   "elisha",
+   "louisa"
+  ],
+  "leonard-advert-1940": [
+   "leonard",
+   "elsie"
+  ],
+  "vera-kenneth-wedding-1": [
+   "elsie",
+   "vera"
+  ],
+  "vera-kenneth-wedding-2": [
+   "elsie",
+   "vera"
+  ],
+  "vera-kenneth-wedding-group": [
+   "elsie",
+   "vera"
+  ],
+  "album-wedding-group": [
+   "vera"
+  ],
+  "album-patricia": [
+   "patricia-pitman-1944"
+  ]
+ },
+ "siblings": {
+  "thomas": {
+   "note": "Thomas's mother Martha was born in 1771, so any brothers or sisters were born between about 1790 and 1815. The baptism indexes searched so far have very few Pitman entries for Stickland in those years.",
+   "src": "Henry Pitman's household, 1851 census; Stickland baptism index.",
+   "list": [
+    {
+     "n": "Elizabeth",
+     "b": "born about 1795",
+     "x": "possible sister",
+     "k": "elizabeth-pitman-c1795"
+    },
+    {
+     "n": "Charles",
+     "b": "baptised 1809, Winterborne Stickland",
+     "x": "possible brother",
+     "k": "charles-pitman-1809"
+    }
+   ]
+  },
+  "mary-anne": {
+   "note": "Mary Anne's parents, Andrew Riggs and Ann Hathaway, married at Shapwick in 1780. Three boys were baptised to an Andrew and Ann Riggs in the 1780s, at Blandford and Child Okeford. They are very likely her older brothers.",
+   "src": "Dorset baptism index; marriage at Shapwick, 6 July 1780.",
+   "list": [
+    {
+     "n": "Henry",
+     "b": "baptised 1783, Blandford Forum",
+     "x": "very likely brother",
+     "k": "henry-riggs-1783"
+    },
+    {
+     "n": "John",
+     "b": "baptised 1785, Blandford Forum",
+     "x": "very likely brother",
+     "k": "john-riggs-1785"
+    },
+    {
+     "n": "William",
+     "b": "baptised 1787, Child Okeford",
+     "x": "very likely brother",
+     "k": "william-riggs-1787"
+    }
+   ]
+  },
+  "elisha": {
+   "note": "Elisha was the fourth of eight children.",
+   "src": "Baptism registers of Winterborne Stickland and the 1841 census (Chapter 1).",
+   "list": [
+    {
+     "n": "Joseph",
+     "b": "baptised 1822, Winterborne Stickland",
+     "x": "",
+     "k": "joseph-pitman-1822"
+    },
+    {
+     "n": "Henry",
+     "b": "baptised 1824, Winterborne Stickland",
+     "x": "",
+     "k": "henry-pitman-1824"
+    },
+    {
+     "n": "William",
+     "b": "baptised 1826, Winterborne Stickland",
+     "x": "",
+     "k": "william-pitman-1826"
+    },
+    {
+     "n": "Ann Hathaway Riggs",
+     "b": "baptised 1829, Winterborne Stickland",
+     "x": "a witness at Elisha's wedding",
+     "k": "ann-pitman-1829"
+    },
+    {
+     "n": "Jane",
+     "b": "baptised 1831, Winterborne Stickland",
+     "x": "",
+     "k": "jane-pitman-1831"
+    },
+    {
+     "n": "Aaron",
+     "b": "baptised 1833, Winterborne Stickland",
+     "x": "",
+     "k": "aaron-pitman-1833"
+    },
+    {
+     "n": "Hannah",
+     "b": "baptised 1835, Winterborne Stickland",
+     "x": "died 1872, aged 37",
+     "k": "hannah-pitman-1835"
+    }
+   ]
+  },
+  "louisa": {
+   "note": "Louisa was the youngest of the four children of Richard and Elizabeth Cox found in the Stickland baptism register.",
+   "src": "Dorset baptism index (parents Richard and Elizabeth Cox) and the 1841 census.",
+   "list": [
+    {
+     "n": "Maria",
+     "b": "baptised 1816, Winterborne Stickland",
+     "x": "",
+     "k": "maria-cox-1816"
+    },
+    {
+     "n": "James",
+     "b": "baptised 1820, Winterborne Stickland",
+     "x": "",
+     "k": "james-cox-1820"
+    },
+    {
+     "n": "Charlotte",
+     "b": "baptised 1823, Winterborne Stickland",
+     "x": "at home with Louisa in 1841, written as \"Sharlet\"",
+     "k": "charlotte-cox-1823"
+    }
+   ]
+  },
+  "andrew": {
+   "note": "Andrew was the eldest of eight. Ernest Arthur (born 1881) was brought up as one of Elisha and Louisa's children, but was almost certainly their grandson.",
+   "src": "Baptism registers, birth index and censuses 1861 to 1881 (Chapter 2).",
+   "list": [
+    {
+     "n": "Emma Jane",
+     "b": "baptised 25 December 1853, Winterborne Stickland",
+     "x": "",
+     "k": "emma-jane-pitman-1853"
+    },
+    {
+     "n": "Ann (Annie)",
+     "b": "baptised 1 July 1856, Winterborne Stickland",
+     "x": "later Mrs Lane",
+     "k": "ann-pitman-1856"
+    },
+    {
+     "n": "Alfred (Fred)",
+     "b": "baptised December 1858, Winterborne Stickland",
+     "x": "a blacksmith in 1881",
+     "k": "fred-pitman-1858"
+    },
+    {
+     "n": "Rose",
+     "b": "baptised 25 December 1860, Winterborne Stickland",
+     "x": "",
+     "k": "rose-pitman-1860"
+    },
+    {
+     "n": "James",
+     "b": "born early 1863, Blandford",
+     "x": "",
+     "k": "james-pitman-1863"
+    },
+    {
+     "n": "Frank",
+     "b": "born about 1868, Blandford",
+     "x": "",
+     "k": "frank-pitman-1868"
+    },
+    {
+     "n": "Sidney",
+     "b": "born spring 1874, Blandford",
+     "x": "",
+     "k": "sidney-pitman-1874"
+    }
+   ]
+  },
+  "martha": {
+   "note": "Martha was the youngest. The baptisms of 1828 and 1831 name the mother as Elizabeth, the full form of Eliza, so they are very likely the same family.",
+   "src": "Dorset baptism index (parents George and Eliza Butt) and the 1851 and 1861 censuses.",
+   "list": [
+    {
+     "n": "Eliza",
+     "b": "baptised 1828, Blandford Forum",
+     "x": "mother written as Elizabeth",
+     "k": "eliza-butt-1828"
+    },
+    {
+     "n": "Jane",
+     "b": "baptised 1831, Blandford Forum",
+     "x": "mother written as Elizabeth",
+     "k": "jane-butt-1831"
+    },
+    {
+     "n": "Hannah",
+     "b": "born about 1833, Blandford",
+     "x": "from the 1861 census",
+     "k": "hannah-butt-c1833"
+    },
+    {
+     "n": "Sarah Jane",
+     "b": "baptised 1834, Blandford Forum",
+     "x": "",
+     "k": "sarah-jane-butt-1834"
+    },
+    {
+     "n": "Diana",
+     "b": "baptised 1835, Blandford",
+     "x": "",
+     "k": "diana-butt-1835"
+    },
+    {
+     "n": "Charles",
+     "b": "baptised 1838, Blandford Forum",
+     "x": "in the workhouse with Martha in 1851",
+     "k": "charles-butt-1838"
+    },
+    {
+     "n": "Jemima",
+     "b": "born about 1842, Blandford",
+     "x": "from the 1851 and 1861 censuses",
+     "k": "jemima-butt-c1842"
+    },
+    {
+     "n": "Mary",
+     "b": "born about 1844, Blandford",
+     "x": "twin of Emily",
+     "k": "mary-butt-c1844"
+    },
+    {
+     "n": "Emily",
+     "b": "born about 1844, Blandford",
+     "x": "twin of Mary; in the 1873 \"Bedlam\" fight",
+     "k": "emily-butt-c1844"
+    }
+   ]
+  },
+  "andrew-james": {
+   "note": "Andrew James was the youngest of four, born after his father died.",
+   "src": "Birth index and the 1881 and 1891 censuses (Chapter 3).",
+   "list": [
+    {
+     "n": "Louisa",
+     "b": "born spring 1872, Blandford",
+     "x": "married Charles Gough in 1889",
+     "k": "louisa-pitman-1872"
+    },
+    {
+     "n": "William Charles (Charles)",
+     "b": "born spring 1876, Blandford",
+     "x": "soldier in Malta and India, 1896 to 1905 (likely)",
+     "k": "charles-pitman-1876"
+    },
+    {
+     "n": "Ann Eliza",
+     "b": "born early 1879, Blandford",
+     "x": "",
+     "k": "ann-eliza-pitman-1879"
+    }
+   ]
+  },
+  "beatrice": {
+   "note": "Beatrice was the eldest of three. The 1911 census appears to say her parents had three children, all still alive.",
+   "src": "1891 and 1911 censuses, 1939 Register.",
+   "list": [
+    {
+     "n": "William John",
+     "b": "born 1883, Sturminster Newton",
+     "x": "married Mabel Chambers in 1931 (likely)",
+     "k": "william-john-short-1883"
+    },
+    {
+     "n": "Walter",
+     "b": "born 23 November 1885, Sturminster Newton",
+     "x": "married Florence Legg, Elsie's mother, in 1930",
+     "k": "walter-short-1885"
+    }
+   ]
+  },
+  "leonard": {
+   "note": "Leonard was the third of six children.",
+   "src": "Andrew James's Army papers, birth index and Lilian's grave marker (Chapter 4).",
+   "list": [
+    {
+     "n": "May Louisa",
+     "b": "born 15 May 1903, Blandford",
+     "x": "",
+     "k": "may-louisa-pitman-1903"
+    },
+    {
+     "n": "Philip",
+     "b": "born 15 July 1905, Blandford",
+     "x": "",
+     "k": "philip-pitman-1905"
+    },
+    {
+     "n": "Harold",
+     "b": "born 28 March 1908, Sturminster Newton",
+     "x": "",
+     "k": "harold-pitman-1908"
+    },
+    {
+     "n": "Lilian Mary",
+     "b": "born 30 March 1911, Hinton St Mary",
+     "x": "died 8 December 1917, aged 6",
+     "k": "lilian-mary-pitman-1911"
+    },
+    {
+     "n": "Percy",
+     "b": "birth registered early 1917, Sturminster district",
+     "x": "",
+     "k": "percy-pitman-1917"
+    }
+   ]
+  },
+  "elsie": {
+   "note": "No brothers or sisters. Elsie was Florence's only known child. Florence's half-brothers and half-sisters, the Collins children, grew up with Elsie in the same house.",
+   "src": "Censuses 1911 and 1921 (Chapters 5 and 6).",
+   "list": []
+  },
+  "florence": {
+   "note": "Florence was John Legg's only known child. All the others were her half-brothers and half-sisters. In 1911 Robert and Ann Emily said they had had eight children together, three of whom had died, so a few names are still missing.",
+   "src": "Censuses 1891, 1901, 1911 and 1921 (Chapter 6).",
+   "list": [
+    {
+     "n": "Edith Davis",
+     "b": "born about 1883, Dorchester",
+     "x": "half-sister, Ann Emily's daughter before her marriages",
+     "k": "edith-davis-c1883"
+    },
+    {
+     "n": "William Collins",
+     "b": "born about 1890, Piddlehinton",
+     "x": "half-brother",
+     "k": "william-collins-c1890"
+    },
+    {
+     "n": "Alfred James Collins",
+     "b": "born about 1892, Batcombe",
+     "x": "half-brother",
+     "k": "alfred-james-collins-c1892"
+    },
+    {
+     "n": "Elizabeth Collins",
+     "b": "born about 1894, Piddletrenthide",
+     "x": "half-sister; dairy help with Elsie at Trent in 1939",
+     "k": "elizabeth-collins-c1894"
+    },
+    {
+     "n": "Lily Rose Collins",
+     "b": "born about 1897, Piddletrenthide",
+     "x": "half-sister",
+     "k": "lily-rose-collins-c1897"
+    },
+    {
+     "n": "Alice Kate Collins",
+     "b": "born spring 1900, Dorchester district",
+     "x": "probably died as a baby",
+     "k": "alice-kate-collins-1900"
+    },
+    {
+     "n": "Frederick Collins",
+     "b": "born about 1901, Chebbard, Dewlish",
+     "x": "listed as Robert's son in 1911 but as his stepson in 1921",
+     "k": "frederick-collins-c1901"
+    },
+    {
+     "n": "Reginald George Collins",
+     "b": "born about 1906",
+     "x": "half-brother",
+     "k": "reginald-george-collins-1906"
+    }
+   ]
+  },
+  "ann-emily": {
+   "note": "Only her brother Charles has been found so far.",
+   "src": "1861 and 1871 censuses, Piddletrenthide.",
+   "list": [
+    {
+     "n": "Charles Davis",
+     "b": "born about 1851 to 1857, Piddletrenthide",
+     "x": "the 1861 and 1871 censuses give different ages",
+     "k": "charles-davis"
+    }
+   ]
+  },
+  "john-legg": {
+   "note": "Nothing is known yet about John Legg's family.",
+   "src": "",
+   "list": []
+  },
+  "robert-collins": {
+   "note": "Robert was the youngest. This is very likely Elsie's step-grandfather: same name, same birthplace (Upwey) and the right age, and he later gave his own children the names William, Alfred James and Elizabeth. He was not a blood relative.",
+   "src": "1871 census, Upwey, and 1881 census, Cerne Abbas: parents William and Sarah Collins.",
+   "list": [
+    {
+     "n": "William Collins",
+     "b": "born about 1855, Long Bredy",
+     "x": "",
+     "k": "william-collins-c1855"
+    },
+    {
+     "n": "Alfred J. Collins",
+     "b": "born about 1857, Long Bredy",
+     "x": "",
+     "k": "alfred-j-collins-c1857"
+    },
+    {
+     "n": "Elizabeth Collins",
+     "b": "born about 1861, Hilton",
+     "x": "",
+     "k": "elizabeth-collins-c1861"
+    },
+    {
+     "n": "George Collins",
+     "b": "born about 1862, Hilton",
+     "x": "",
+     "k": "george-collins-c1862"
+    },
+    {
+     "n": "Isaac Collins",
+     "b": "born about 1865, Hilton",
+     "x": "",
+     "k": "isaac-collins-c1865"
+    }
+   ]
+  },
+  "vera": {
+   "note": "These are the brothers and sisters found in the birth index. The 1939 Register lists more people at the Pitman home whose entries are still closed, so there may be others.",
+   "src": "Birth index: children named Pitman with mother's maiden name Collins, 1928 to 1950.",
+   "list": [
+    {
+     "n": "Roy",
+     "b": "born spring 1929, Sturminster district",
+     "x": "",
+     "k": "roy-pitman-1929"
+    },
+    {
+     "n": "Ronald",
+     "b": "birth not found yet",
+     "x": "named as Leonard's son at his funeral in 1947 (Western Gazette)",
+     "k": ""
+    },
+    {
+     "n": "Sheila",
+     "b": "born 4 November 1938, Sturminster district",
+     "x": "",
+     "k": "sheila-pitman-1938"
+    },
+    {
+     "n": "Patricia Ruth",
+     "b": "born spring 1944, Dorchester district",
+     "x": "",
+     "k": "patricia-pitman-1944"
+    }
+   ]
+  },
+  "martha-pitman": {
+   "note": "All baptised at Winterborne Stickland, children of Melchisedec and Jane Pitman.",
+   "src": "Dorset Baptisms (Dorset Family History Society).",
+   "list": [
+    {
+     "n": "John",
+     "b": "baptised 24 February 1763, Winterborne Stickland",
+     "x": "",
+     "k": "john-pitman-1763"
+    },
+    {
+     "n": "Thomas",
+     "b": "baptised 12 June 1769, Winterborne Stickland",
+     "x": "",
+     "k": "thomas-pitman-1769"
+    },
+    {
+     "n": "Jane",
+     "b": "born 5 September 1774, Winterborne Stickland",
+     "x": "",
+     "k": "jane-pitman-1774"
+    },
+    {
+     "n": "Betty",
+     "b": "born 11 January 1777, Winterborne Stickland",
+     "x": "probably died as a baby",
+     "k": "betty-pitman-1777"
+    },
+    {
+     "n": "Betty",
+     "b": "born 11 December 1778, Winterborne Stickland",
+     "x": "",
+     "k": "betty-pitman-1778"
+    },
+    {
+     "n": "William",
+     "b": "baptised 25 November 1781, Winterborne Stickland",
+     "x": "",
+     "k": "william-pitman-1781"
+    }
+   ]
+  },
+  "melchisedec-pitman": {
+   "note": "Children of Robert and Mary Pitman baptised at Charlton Marshall.",
+   "src": "Dorset Baptisms (Dorset Family History Society).",
+   "list": [
+    {
+     "n": "Ann",
+     "b": "baptised 1738, Charlton Marshall",
+     "x": "",
+     "k": "ann-pitman-1738"
+    },
+    {
+     "n": "Matthew",
+     "b": "baptised 1745, Charlton Marshall",
+     "x": "",
+     "k": "matthew-pitman-1745"
+    },
+    {
+     "n": "Martha",
+     "b": "baptised 1747, Charlton Marshall",
+     "x": "",
+     "k": "martha-pitman-1747"
+    }
+   ]
+  },
+  "andrew-riggs": {
+   "note": "Children of Joseph and Mary Riggs baptised at Winterborne Stickland. Only possible, like Andrew's own link to this family.",
+   "src": "Dorset Baptisms.",
+   "list": [
+    {
+     "n": "John",
+     "b": "baptised 1752, Winterborne Stickland",
+     "x": "possible",
+     "k": "john-riggs-1752"
+    },
+    {
+     "n": "Joseph",
+     "b": "baptised 1754, Winterborne Stickland",
+     "x": "possible",
+     "k": "joseph-riggs-1754"
+    },
+    {
+     "n": "Elizabeth",
+     "b": "baptised 1757, Winterborne Stickland",
+     "x": "possible",
+     "k": "elizabeth-riggs-1757"
+    }
+   ]
+  },
+  "ann-hathaway": {
+   "note": "Children of Joshua (or Joseph) and Hannah Hathaway baptised at Shapwick.",
+   "src": "Dorset Baptisms.",
+   "list": [
+    {
+     "n": "Henry",
+     "b": "baptised 1748, Shapwick",
+     "x": "likely",
+     "k": "henry-hathaway-1748"
+    },
+    {
+     "n": "Joseph",
+     "b": "baptised 1755, Shapwick",
+     "x": "likely",
+     "k": "joseph-hathaway-1755"
+    }
+   ]
+  },
+  "william-short": {
+   "note": "Children of William and Priscilla Short in the 1861 and 1881 censuses. Only likely, like William's own link to this family.",
+   "src": "1861 census, Glow Hill, Sturminster; 1881 census, Hinton St Mary.",
+   "list": [
+    {
+     "n": "Eliza",
+     "b": "born about 1842",
+     "x": "likely",
+     "k": "eliza-short-c1842"
+    },
+    {
+     "n": "Louisa",
+     "b": "born about 1846",
+     "x": "likely",
+     "k": "louisa-short-c1846"
+    },
+    {
+     "n": "Phoebe",
+     "b": "born about 1852",
+     "x": "likely",
+     "k": "phoebe-short-c1852"
+    },
+    {
+     "n": "Joseph",
+     "b": "born about 1853",
+     "x": "likely",
+     "k": "joseph-short-c1853"
+    },
+    {
+     "n": "Elizabeth",
+     "b": "born about 1860",
+     "x": "likely",
+     "k": "elizabeth-short-c1860"
+    },
+    {
+     "n": "Jesse",
+     "b": "born about 1865",
+     "x": "likely",
+     "k": "jesse-short-c1865"
+    }
+   ]
+  },
+  "mary-jane-newman": {
+   "note": "Mary Jane's brothers and sisters at home in 1871.",
+   "src": "1871 census, Hinton St Mary.",
+   "list": [
+    {
+     "n": "James",
+     "b": "born about 1860, Hinton St Mary",
+     "x": "",
+     "k": "james-newman-c1860"
+    },
+    {
+     "n": "Susan",
+     "b": "born about 1863, Hinton St Mary",
+     "x": "",
+     "k": "susan-newman-c1863"
+    },
+    {
+     "n": "Lucy",
+     "b": "born about 1866, Hinton St Mary",
+     "x": "",
+     "k": "lucy-newman-c1866"
+    },
+    {
+     "n": "John",
+     "b": "born about 1868, Hinton St Mary",
+     "x": "",
+     "k": "john-newman-c1868"
+    }
+   ]
+  }
+ },
+ "nan": {
+  "id": "vera",
+  "name": "Vera Lucy Pitman",
+  "short": "Vera",
+  "later": "Mahoney",
+  "born": "1945",
+  "bornNote": "birth registered July to September 1945, Dorchester district",
+  "spouse": "Kenneth Mahoney",
+  "rel": "Paul's mum"
+ },
+ "dad": {
+  "name": "Paul George Richard Pitman",
+  "short": "Paul",
+  "stepdad": "Kenneth Mahoney"
+ },
+ "kin": {
+  "elizabeth-pitman-c1795": {
+   "id": "elizabeth-pitman-c1795",
+   "name": "Elizabeth Pitman",
+   "short": "Elizabeth",
+   "sex": "f",
+   "by": 1795,
+   "years": "born about 1795",
+   "born": "born about 1795",
+   "rel": "Thomas's sister",
+   "relBrad": "Paul's 5x great-aunt",
+   "sure": "possible",
+   "sibOf": "thomas",
+   "story": [
+    "In 1851 a single woman called Elizabeth Pitman, aged 56, was living in Winterborne Stickland in the home of Henry Pitman, Thomas's son. The census calls her Henry's aunt.",
+    "Because she was a Pitman and had never married, she was probably Thomas's older sister, another child of Martha Pitman. Her baptism has not been found, so this is not proven."
+   ],
+   "facts": [],
+   "x": "possible sister",
+   "direct": false,
+   "parents": [],
+   "parentsText": "if Thomas's sibling, Martha Pitman"
+  },
+  "charles-pitman-1809": {
+   "id": "charles-pitman-1809",
+   "name": "Charles Pitman",
+   "short": "Charles",
+   "sex": "m",
+   "by": 1809,
+   "years": "baptised 1809",
+   "born": "baptised 1809, Winterborne Stickland",
+   "rel": "Thomas's brother",
+   "relBrad": "Paul's 5x great-uncle",
+   "sure": "possible",
+   "sibOf": "thomas",
+   "story": [
+    "A Charles Pitman was baptised at Winterborne Stickland in 1809. The index does not give his parents' names, so he may or may not be Thomas's younger brother."
+   ],
+   "facts": [],
+   "x": "possible brother",
+   "direct": false,
+   "parents": [],
+   "parentsText": "if Thomas's sibling, Martha Pitman"
+  },
+  "henry-riggs-1783": {
+   "id": "henry-riggs-1783",
+   "name": "Henry Riggs",
+   "short": "Henry",
+   "sex": "m",
+   "by": 1783,
+   "years": "baptised 1783",
+   "born": "baptised 1783, Blandford Forum",
+   "rel": "Mary Anne's brother",
+   "relBrad": "Paul's 5x great-uncle",
+   "sure": "likely",
+   "sibOf": "mary-anne",
+   "story": [
+    "Henry was baptised at Blandford Forum in 1783, the son of Andrew and Ann Riggs. Andrew Riggs and Ann Hathaway had married three years earlier at Shapwick, so he is very likely Mary Anne's eldest brother. Nothing more has been found about him yet."
+   ],
+   "facts": [],
+   "x": "very likely brother",
+   "direct": false,
+   "parents": [
+    "andrew-riggs",
+    "ann-hathaway"
+   ]
+  },
+  "john-riggs-1785": {
+   "id": "john-riggs-1785",
+   "name": "John Riggs",
+   "short": "John",
+   "sex": "m",
+   "by": 1785,
+   "years": "baptised 1785",
+   "born": "baptised 1785, Blandford Forum",
+   "rel": "Mary Anne's brother",
+   "relBrad": "Paul's 5x great-uncle",
+   "sure": "likely",
+   "sibOf": "mary-anne",
+   "story": [
+    "John was baptised at Blandford Forum in 1785, the son of Andrew and Ann Riggs. He is very likely Mary Anne's brother. Nothing more has been found about him yet."
+   ],
+   "facts": [],
+   "x": "very likely brother",
+   "direct": false,
+   "parents": [
+    "andrew-riggs",
+    "ann-hathaway"
+   ]
+  },
+  "william-riggs-1787": {
+   "id": "william-riggs-1787",
+   "name": "William Riggs",
+   "short": "William",
+   "sex": "m",
+   "by": 1787,
+   "years": "baptised 1787",
+   "born": "baptised 1787, Child Okeford",
+   "rel": "Mary Anne's brother",
+   "relBrad": "Paul's 5x great-uncle",
+   "sure": "likely",
+   "sibOf": "mary-anne",
+   "story": [
+    "William was baptised at Child Okeford in 1787, the son of Andrew and Ann Riggs. The family seems to have moved around for work: Blandford, then Child Okeford, then Alton Pancras, where Mary Anne was baptised in 1796. Nothing more has been found about him yet."
+   ],
+   "facts": [],
+   "x": "very likely brother",
+   "direct": false,
+   "parents": [
+    "andrew-riggs",
+    "ann-hathaway"
+   ]
+  },
+  "joseph-pitman-1822": {
+   "id": "joseph-pitman-1822",
+   "name": "Joseph Pitman",
+   "short": "Joseph",
+   "sex": "m",
+   "by": 1822,
+   "years": "1822 to ?",
+   "born": "baptised 1822, Winterborne Stickland",
+   "rel": "Elisha's brother",
+   "relBrad": "Paul's 4x great-uncle",
+   "sure": "proven",
+   "sibOf": "elisha",
+   "story": [
+    "Joseph was Thomas and Mary Anne's eldest child. He became a builder. In 1851 he was 28, a \"brick carpenter\", living in Stickland with his wife Jane, who came from Thorncombe on the Somerset border.",
+    "Twenty years later, in 1871, he was still in Stickland, now called a bricklayer. Jane was making gloves, and they had two young daughters, Adelaide (7) and Alma (5)."
+   ],
+   "facts": [
+    [
+     "Work",
+     "brick carpenter, then bricklayer"
+    ],
+    [
+     "Married",
+     "Jane, born at Thorncombe"
+    ],
+    [
+     "Children found",
+     "Adelaide (about 1864) and Alma (about 1866)"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "thomas",
+    "mary-anne"
+   ]
+  },
+  "henry-pitman-1824": {
+   "id": "henry-pitman-1824",
+   "name": "Henry Pitman",
+   "short": "Henry",
+   "sex": "m",
+   "by": 1824,
+   "years": "1824 to 1876?",
+   "born": "baptised 1824, Winterborne Stickland",
+   "rel": "Elisha's brother",
+   "relBrad": "Paul's 4x great-uncle",
+   "sure": "proven",
+   "sibOf": "elisha",
+   "story": [
+    "Henry was a farm labourer. In 1851 he was 27 and living in Stickland with his wife Elizabeth and their children John (6), William (4) and Anna (1). Also in the house was his unmarried aunt, Elizabeth Pitman, aged 56.",
+    "By 1861 the family had moved to Blandford Forum, where Henry was an agricultural labourer. Ann was now 11, and there were three more boys: Tom (8), Joseph (6) and Charles (3).",
+    "A Henry Pitman aged 51 died in the Blandford district in 1876. That fits his age, but it has not been checked."
+   ],
+   "facts": [
+    [
+     "Work",
+     "farm labourer"
+    ],
+    [
+     "Married",
+     "Elizabeth"
+    ],
+    [
+     "Children found",
+     "John, William, Ann, Tom, Joseph and Charles"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "thomas",
+    "mary-anne"
+   ]
+  },
+  "william-pitman-1826": {
+   "id": "william-pitman-1826",
+   "name": "William Pitman",
+   "short": "William",
+   "sex": "m",
+   "by": 1826,
+   "years": "1826 to ?",
+   "born": "baptised 1826, Winterborne Stickland",
+   "rel": "Elisha's brother",
+   "relBrad": "Paul's 4x great-uncle",
+   "sure": "proven",
+   "sibOf": "elisha",
+   "story": [
+    "William stayed in Stickland all his life. In 1851, aged 24, he was a maltster, making malt for brewing, and was married to Martha, with a baby daughter, Lydia.",
+    "Later he worked on the farms. In 1881 he and Martha had five children at home: William (19, a miller), Fred (15, learning to be a blacksmith), Kate, Albert and Sidney. In 1891 William, 65, and Martha, 60, were still in the village, on their own."
+   ],
+   "facts": [
+    [
+     "Work",
+     "maltster, then farm labourer"
+    ],
+    [
+     "Married",
+     "Martha, born in Stickland"
+    ],
+    [
+     "Children found",
+     "Lydia, William, Fred, Kate, Albert and Sidney"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "thomas",
+    "mary-anne"
+   ]
+  },
+  "ann-pitman-1829": {
+   "id": "ann-pitman-1829",
+   "name": "Ann Hathaway Riggs Pitman",
+   "short": "Ann",
+   "sex": "f",
+   "by": 1829,
+   "years": "1829 to ?",
+   "born": "baptised 1829, Winterborne Stickland",
+   "rel": "Elisha's sister",
+   "relBrad": "Paul's 4x great-aunt",
+   "sure": "proven",
+   "sibOf": "elisha",
+   "story": [
+    "Ann was given a very long name: Ann Hathaway Riggs Pitman. Ann Hathaway was her grandmother's maiden name and Riggs was her mother's, so her name is a little family tree on its own. It is one of the clues that proves who Mary Anne's parents were.",
+    "In 1851 Ann was 22 and a washerwoman, living at home. She was a witness at Elisha's wedding that year. What happened to her after that has not been traced yet."
+   ],
+   "facts": [],
+   "x": "a witness at Elisha's wedding",
+   "direct": false,
+   "parents": [
+    "thomas",
+    "mary-anne"
+   ]
+  },
+  "jane-pitman-1831": {
+   "id": "jane-pitman-1831",
+   "name": "Jane Pitman",
+   "short": "Jane",
+   "sex": "f",
+   "by": 1831,
+   "years": "1831 to ?",
+   "born": "baptised 1831, Winterborne Stickland",
+   "rel": "Elisha's sister",
+   "relBrad": "Paul's 4x great-aunt",
+   "sure": "proven",
+   "sibOf": "elisha",
+   "story": [
+    "In 1851 Jane was 19 and, like her sister Ann, worked as a washerwoman while living at home in West Street. Her later life has not been traced yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "thomas",
+    "mary-anne"
+   ]
+  },
+  "aaron-pitman-1833": {
+   "id": "aaron-pitman-1833",
+   "name": "Aaron Pitman",
+   "short": "Aaron",
+   "sex": "m",
+   "by": 1833,
+   "years": "1833 to 1896",
+   "born": "baptised 1833, Winterborne Stickland",
+   "rel": "Elisha's brother",
+   "relBrad": "Paul's 4x great-uncle",
+   "sure": "proven",
+   "sibOf": "elisha",
+   "story": [
+    "Aaron was a farm labourer who stayed close to his parents. He was still at home in 1861, and in 1871 he was living at Cross Tree in Stickland with his widowed father Thomas and his sister Hannah.",
+    "He married Elizabeth Ann Marshfield early in 1879, in the Blandford district, when he was about 45.",
+    "Aaron died on 19 November 1896, aged 62. His headstone still stands in the churchyard of St Mary's, Winterborne Stickland, the only gravestone found so far for this generation of the family."
+   ],
+   "facts": [
+    [
+     "Work",
+     "farm labourer"
+    ],
+    [
+     "Married",
+     "Elizabeth Ann Marshfield, early 1879"
+    ],
+    [
+     "Died",
+     "19 November 1896, aged 62"
+    ],
+    [
+     "Buried",
+     "St Mary's churchyard, Winterborne Stickland (headstone)"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "thomas",
+    "mary-anne"
+   ]
+  },
+  "hannah-pitman-1835": {
+   "id": "hannah-pitman-1835",
+   "name": "Hannah Pitman",
+   "short": "Hannah",
+   "sex": "f",
+   "by": 1835,
+   "years": "1835 to 1872",
+   "born": "baptised 1835, Winterborne Stickland",
+   "rel": "Elisha's sister",
+   "relBrad": "Paul's 4x great-aunt",
+   "sure": "proven",
+   "sibOf": "elisha",
+   "story": [
+    "Hannah was the youngest. In 1861, aged 25, she was a kid glove maker, sewing fine leather gloves at home.",
+    "In 1871 she was living with her widowed father at Cross Tree and, like him, was listed as a pauper. She died at the end of 1872, aged 37, and was buried in Stickland on 27 December."
+   ],
+   "facts": [
+    [
+     "Work",
+     "kid glove maker"
+    ],
+    [
+     "Died",
+     "late 1872, aged 37"
+    ],
+    [
+     "Buried",
+     "Winterborne Stickland, 27 December 1872"
+    ]
+   ],
+   "x": "died 1872, aged 37",
+   "direct": false,
+   "parents": [
+    "thomas",
+    "mary-anne"
+   ]
+  },
+  "maria-cox-1816": {
+   "id": "maria-cox-1816",
+   "name": "Maria Cox",
+   "short": "Maria",
+   "sex": "f",
+   "by": 1816,
+   "years": "baptised 1816",
+   "born": "baptised 1816, Winterborne Stickland",
+   "rel": "Louisa's sister",
+   "relBrad": "Paul's 4x great-aunt",
+   "sure": "proven",
+   "sibOf": "louisa",
+   "story": [
+    "Maria was the eldest child of Richard and Elizabeth Cox found in the Stickland baptism register. Nothing more has been found about her yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "richard-cox",
+    "elizabeth-eyres"
+   ]
+  },
+  "james-cox-1820": {
+   "id": "james-cox-1820",
+   "name": "James Cox",
+   "short": "James",
+   "sex": "m",
+   "by": 1820,
+   "years": "baptised 1820",
+   "born": "baptised 1820, Winterborne Stickland",
+   "rel": "Louisa's brother",
+   "relBrad": "Paul's 4x great-uncle",
+   "sure": "proven",
+   "sibOf": "louisa",
+   "story": [
+    "James was baptised at Stickland in 1820, the son of Richard and Elizabeth Cox. Nothing more has been found about him yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "richard-cox",
+    "elizabeth-eyres"
+   ]
+  },
+  "charlotte-cox-1823": {
+   "id": "charlotte-cox-1823",
+   "name": "Charlotte Cox",
+   "short": "Charlotte",
+   "sex": "f",
+   "by": 1823,
+   "years": "baptised 1823",
+   "born": "baptised 1823, Winterborne Stickland",
+   "rel": "Louisa's sister",
+   "relBrad": "Paul's 4x great-aunt",
+   "sure": "proven",
+   "sibOf": "louisa",
+   "story": [
+    "Charlotte was baptised at Stickland in 1823. In 1841 she was living at home with her parents and Louisa, in the same building as the Pitmans. The census taker wrote her name as he heard it: \"Sharlet\"."
+   ],
+   "facts": [],
+   "x": "at home with Louisa in 1841, written as \"Sharlet\"",
+   "direct": false,
+   "parents": [
+    "richard-cox",
+    "elizabeth-eyres"
+   ]
+  },
+  "emma-jane-pitman-1853": {
+   "id": "emma-jane-pitman-1853",
+   "name": "Emma Jane Pitman",
+   "short": "Emma",
+   "sex": "f",
+   "by": 1853,
+   "years": "1853 to ?",
+   "born": "baptised 25 December 1853, Winterborne Stickland",
+   "rel": "Andrew's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "andrew",
+   "story": [
+    "Emma Jane was baptised in Stickland on Christmas Day 1853. In 1871 she was 17 and living with the family in White Cliff Mill Street, Blandford. Her later life has not been traced yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "elisha",
+    "louisa"
+   ]
+  },
+  "ann-pitman-1856": {
+   "id": "ann-pitman-1856",
+   "name": "Ann (Annie) Pitman",
+   "short": "Ann",
+   "sex": "f",
+   "by": 1856,
+   "years": "1856 to ?",
+   "born": "baptised 1 July 1856, Winterborne Stickland",
+   "rel": "Andrew's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "andrew",
+   "story": [
+    "Ann, known as Annie, was baptised in July 1856, when her father Elisha was running a small shop in Stickland. In 1881 she was 25, a domestic servant out of work, living at home in Blandford.",
+    "She married a Mr Lane. In 1901 Annie Lane, 45, was a charwoman at Lawrence's Yard, 13 White Cliff Mill Street, with her four sons, Frederick, William, Albert and Reginald, and her widowed mother Louisa living with her."
+   ],
+   "facts": [
+    [
+     "Married",
+     "Mr Lane"
+    ],
+    [
+     "Children found",
+     "Frederick, William, Albert and Reginald Lane"
+    ]
+   ],
+   "x": "later Mrs Lane",
+   "direct": false,
+   "parents": [
+    "elisha",
+    "louisa"
+   ]
+  },
+  "fred-pitman-1858": {
+   "id": "fred-pitman-1858",
+   "name": "Alfred (Fred) Pitman",
+   "short": "Alfred",
+   "sex": "m",
+   "by": 1858,
+   "years": "1858 to ?",
+   "born": "baptised December 1858, Winterborne Stickland",
+   "rel": "Andrew's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "proven",
+   "sibOf": "andrew",
+   "story": [
+    "He was baptised Alfred but was called Fred or Frederick all his life. In 1871 \"Fred\" was 12, and by 1881 he was 23 and a blacksmith, living at home in White Cliff Mill Street."
+   ],
+   "facts": [
+    [
+     "Work",
+     "blacksmith"
+    ]
+   ],
+   "x": "a blacksmith in 1881",
+   "direct": false,
+   "parents": [
+    "elisha",
+    "louisa"
+   ]
+  },
+  "rose-pitman-1860": {
+   "id": "rose-pitman-1860",
+   "name": "Rose Pitman",
+   "short": "Rose",
+   "sex": "f",
+   "by": 1860,
+   "years": "1860 to ?",
+   "born": "baptised 25 December 1860, Winterborne Stickland",
+   "rel": "Andrew's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "andrew",
+   "story": [
+    "Rose was another Christmas Day baptism. In 1871 she was 10 (written as Rosa), and in 1881 she was 21 and a domestic servant, living at home. Her later life has not been traced yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "elisha",
+    "louisa"
+   ]
+  },
+  "james-pitman-1863": {
+   "id": "james-pitman-1863",
+   "name": "James Pitman",
+   "short": "James",
+   "sex": "m",
+   "by": 1863,
+   "years": "1863 to ?",
+   "born": "born early 1863, Blandford",
+   "rel": "Andrew's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "proven",
+   "sibOf": "andrew",
+   "story": [
+    "James was the first of the children born after the family moved to Blandford. His birth was registered early in 1863, and in 1871 he was 8. He was not at home in 1881, and his later life has not been traced yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "elisha",
+    "louisa"
+   ]
+  },
+  "frank-pitman-1868": {
+   "id": "frank-pitman-1868",
+   "name": "Frank Pitman",
+   "short": "Frank",
+   "sex": "m",
+   "by": 1868,
+   "years": "1868 to ?",
+   "born": "born about 1868, Blandford",
+   "rel": "Andrew's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "proven",
+   "sibOf": "andrew",
+   "story": [
+    "Frank was 2 in 1871 and 15 in 1881, when he was a carpenter's labourer. In 1891 he was married and living with his widowed mother Louisa in White Cliff Mill Street, with his wife Mary J., who worked as a fur cutter. The census index spells the name \"Pilman\"."
+   ],
+   "facts": [
+    [
+     "Work",
+     "carpenter's labourer, then labourer"
+    ],
+    [
+     "Married",
+     "Mary J., a fur cutter"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "elisha",
+    "louisa"
+   ]
+  },
+  "sidney-pitman-1874": {
+   "id": "sidney-pitman-1874",
+   "name": "Sidney Pitman",
+   "short": "Sidney",
+   "sex": "m",
+   "by": 1874,
+   "years": "1874 to ?",
+   "born": "born spring 1874, Blandford",
+   "rel": "Andrew's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "proven",
+   "sibOf": "andrew",
+   "story": [
+    "Sidney was born in the spring of 1874, while his father Elisha was in prison. He was 7 and at home in 1881. His later life has not been traced yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "elisha",
+    "louisa"
+   ]
+  },
+  "eliza-butt-1828": {
+   "id": "eliza-butt-1828",
+   "name": "Eliza Butt",
+   "short": "Eliza",
+   "sex": "f",
+   "by": 1828,
+   "years": "1828 to ?",
+   "born": "baptised 1828, Blandford Forum",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha",
+   "story": [
+    "Eliza was the eldest child found. At her baptism her mother was written as Elizabeth, the long form of Eliza. Nothing more has been found about her yet."
+   ],
+   "facts": [],
+   "x": "mother written as Elizabeth",
+   "direct": false,
+   "parents": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  "jane-butt-1831": {
+   "id": "jane-butt-1831",
+   "name": "Jane Butt",
+   "short": "Jane",
+   "sex": "f",
+   "by": 1831,
+   "years": "1831 to ?",
+   "born": "baptised 1831, Blandford Forum",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha",
+   "story": [
+    "Jane was baptised at Blandford Forum in 1831, and her mother is again written as Elizabeth. Nothing more has been found about her yet."
+   ],
+   "facts": [],
+   "x": "mother written as Elizabeth",
+   "direct": false,
+   "parents": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  "hannah-butt-c1833": {
+   "id": "hannah-butt-c1833",
+   "name": "Hannah Butt",
+   "short": "Hannah",
+   "sex": "f",
+   "by": 1833,
+   "years": "born about 1833",
+   "born": "born about 1833, Blandford",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha",
+   "story": [
+    "Hannah's baptism has not been found, but in 1861 she was 28, single, an agricultural labourer, and living with her parents in Salisbury Street, Blandford."
+   ],
+   "facts": [],
+   "x": "from the 1861 census",
+   "direct": false,
+   "parents": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  "sarah-jane-butt-1834": {
+   "id": "sarah-jane-butt-1834",
+   "name": "Sarah Jane Butt",
+   "short": "Sarah",
+   "sex": "f",
+   "by": 1834,
+   "years": "1834 to ?",
+   "born": "baptised 1834, Blandford Forum",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha",
+   "story": [
+    "Sarah Jane was baptised at Blandford Forum in 1834, the daughter of George and Eliza. Nothing more has been found about her yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  "diana-butt-1835": {
+   "id": "diana-butt-1835",
+   "name": "Diana Butt",
+   "short": "Diana",
+   "sex": "f",
+   "by": 1835,
+   "years": "1835 to ?",
+   "born": "baptised 1835, Blandford",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha",
+   "story": [
+    "Diana was baptised at Blandford in 1835, the daughter of George and Eliza. Nothing more has been found about her yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  "charles-butt-1838": {
+   "id": "charles-butt-1838",
+   "name": "Charles Butt",
+   "short": "Charles",
+   "sex": "m",
+   "by": 1838,
+   "years": "1838 to ?",
+   "born": "baptised 1838, Blandford Forum",
+   "rel": "Martha's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "proven",
+   "sibOf": "martha",
+   "story": [
+    "Charles was 13 in March 1851, when he was in the Blandford workhouse with his mother and younger sisters, including three-year-old Martha."
+   ],
+   "facts": [],
+   "x": "in the workhouse with Martha in 1851",
+   "direct": false,
+   "parents": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  "jemima-butt-c1842": {
+   "id": "jemima-butt-c1842",
+   "name": "Jemima Butt",
+   "short": "Jemima",
+   "sex": "f",
+   "by": 1842,
+   "years": "born about 1842",
+   "born": "born about 1842, Blandford",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha",
+   "story": [
+    "Jemima was 8 in the workhouse in 1851. In 1861 she was 19 and working in the fields with the rest of the family."
+   ],
+   "facts": [],
+   "x": "from the 1851 and 1861 censuses",
+   "direct": false,
+   "parents": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  "mary-butt-c1844": {
+   "id": "mary-butt-c1844",
+   "name": "Mary Butt",
+   "short": "Mary",
+   "sex": "f",
+   "by": 1844,
+   "years": "born about 1844",
+   "born": "born about 1844, Blandford",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha",
+   "story": [
+    "Mary was a twin. She and her sister Emily were 6 in the workhouse in 1851, and both were 17 and agricultural labourers in 1861."
+   ],
+   "facts": [],
+   "x": "twin of Emily",
+   "direct": false,
+   "parents": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  "emily-butt-c1844": {
+   "id": "emily-butt-c1844",
+   "name": "Emily Butt",
+   "short": "Emily",
+   "sex": "f",
+   "by": 1844,
+   "years": "born about 1844",
+   "born": "born about 1844, Blandford",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha",
+   "story": [
+    "Emily was Mary's twin. In April 1873 she was caught up in the fight in \"Bedlam\" with her brother-in-law Andrew Pitman, and the magistrates sent her to prison for a month (Chapter 3)."
+   ],
+   "facts": [],
+   "x": "twin of Mary; in the 1873 \"Bedlam\" fight",
+   "direct": false,
+   "parents": [
+    "george-butt",
+    "eliza-kail"
+   ]
+  },
+  "louisa-pitman-1872": {
+   "id": "louisa-pitman-1872",
+   "name": "Louisa Pitman",
+   "short": "Louisa",
+   "sex": "f",
+   "by": 1872,
+   "years": "1872 to 1898",
+   "born": "born spring 1872, Blandford",
+   "rel": "Andrew James's sister",
+   "relBrad": "Paul's 2x great-aunt",
+   "sure": "proven",
+   "sibOf": "andrew-james",
+   "story": [
+    "Louisa was Andrew and Martha's first child. She was 8 when her father died. On Sunday 23 June 1889, aged 17, she married Charles Gough at Blandford Forum, a week before her mother married again.",
+    "Louisa Gough died in the Blandford district early in 1898, aged about 26. The old printed family tree also gives 1872 to 1898."
+   ],
+   "facts": [
+    [
+     "Married",
+     "Charles Gough, 23 June 1889, Blandford Forum"
+    ],
+    [
+     "Died",
+     "early 1898, Blandford district, aged about 26"
+    ]
+   ],
+   "x": "married Charles Gough in 1889",
+   "direct": false,
+   "parents": [
+    "andrew",
+    "martha"
+   ]
+  },
+  "charles-pitman-1876": {
+   "id": "charles-pitman-1876",
+   "name": "William Charles (Charles) Pitman",
+   "short": "William",
+   "sex": "m",
+   "by": 1876,
+   "years": "1876 to ?",
+   "born": "born spring 1876, Blandford",
+   "rel": "Andrew James's brother",
+   "relBrad": "Paul's 2x great-uncle",
+   "sure": "proven",
+   "sibOf": "andrew-james",
+   "story": [
+    "He was registered as William Charles but known as Charles. In 1891 he was living in Bryanston Street, Blandford, with his mother and his new stepfather William Mantell (the index wrongly calls him Charles Mantell).",
+    "In October 1896 a Charles Pitman, a carter born in Blandford and aged 20 years 7 months, joined the Dorsetshire Regiment at Dorchester as Private 5151. This is very likely him: he is the only Charles Pitman born in Blandford around then. He had already been a part-time soldier in the 3rd Dorsets, the county militia.",
+    "The Army doctor described him: 5 feet 11 inches tall, 135 pounds, with a fresh complexion, hazel eyes and brown hair. No photo of him has been found, so this is the best picture we have.",
+    "He served in Malta from January 1897 and in India from November 1898 to January 1905, which is why he is missing from the 1901 census. He was a lance-corporal for a year (1901 to 1902), then went into the Army Reserve in 1905, and his 12 years ended on 26 October 1908.",
+    "His life after 1908 has not been traced yet."
+   ],
+   "facts": [
+    [
+     "Work",
+     "carter, then soldier"
+    ],
+    [
+     "Army",
+     "Private 5151, Dorsetshire Regiment, 1896 to 1908 (likely him)"
+    ],
+    [
+     "Served abroad",
+     "Malta 1897 to 1898; India 1898 to 1905"
+    ],
+    [
+     "Looks",
+     "5 ft 11, fresh complexion, hazel eyes, brown hair"
+    ]
+   ],
+   "x": "soldier in Malta and India, 1896 to 1905 (likely)",
+   "direct": false,
+   "parents": [
+    "andrew",
+    "martha"
+   ],
+   "photos": [
+    "charles-attestation-1896",
+    "charles-description-1896",
+    "charles-service-1896"
+   ],
+   "note": "He is proven to be Andrew James's brother. That the soldier Charles Pitman is him is likely: right name, birthplace and age, but the Army papers don't name his parents."
+  },
+  "ann-eliza-pitman-1879": {
+   "id": "ann-eliza-pitman-1879",
+   "name": "Ann Eliza Pitman",
+   "short": "Ann",
+   "sex": "f",
+   "by": 1879,
+   "years": "1879 to ?",
+   "born": "born early 1879, Blandford",
+   "rel": "Andrew James's sister",
+   "relBrad": "Paul's 2x great-aunt",
+   "sure": "proven",
+   "sibOf": "andrew-james",
+   "story": [
+    "Ann Eliza was born early in 1879 and baptised at Blandford Forum. She was a baby of 2 in 1881 and was living with her mother and stepfather in Bryanston Street in 1891. Her later life has not been traced yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "andrew",
+    "martha"
+   ]
+  },
+  "william-john-short-1883": {
+   "id": "william-john-short-1883",
+   "name": "William John Short",
+   "short": "William",
+   "sex": "m",
+   "by": 1883,
+   "years": "1883 to ?",
+   "born": "born 1883, Sturminster Newton",
+   "rel": "Beatrice's brother",
+   "relBrad": "Paul's 2x great-uncle",
+   "sure": "proven",
+   "sibOf": "beatrice",
+   "story": [
+    "William John's birth was registered in the Sturminster district in the summer of 1883. He was 7 and at school in 1891, and in 1911 he was 27, single, a farm labourer, and still living with his parents at Glue Hill.",
+    "In March 1931 a Mr William Short of Sturminster Newton married Miss Mabel Chambers at the Primitive Methodist Chapel there, and the best man was Harold Pitman of Sturminster Newton, Beatrice's son. That makes it very likely the groom was William John, Harold's uncle, marrying at about 47 (Western Gazette, 13 March 1931). How sure: Likely."
+   ],
+   "facts": [
+    [
+     "Work",
+     "farm labourer"
+    ]
+   ],
+   "x": "married Mabel Chambers in 1931 (likely)",
+   "direct": false,
+   "parents": [
+    "william-short",
+    "mary-jane-newman"
+   ]
+  },
+  "walter-short-1885": {
+   "id": "walter-short-1885",
+   "name": "Walter Short",
+   "short": "Walter",
+   "sex": "m",
+   "by": 1885,
+   "years": "1885 to 1958?",
+   "born": "born 23 November 1885, Sturminster Newton",
+   "rel": "Beatrice's brother",
+   "relBrad": "Paul's 2x great-uncle",
+   "sure": "proven",
+   "sibOf": "beatrice",
+   "story": [
+    "Walter was Beatrice's youngest brother. In 1911 he was a blacksmith's striker, the man who swings the big hammer for the blacksmith. In 1921 he was working for his father on the small holding at Glue Hill, where his nephew Leonard was living too.",
+    "On 23 August 1930, aged 44, he married Florence Legg, Elsie's mother. So Leonard's uncle became Leonard's stepfather-in-law. In 1939 Walter and Florence lived at 96 Glue Hill.",
+    "A Walter Short of the right age died in the Weymouth district in 1958, the year the old printed tree gives, but this has not been checked."
+   ],
+   "facts": [
+    [
+     "Work",
+     "blacksmith's striker, then farm labourer"
+    ],
+    [
+     "Married",
+     "Florence Beatrice Legg, 23 August 1930"
+    ],
+    [
+     "Home in 1939",
+     "96 Glue Hill, Sturminster Newton"
+    ]
+   ],
+   "x": "married Florence Legg, Elsie's mother, in 1930",
+   "direct": false,
+   "parents": [
+    "william-short",
+    "mary-jane-newman"
+   ]
+  },
+  "may-louisa-pitman-1903": {
+   "id": "may-louisa-pitman-1903",
+   "name": "May Louisa Pitman",
+   "short": "May",
+   "sex": "f",
+   "by": 1903,
+   "years": "1903 to 1943?",
+   "born": "born 15 May 1903, Blandford",
+   "rel": "Leonard's sister",
+   "relBrad": "Paul's great-aunt",
+   "sure": "proven",
+   "sibOf": "leonard",
+   "story": [
+    "May Louisa was Andrew James and Beatrice's first child, born in Blandford on 15 May 1903. She was 7 in 1911, at home in Hinton St Mary. She was 12 when her father went missing at Gallipoli.",
+    "New (2 December 2026): late in 1926 May Pitman married Charles C. Coles in the Sturminster district (marriage index, October to December 1926, volume 5A, page 538). In the 1939 Register she is May L. Coles, born 15 May 1903, her exact birthday, a married woman doing unpaid domestic duties at West End, Sturminster Newton. How sure: Proven (the 1939 Register gives her exact date of birth).",
+    "A May L. Coles died in the Sturminster district in July to September 1943, aged 40 (death index, volume 5A, page 177). The name, age and place all fit, so this is very probably May, who would have been 40. How sure: Likely; her death certificate would prove it."
+   ],
+   "facts": [
+    [
+     "Married",
+     "Charles C. Coles, late 1926, Sturminster district"
+    ],
+    [
+     "Home in 1939",
+     "West End, Sturminster Newton"
+    ],
+    [
+     "Died",
+     "probably July to September 1943, Sturminster district, aged 40 (Likely)"
+    ]
+   ],
+   "x": "married Charles C. Coles in 1926",
+   "direct": false,
+   "parents": [
+    "andrew-james",
+    "beatrice"
+   ]
+  },
+  "philip-pitman-1905": {
+   "id": "philip-pitman-1905",
+   "name": "Philip Pitman",
+   "short": "Philip",
+   "sex": "m",
+   "by": 1905,
+   "years": "1905 to 1979",
+   "born": "born 15 July 1905, Blandford",
+   "rel": "Leonard's brother",
+   "relBrad": "Paul's great-uncle",
+   "sure": "proven",
+   "sibOf": "leonard",
+   "story": [
+    "Philip was born at 51 Dorset Street, Blandford, and a local paper printed the notice of his birth. In 1921, aged 15, he was a builder's labourer for Mr S. Clarke, following his father into the building trade.",
+    "He married Eileen Hunt early in 1936, in the Shaftesbury district. The old printed tree gives her full name as Eileen Maud Mary Hunt, 1917 to 1998.",
+    "Philip died in 1979, and his death was registered in the Yeovil district. A memorial plaque for him is recorded at St Mary's, Gillingham, in north Dorset."
+   ],
+   "facts": [
+    [
+     "Work",
+     "builder's labourer (1921)"
+    ],
+    [
+     "Married",
+     "Eileen Hunt, early 1936, Shaftesbury district"
+    ],
+    [
+     "Died",
+     "1979, Yeovil district"
+    ],
+    [
+     "Memorial",
+     "St Mary's, Gillingham"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "andrew-james",
+    "beatrice"
+   ]
+  },
+  "harold-pitman-1908": {
+   "id": "harold-pitman-1908",
+   "name": "Harold Pitman",
+   "short": "Harold",
+   "sex": "m",
+   "by": 1908,
+   "years": "1908 to 1985",
+   "born": "born 28 March 1908, Sturminster Newton",
+   "rel": "Leonard's brother",
+   "relBrad": "Paul's great-uncle",
+   "sure": "proven",
+   "sibOf": "leonard",
+   "story": [
+    "Harold was the first child born after the family moved to the Sturminster Newton area. He was 13 in 1921, living with his widowed mother at The Common.",
+    "He died on 2 April 1985, aged 77. His headstone at St Mary's, Motcombe, near Shaftesbury, says \"My dear husband\"."
+   ],
+   "facts": [
+    [
+     "Died",
+     "2 April 1985, aged 77"
+    ],
+    [
+     "Buried",
+     "St Mary's, Motcombe (headstone)"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "andrew-james",
+    "beatrice"
+   ]
+  },
+  "lilian-mary-pitman-1911": {
+   "id": "lilian-mary-pitman-1911",
+   "name": "Lilian Mary Pitman",
+   "short": "Lilian",
+   "sex": "f",
+   "by": 1911,
+   "years": "1911 to 1917",
+   "born": "born 30 March 1911, Hinton St Mary",
+   "rel": "Leonard's sister",
+   "relBrad": "Paul's great-aunt",
+   "sure": "proven",
+   "sibOf": "leonard",
+   "story": [
+    "Lilian Mary was born at Hinton St Mary a few days before the 1911 census, which lists her simply as \"Mary\".",
+    "She died on 8 December 1917, aged 6, two years after her father went missing. The small iron cross on her grave gives the exact date."
+   ],
+   "facts": [
+    [
+     "Died",
+     "8 December 1917, aged 6"
+    ]
+   ],
+   "x": "died 8 December 1917, aged 6",
+   "direct": false,
+   "parents": [
+    "andrew-james",
+    "beatrice"
+   ]
+  },
+  "percy-pitman-1917": {
+   "id": "percy-pitman-1917",
+   "name": "Percy Pitman",
+   "short": "Percy",
+   "sex": "m",
+   "by": 1917,
+   "years": "1917 to 2006?",
+   "born": "birth registered early 1917, Sturminster district",
+   "rel": "Leonard's brother",
+   "relBrad": "Paul's great-uncle",
+   "sure": "proven",
+   "sibOf": "leonard",
+   "story": [
+    "Percy was the youngest. His birth was registered in the Sturminster district early in 1917, and he was 4 in 1921, living with his mother at The Common.",
+    "A Percy Pitman married Elsie M. Lewis in the Sturminster district in the spring of 1939, which is probably him. The old printed tree gives his dates as 1917 to 2006."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "andrew-james",
+    "beatrice"
+   ]
+  },
+  "edith-davis-c1883": {
+   "id": "edith-davis-c1883",
+   "name": "Edith Davis",
+   "short": "Edith",
+   "sex": "f",
+   "by": 1883,
+   "years": "born about 1883",
+   "born": "born about 1883, Dorchester",
+   "rel": "Florence's half-sister",
+   "relBrad": "Paul's 2x great-aunt",
+   "sure": "proven",
+   "sibOf": "florence",
+   "story": [
+    "Edith was Ann Emily's daughter from before either of her marriages. No father is named for her. In 1891 she was 8 and living with her mother, Florence and Robert Collins at Cheselbourne, written down as Robert's daughter."
+   ],
+   "facts": [],
+   "x": "half-sister, Ann Emily's daughter before her marriages",
+   "direct": false,
+   "parents": [
+    "ann-emily"
+   ],
+   "parentsText": "father not named"
+  },
+  "william-collins-c1890": {
+   "id": "william-collins-c1890",
+   "name": "William Collins",
+   "short": "William",
+   "sex": "m",
+   "by": 1890,
+   "years": "born about 1890",
+   "born": "born about 1890, Piddlehinton",
+   "rel": "Florence's half-brother",
+   "relBrad": "Paul's 2x great-uncle",
+   "sure": "proven",
+   "sibOf": "florence",
+   "story": [
+    "William was Robert and Ann Emily's first son together. He was 1 in 1891 at Cheselbourne. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "half-brother",
+   "direct": false,
+   "parents": [
+    "ann-emily",
+    "robert-collins"
+   ]
+  },
+  "alfred-james-collins-c1892": {
+   "id": "alfred-james-collins-c1892",
+   "name": "Alfred James Collins",
+   "short": "Alfred",
+   "sex": "m",
+   "by": 1892,
+   "years": "born about 1892",
+   "born": "born about 1892, Batcombe",
+   "rel": "Florence's half-brother",
+   "relBrad": "Paul's 2x great-uncle",
+   "sure": "proven",
+   "sibOf": "florence",
+   "story": [
+    "In 1911 Alfred James was 19 and working in the dairy with his parents at Bradford Abbas. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "half-brother",
+   "direct": false,
+   "parents": [
+    "ann-emily",
+    "robert-collins"
+   ]
+  },
+  "elizabeth-collins-c1894": {
+   "id": "elizabeth-collins-c1894",
+   "name": "Elizabeth Collins",
+   "short": "Elizabeth",
+   "sex": "f",
+   "by": 1894,
+   "years": "1894 to 1946",
+   "born": "born about 1894, Piddletrenthide",
+   "rel": "Florence's half-sister",
+   "relBrad": "Paul's 2x great-aunt",
+   "sure": "proven",
+   "sibOf": "florence",
+   "story": [
+    "Elizabeth grew up alongside Elsie at Bradford Abbas. In 1939 she was 44 and working as dairy help with Elsie at the Dairy House, Trent. She died early in 1946, and her death was registered in the Sturminster district."
+   ],
+   "facts": [
+    [
+     "Died",
+     "early 1946, Sturminster district"
+    ]
+   ],
+   "x": "half-sister; dairy help with Elsie at Trent in 1939",
+   "direct": false,
+   "parents": [
+    "ann-emily",
+    "robert-collins"
+   ]
+  },
+  "lily-rose-collins-c1897": {
+   "id": "lily-rose-collins-c1897",
+   "name": "Lily Rose Collins",
+   "short": "Lily",
+   "sex": "f",
+   "by": 1897,
+   "years": "born about 1897",
+   "born": "born about 1897, Piddletrenthide",
+   "rel": "Florence's half-sister",
+   "relBrad": "Paul's 2x great-aunt",
+   "sure": "proven",
+   "sibOf": "florence",
+   "story": [
+    "Lily Rose was 14 in 1911, at home in North Street, Bradford Abbas. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "half-sister",
+   "direct": false,
+   "parents": [
+    "ann-emily",
+    "robert-collins"
+   ]
+  },
+  "alice-kate-collins-1900": {
+   "id": "alice-kate-collins-1900",
+   "name": "Alice Kate Collins",
+   "short": "Alice",
+   "sex": "f",
+   "by": 1900,
+   "years": "1900 to 1901",
+   "born": "born spring 1900, Dorchester district",
+   "rel": "Florence's half-sister",
+   "relBrad": "Paul's 2x great-aunt",
+   "sure": "possible",
+   "sibOf": "florence",
+   "story": [
+    "The old printed tree lists an Alice K. Collins, born 1900. An Alice Kate Collins was born in the Dorchester district in the spring of 1900 and died there at the end of 1901, aged about 1. She may be one of the three children Robert and Ann Emily had lost by 1911, but this has not been checked."
+   ],
+   "facts": [],
+   "x": "probably died as a baby",
+   "direct": false,
+   "parents": [
+    "ann-emily",
+    "robert-collins"
+   ]
+  },
+  "frederick-collins-c1901": {
+   "id": "frederick-collins-c1901",
+   "name": "Frederick Collins",
+   "short": "Frederick",
+   "sex": "m",
+   "by": 1901,
+   "years": "born about 1901",
+   "born": "born about 1901, Chebbard, Dewlish",
+   "rel": "Florence's half-brother",
+   "relBrad": "Paul's 2x great-uncle",
+   "sure": "proven",
+   "sibOf": "florence",
+   "story": [
+    "Frederick was 10 in 1911, listed as Robert's son, but in 1921 the census called him Robert's stepson, so who his father was is not clear."
+   ],
+   "facts": [],
+   "x": "listed as Robert's son in 1911 but as his stepson in 1921",
+   "direct": false,
+   "parents": [
+    "ann-emily",
+    "robert-collins"
+   ]
+  },
+  "reginald-george-collins-1906": {
+   "id": "reginald-george-collins-1906",
+   "name": "Reginald George Collins",
+   "short": "Reginald",
+   "sex": "m",
+   "by": 1906,
+   "years": "1906 to 1994",
+   "born": "born about 1906",
+   "rel": "Florence's half-brother",
+   "relBrad": "Paul's 2x great-uncle",
+   "sure": "proven",
+   "sibOf": "florence",
+   "story": [
+    "Reginald George married in the Sherborne district early in 1927. The old printed tree gives his wife as Rosa Maud Hill (1907 to 1980). He died in 1994, and his death was registered in the Poole district."
+   ],
+   "facts": [
+    [
+     "Married",
+     "early 1927, Sherborne district (wife Rosa Maud Hill, from the printed tree)"
+    ],
+    [
+     "Died",
+     "1994, Poole district"
+    ]
+   ],
+   "x": "half-brother",
+   "direct": false,
+   "parents": [
+    "ann-emily",
+    "robert-collins"
+   ]
+  },
+  "charles-davis": {
+   "id": "charles-davis",
+   "name": "Charles Davis",
+   "short": "Charles",
+   "sex": "m",
+   "by": 1854,
+   "years": "born in the 1850s",
+   "born": "born about 1851 to 1857, Piddletrenthide",
+   "rel": "Ann Emily's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "proven",
+   "sibOf": "ann-emily",
+   "story": [
+    "Charles was Ann Emily's older brother. He was at home in Piddletrenthide in 1861 and 1871, but the two censuses give him different ages, so his birth year is not certain."
+   ],
+   "facts": [],
+   "x": "the 1861 and 1871 censuses give different ages",
+   "direct": false,
+   "parents": [
+    "robert-davis",
+    "edith-davis"
+   ]
+  },
+  "william-collins-c1855": {
+   "id": "william-collins-c1855",
+   "name": "William Collins",
+   "short": "William",
+   "sex": "m",
+   "by": 1855,
+   "years": "born about 1855",
+   "born": "born about 1855, Long Bredy",
+   "rel": "Robert's brother",
+   "relBrad": "not a blood relative",
+   "sure": "proven",
+   "sibOf": "robert-collins",
+   "story": [
+    "William was an older brother of Robert Collins, a child of William and Sarah Collins, found in the 1871 and 1881 censuses. Robert was Elsie's step-grandfather, so the Collins family are not blood relatives."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [],
+   "parentsText": "William and Sarah Collins"
+  },
+  "alfred-j-collins-c1857": {
+   "id": "alfred-j-collins-c1857",
+   "name": "Alfred J. Collins",
+   "short": "Alfred",
+   "sex": "m",
+   "by": 1857,
+   "years": "born about 1857",
+   "born": "born about 1857, Long Bredy",
+   "rel": "Robert's brother",
+   "relBrad": "not a blood relative",
+   "sure": "proven",
+   "sibOf": "robert-collins",
+   "story": [
+    "Alfred was an older brother of Robert Collins, a child of William and Sarah Collins, found in the 1871 and 1881 censuses. Robert was Elsie's step-grandfather, so the Collins family are not blood relatives."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [],
+   "parentsText": "William and Sarah Collins"
+  },
+  "elizabeth-collins-c1861": {
+   "id": "elizabeth-collins-c1861",
+   "name": "Elizabeth Collins",
+   "short": "Elizabeth",
+   "sex": "f",
+   "by": 1861,
+   "years": "born about 1861",
+   "born": "born about 1861, Hilton",
+   "rel": "Robert's sister",
+   "relBrad": "not a blood relative",
+   "sure": "proven",
+   "sibOf": "robert-collins",
+   "story": [
+    "Elizabeth was an older sister of Robert Collins, a child of William and Sarah Collins, found in the 1871 and 1881 censuses. Robert was Elsie's step-grandfather, so the Collins family are not blood relatives."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [],
+   "parentsText": "William and Sarah Collins"
+  },
+  "george-collins-c1862": {
+   "id": "george-collins-c1862",
+   "name": "George Collins",
+   "short": "George",
+   "sex": "m",
+   "by": 1862,
+   "years": "born about 1862",
+   "born": "born about 1862, Hilton",
+   "rel": "Robert's brother",
+   "relBrad": "not a blood relative",
+   "sure": "proven",
+   "sibOf": "robert-collins",
+   "story": [
+    "George was an older brother of Robert Collins, a child of William and Sarah Collins, found in the 1871 and 1881 censuses. Robert was Elsie's step-grandfather, so the Collins family are not blood relatives."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [],
+   "parentsText": "William and Sarah Collins"
+  },
+  "isaac-collins-c1865": {
+   "id": "isaac-collins-c1865",
+   "name": "Isaac Collins",
+   "short": "Isaac",
+   "sex": "m",
+   "by": 1865,
+   "years": "born about 1865",
+   "born": "born about 1865, Hilton",
+   "rel": "Robert's brother",
+   "relBrad": "not a blood relative",
+   "sure": "proven",
+   "sibOf": "robert-collins",
+   "story": [
+    "Isaac was an older brother of Robert Collins, a child of William and Sarah Collins, found in the 1871 and 1881 censuses. Robert was Elsie's step-grandfather, so the Collins family are not blood relatives."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [],
+   "parentsText": "William and Sarah Collins"
+  },
+  "roy-pitman-1929": {
+   "id": "roy-pitman-1929",
+   "name": "Roy Pitman",
+   "short": "Roy",
+   "sex": "m",
+   "by": 1929,
+   "years": "born 1929",
+   "born": "born spring 1929, Sturminster district",
+   "rel": "Vera's brother",
+   "relBrad": "Paul's uncle",
+   "sure": "proven",
+   "sibOf": "vera",
+   "story": [
+    "Roy was Leonard and Elsie's first child, born the spring after they married. The old printed tree says he married Florence Mary Drewer on 26 December 1949 at Chickerell, near Weymouth. The official marriage index confirms it: Roy Pitman and Florence M. Drewer, Weymouth district, October to December 1949 (volume 6A, page 1437). How sure: Proven."
+   ],
+   "facts": [
+    [
+     "Married",
+     "Florence Mary Drewer, 26 December 1949, Chickerell (printed tree; confirmed by the marriage index, Weymouth district)"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "leonard",
+    "elsie"
+   ]
+  },
+  "sheila-pitman-1938": {
+   "id": "sheila-pitman-1938",
+   "name": "Sheila F. R. Pitman",
+   "short": "Sheila",
+   "sex": "f",
+   "by": 1938,
+   "years": "born 1938",
+   "born": "born 4 November 1938, Sturminster district",
+   "rel": "Vera's sister",
+   "relBrad": "Paul's aunt",
+   "sure": "proven",
+   "sibOf": "vera",
+   "story": [
+    "Sheila was born on 4 November 1938 and was a baby at the Dairy House, Trent, in the 1939 Register. Her full initials were Sheila F. R. Pitman: the birth index lists her in the Sturminster district, October to December 1938, mother's maiden name Collins (volume 5A, page 263). The old printed tree says she married George R. Smith on 6 June 1959 at Brympton, near Yeovil. The official marriage index confirms the marriage: Sheila F. R. Pitman and George R. S. Smith, April to June 1959, registered in the Chard district (volume 7C, page 183). How sure: Proven."
+   ],
+   "facts": [
+    [
+     "Married",
+     "George R. S. Smith, 6 June 1959, Brympton (printed tree; confirmed by the marriage index, Chard district)"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "leonard",
+    "elsie"
+   ]
+  },
+  "patricia-pitman-1944": {
+   "id": "patricia-pitman-1944",
+   "name": "Patricia Ruth Pitman",
+   "short": "Patricia",
+   "sex": "f",
+   "by": 1944,
+   "years": "born 1944",
+   "born": "born spring 1944, Dorchester district",
+   "rel": "Vera's sister",
+   "relBrad": "Paul's aunt",
+   "sure": "proven",
+   "sibOf": "vera",
+   "story": [
+    "Patricia's birth was registered in the Dorchester district in the spring of 1944. The old printed tree says she married Richard John Hine (born 1942) on 5 October 1968 in Yeovil. That makes Richard John Hine Vera's brother-in-law.",
+    "In the family she is known as Ruth (from family knowledge). A family photo shows her with her dog."
+   ],
+   "facts": [
+    [
+     "Married",
+     "Richard John Hine, 5 October 1968, Yeovil (from the printed tree)"
+    ]
+   ],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "leonard",
+    "elsie"
+   ],
+   "photos": [
+    "album-patricia"
+   ],
+   "face": "face-patricia"
+  },
+  "martha-pitman": {
+   "id": "martha-pitman",
+   "name": "Martha Pitman",
+   "short": "Martha",
+   "sex": "f",
+   "gen": 9,
+   "years": "1771 to ?",
+   "by": 1771,
+   "born": "born 28 September 1771, Winterborne Stickland",
+   "rel": "Paul's 5x great-grandmother",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "martha",
+   "parents": [
+    "melchisedec-pitman",
+    "jane-ellis"
+   ],
+   "spouse": null,
+   "child": "thomas",
+   "facts": [
+    [
+     "Baptised",
+     "30 September 1771, Winterborne Stickland"
+    ],
+    [
+     "Parents",
+     "Melchisedec and Jane Pitman"
+    ],
+    [
+     "Son",
+     "Thomas Pitman, baptised 1800"
+    ]
+   ],
+   "note": ""
+  },
+  "melchisedec-pitman": {
+   "id": "melchisedec-pitman",
+   "name": "Melchisedec Pitman",
+   "short": "Melchisedec",
+   "sex": "m",
+   "gen": 10,
+   "years": "1740 to ?",
+   "by": 1740,
+   "born": "baptised January 1740, Charlton Marshall",
+   "rel": "Paul's 6x great-grandfather",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "melch",
+   "parents": [
+    "robert-pitman",
+    "mary-jones"
+   ],
+   "spouse": "jane-ellis",
+   "child": "martha-pitman",
+   "facts": [
+    [
+     "Baptised",
+     "January 1740 (1739 in the old calendar), Charlton Marshall"
+    ],
+    [
+     "Married",
+     "Jane Ellis, 2 July 1762, Winterborne Stickland"
+    ],
+    [
+     "Children",
+     "7 baptised at Stickland, 1763 to 1781"
+    ]
+   ],
+   "note": ""
+  },
+  "jane-ellis": {
+   "id": "jane-ellis",
+   "name": "Jane Ellis",
+   "short": "Jane",
+   "sex": "f",
+   "gen": 10,
+   "years": "? to ?",
+   "by": 1742,
+   "born": "not yet known",
+   "rel": "Paul's 6x great-grandmother",
+   "relBrad": "",
+   "sure": "proven",
+   "direct": true,
+   "sec": "melch",
+   "parents": [],
+   "spouse": "melchisedec-pitman",
+   "child": "martha-pitman",
+   "facts": [
+    [
+     "Married",
+     "Melchizedek Pitman, 2 July 1762, Winterborne Stickland"
+    ],
+    [
+     "Children",
+     "7 baptised at Stickland, 1763 to 1781"
+    ]
+   ],
+   "note": ""
+  },
+  "robert-pitman": {
+   "id": "robert-pitman",
+   "name": "Robert Pitman",
+   "short": "Robert",
+   "sex": "m",
+   "gen": 11,
+   "years": "? to ?",
+   "by": 1712,
+   "born": "not yet known",
+   "rel": "Paul's 7x great-grandfather",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "robert",
+   "parents": [],
+   "spouse": "mary-jones",
+   "child": "melchisedec-pitman",
+   "facts": [
+    [
+     "Married",
+     "Mary Jones, 24 April 1737, Spetisbury"
+    ],
+    [
+     "Children",
+     "Ann 1738, Melchisedec 1740, Matthew 1745, Martha 1747 (Charlton Marshall)"
+    ]
+   ],
+   "note": ""
+  },
+  "mary-jones": {
+   "id": "mary-jones",
+   "name": "Mary Jones",
+   "short": "Mary",
+   "sex": "f",
+   "gen": 11,
+   "years": "? to ?",
+   "by": 1715,
+   "born": "not yet known, lived at Charlton Marshall",
+   "rel": "Paul's 7x great-grandmother",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "robert",
+   "parents": [],
+   "spouse": "robert-pitman",
+   "child": "melchisedec-pitman",
+   "facts": [
+    [
+     "Married",
+     "Robert Pitman, 24 April 1737, Spetisbury"
+    ],
+    [
+     "Home",
+     "Charlton Marshall"
+    ]
+   ],
+   "note": ""
+  },
+  "andrew-riggs": {
+   "id": "andrew-riggs",
+   "name": "Andrew Riggs",
+   "short": "Andrew",
+   "sex": "m",
+   "gen": 9,
+   "years": "1759? to ?",
+   "by": 1759,
+   "born": "possibly baptised 25 February 1759, Winterborne Stickland",
+   "rel": "Paul's 5x great-grandfather",
+   "relBrad": "",
+   "sure": "proven",
+   "direct": true,
+   "sec": "riggs",
+   "parents": [
+    "joseph-riggs",
+    "mary-carely"
+   ],
+   "spouse": "ann-hathaway",
+   "child": "mary-anne",
+   "facts": [
+    [
+     "Married",
+     "Ann Hathaway, 6 July 1780, Shapwick"
+    ],
+    [
+     "Home in 1780",
+     "Tarrant Rawston"
+    ],
+    [
+     "Children found",
+     "Henry 1783, John 1785, William 1787, Mary Anne 1796"
+    ]
+   ],
+   "note": "His marriage and children are proven. His baptism and parents are only possible."
+  },
+  "ann-hathaway": {
+   "id": "ann-hathaway",
+   "name": "Ann Hathaway",
+   "short": "Ann",
+   "sex": "f",
+   "gen": 9,
+   "years": "1758 to ?",
+   "by": 1758,
+   "born": "baptised 10 March 1758, Shapwick",
+   "rel": "Paul's 5x great-grandmother",
+   "relBrad": "",
+   "sure": "proven",
+   "direct": true,
+   "sec": "riggs",
+   "parents": [
+    "joshua-hathaway",
+    "hannah-french"
+   ],
+   "spouse": "andrew-riggs",
+   "child": "mary-anne",
+   "facts": [
+    [
+     "Baptised",
+     "10 March 1758, Shapwick"
+    ],
+    [
+     "Married",
+     "Andrew Riggs, 6 July 1780, Shapwick"
+    ]
+   ],
+   "note": ""
+  },
+  "joseph-riggs": {
+   "id": "joseph-riggs",
+   "name": "Joseph Riggs",
+   "short": "Joseph",
+   "sex": "m",
+   "gen": 10,
+   "years": "? to ?",
+   "by": 1725,
+   "born": "not yet known, lived at Winterborne Stickland",
+   "rel": "Paul's 6x great-grandfather",
+   "relBrad": "",
+   "sure": "possible",
+   "direct": true,
+   "sec": "riggs2",
+   "parents": [],
+   "spouse": "mary-carely",
+   "child": "andrew-riggs",
+   "facts": [
+    [
+     "Married",
+     "Mary Carely, 11 April 1748, Winterborne Whitchurch"
+    ],
+    [
+     "Children",
+     "John 1752, Joseph 1754, Elizabeth 1757, Andrew 1759 (Stickland)"
+    ]
+   ],
+   "note": ""
+  },
+  "mary-carely": {
+   "id": "mary-carely",
+   "name": "Mary Carely",
+   "short": "Mary",
+   "sex": "f",
+   "gen": 10,
+   "years": "? to ?",
+   "by": 1727,
+   "born": "not yet known, lived at Winterborne Stickland",
+   "rel": "Paul's 6x great-grandmother",
+   "relBrad": "",
+   "sure": "possible",
+   "direct": true,
+   "sec": "riggs2",
+   "parents": [],
+   "spouse": "joseph-riggs",
+   "child": "andrew-riggs",
+   "facts": [
+    [
+     "Married",
+     "Joseph Riggs, 11 April 1748, Winterborne Whitchurch"
+    ]
+   ],
+   "note": ""
+  },
+  "joshua-hathaway": {
+   "id": "joshua-hathaway",
+   "name": "Joshua Hathaway",
+   "short": "Joshua",
+   "sex": "m",
+   "gen": 10,
+   "years": "? to ?",
+   "by": 1712,
+   "born": "not yet known, lived at Shapwick",
+   "rel": "Paul's 6x great-grandfather",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "hath",
+   "parents": [],
+   "spouse": "hannah-french",
+   "child": "ann-hathaway",
+   "facts": [
+    [
+     "Married",
+     "Hannah French, 13 April 1737, Shapwick"
+    ],
+    [
+     "Children found",
+     "Henry 1748, Joseph 1755, Ann 1758 (Shapwick)"
+    ]
+   ],
+   "note": "Written as Joseph at Ann's baptism."
+  },
+  "hannah-french": {
+   "id": "hannah-french",
+   "name": "Hannah French",
+   "short": "Hannah",
+   "sex": "f",
+   "gen": 10,
+   "years": "? to ?",
+   "by": 1715,
+   "born": "not yet known",
+   "rel": "Paul's 6x great-grandmother",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "hath",
+   "parents": [],
+   "spouse": "joshua-hathaway",
+   "child": "ann-hathaway",
+   "facts": [
+    [
+     "Married",
+     "Joshua Hathaway, 13 April 1737, Shapwick"
+    ]
+   ],
+   "note": ""
+  },
+  "richard-cox": {
+   "id": "richard-cox",
+   "name": "Richard Cox",
+   "short": "Richard",
+   "sex": "m",
+   "gen": 8,
+   "years": "? to ?",
+   "by": 1788,
+   "born": "not yet known",
+   "rel": "Paul's 4x great-grandfather",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "cox",
+   "parents": [],
+   "spouse": "elizabeth-eyres",
+   "child": "louisa",
+   "facts": [
+    [
+     "Married",
+     "Elizabeth Eyres, 21 April 1812, Okeford Fitzpaine"
+    ],
+    [
+     "Work",
+     "farm labourer (1841)"
+    ],
+    [
+     "Children found",
+     "Maria 1816, James 1820, Charlotte 1823, Louisa 1828"
+    ]
+   ],
+   "note": ""
+  },
+  "elizabeth-eyres": {
+   "id": "elizabeth-eyres",
+   "name": "Elizabeth Eyres",
+   "short": "Elizabeth",
+   "sex": "f",
+   "gen": 8,
+   "years": "? to ?",
+   "by": 1790,
+   "born": "not yet known",
+   "rel": "Paul's 4x great-grandmother",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "cox",
+   "parents": [],
+   "spouse": "richard-cox",
+   "child": "louisa",
+   "facts": [
+    [
+     "Married",
+     "Richard Cox, 21 April 1812, Okeford Fitzpaine"
+    ]
+   ],
+   "note": ""
+  },
+  "george-butt": {
+   "id": "george-butt",
+   "name": "George Butt",
+   "short": "George",
+   "sex": "m",
+   "gen": 7,
+   "years": "about 1807 to ?",
+   "by": 1807,
+   "born": "about 1807, Blandford",
+   "rel": "Paul's 3x great-grandfather",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "butt",
+   "parents": [],
+   "spouse": "eliza-kail",
+   "child": "martha",
+   "facts": [
+    [
+     "Married",
+     "Elizabeth Kail, July 1826, Blandford Forum"
+    ],
+    [
+     "Work",
+     "agricultural labourer"
+    ],
+    [
+     "Home in 1861",
+     "Salisbury Street, Blandford"
+    ]
+   ],
+   "note": ""
+  },
+  "eliza-kail": {
+   "id": "eliza-kail",
+   "name": "Eliza (Elizabeth) Kail",
+   "short": "Eliza",
+   "sex": "f",
+   "gen": 7,
+   "years": "about 1804 to ?",
+   "by": 1804,
+   "born": "about 1804, Long Crichel",
+   "rel": "Paul's 3x great-grandmother",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "butt",
+   "parents": [],
+   "spouse": "george-butt",
+   "child": "martha",
+   "facts": [
+    [
+     "Married",
+     "George Butt, July 1826, Blandford Forum"
+    ],
+    [
+     "Born at",
+     "Long Crichel (1851 census)"
+    ]
+   ],
+   "note": ""
+  },
+  "william-short": {
+   "id": "william-short",
+   "name": "William Short",
+   "short": "William",
+   "sex": "m",
+   "gen": 6,
+   "years": "about 1855 to ?",
+   "by": 1855,
+   "born": "about 1855, Sturminster Newton",
+   "rel": "Paul's 2x great-grandfather",
+   "relBrad": "",
+   "sure": "proven",
+   "direct": true,
+   "sec": "short",
+   "parents": [
+    "william-short-sr",
+    "priscilla-short"
+   ],
+   "spouse": "mary-jane-newman",
+   "child": "beatrice",
+   "facts": [
+    [
+     "Married",
+     "Mary Jane Newman, spring 1881, Sturminster district"
+    ],
+    [
+     "Work",
+     "woodman and farm labourer, later a small holding at Glue Hill"
+    ],
+    [
+     "Children",
+     "Beatrice 1881, William John 1883, Walter 1885"
+    ]
+   ],
+   "note": ""
+  },
+  "mary-jane-newman": {
+   "id": "mary-jane-newman",
+   "name": "Mary Jane Newman",
+   "short": "Mary",
+   "sex": "f",
+   "gen": 6,
+   "years": "1857 to ?",
+   "by": 1857,
+   "born": "baptised 27 September 1857, Hinton St Mary",
+   "rel": "Paul's 2x great-grandmother",
+   "relBrad": "",
+   "sure": "proven",
+   "direct": true,
+   "sec": "short",
+   "parents": [
+    "william-newman",
+    "elizabeth-newman"
+   ],
+   "spouse": "william-short",
+   "child": "beatrice",
+   "facts": [
+    [
+     "Baptised",
+     "27 September 1857, Hinton St Mary"
+    ],
+    [
+     "Work",
+     "glover as a girl"
+    ],
+    [
+     "Married",
+     "William Short, spring 1881"
+    ]
+   ],
+   "note": ""
+  },
+  "william-short-sr": {
+   "id": "william-short-sr",
+   "name": "William Short (the elder)",
+   "short": "William",
+   "sex": "m",
+   "gen": 7,
+   "years": "about 1820 to ?",
+   "by": 1820,
+   "born": "about 1820",
+   "rel": "Paul's 3x great-grandfather",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "short2",
+   "parents": [],
+   "spouse": "priscilla-short",
+   "child": "william-short",
+   "facts": [
+    [
+     "Work",
+     "farm labourer, later a carter"
+    ],
+    [
+     "Homes",
+     "Glow (Glue) Hill 1861; Hinton St Mary 1881"
+    ]
+   ],
+   "note": ""
+  },
+  "priscilla-short": {
+   "id": "priscilla-short",
+   "name": "Priscilla Short",
+   "short": "Priscilla",
+   "sex": "f",
+   "gen": 7,
+   "years": "about 1824 to ?",
+   "by": 1824,
+   "born": "about 1824",
+   "rel": "Paul's 3x great-grandmother",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "short2",
+   "parents": [],
+   "spouse": "william-short-sr",
+   "child": "william-short",
+   "facts": [
+    [
+     "Homes",
+     "Glow (Glue) Hill 1861; Hinton St Mary 1881"
+    ]
+   ],
+   "note": ""
+  },
+  "william-newman": {
+   "id": "william-newman",
+   "name": "William Newman",
+   "short": "William",
+   "sex": "m",
+   "gen": 7,
+   "years": "about 1827 to ?",
+   "by": 1827,
+   "born": "about 1827, Sturminster Newton",
+   "rel": "Paul's 3x great-grandfather",
+   "relBrad": "",
+   "sure": "proven",
+   "direct": true,
+   "sec": "newman",
+   "parents": [],
+   "spouse": "elizabeth-newman",
+   "child": "mary-jane-newman",
+   "facts": [
+    [
+     "Work",
+     "farm labourer"
+    ],
+    [
+     "Home in 1871",
+     "Hinton St Mary"
+    ]
+   ],
+   "note": ""
+  },
+  "elizabeth-newman": {
+   "id": "elizabeth-newman",
+   "name": "Elizabeth Newman",
+   "short": "Elizabeth",
+   "sex": "f",
+   "gen": 7,
+   "years": "about 1837 to ?",
+   "by": 1837,
+   "born": "about 1837, Marnhull",
+   "rel": "Paul's 3x great-grandmother",
+   "relBrad": "",
+   "sure": "proven",
+   "direct": true,
+   "sec": "newman",
+   "parents": [],
+   "spouse": "william-newman",
+   "child": "mary-jane-newman",
+   "facts": [
+    [
+     "Work",
+     "glover"
+    ],
+    [
+     "Home in 1871",
+     "Hinton St Mary"
+    ]
+   ],
+   "note": ""
+  },
+  "robert-davis": {
+   "id": "robert-davis",
+   "name": "Robert Davis",
+   "short": "Robert",
+   "sex": "m",
+   "gen": 7,
+   "years": "1826 to ?",
+   "by": 1826,
+   "born": "baptised 27 September 1826, Piddletrenthide",
+   "rel": "Paul's 3x great-grandfather",
+   "relBrad": "",
+   "sure": "proven",
+   "direct": true,
+   "sec": "davis",
+   "parents": [
+    "james-davis",
+    "mary-davis"
+   ],
+   "spouse": "edith-davis",
+   "child": "ann-emily",
+   "facts": [
+    [
+     "Baptised",
+     "27 September 1826, All Saints, Piddletrenthide"
+    ],
+    [
+     "Work",
+     "farm labourer, later a groom"
+    ],
+    [
+     "Children found",
+     "Charles and Ann Emily"
+    ]
+   ],
+   "note": ""
+  },
+  "edith-davis": {
+   "id": "edith-davis",
+   "name": "Edith Davis",
+   "short": "Edith",
+   "sex": "f",
+   "gen": 7,
+   "years": "about 1828 to ?",
+   "by": 1828,
+   "born": "about 1828",
+   "rel": "Paul's 3x great-grandmother",
+   "relBrad": "",
+   "sure": "proven",
+   "direct": true,
+   "sec": "davis",
+   "parents": [],
+   "spouse": "robert-davis",
+   "child": "ann-emily",
+   "facts": [
+    [
+     "Maiden name",
+     "possibly Eastmeat (marriage index, early 1850)"
+    ],
+    [
+     "Home",
+     "Piddletrenthide"
+    ]
+   ],
+   "note": "She is proven as Ann Emily's mother. Her maiden name is only possible."
+  },
+  "james-davis": {
+   "id": "james-davis",
+   "name": "James Davis",
+   "short": "James",
+   "sex": "m",
+   "gen": 8,
+   "years": "? to ?",
+   "by": 1800,
+   "born": "not yet known",
+   "rel": "Paul's 4x great-grandfather",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "davis2",
+   "parents": [],
+   "spouse": "mary-davis",
+   "child": "robert-davis",
+   "facts": [
+    [
+     "Work",
+     "labourer (1826)"
+    ],
+    [
+     "Home",
+     "Piddletrenthide"
+    ]
+   ],
+   "note": ""
+  },
+  "mary-davis": {
+   "id": "mary-davis",
+   "name": "Mary Davis",
+   "short": "Mary",
+   "sex": "f",
+   "gen": 8,
+   "years": "? to ?",
+   "by": 1802,
+   "born": "not yet known",
+   "rel": "Paul's 4x great-grandmother",
+   "relBrad": "",
+   "sure": "likely",
+   "direct": true,
+   "sec": "davis2",
+   "parents": [],
+   "spouse": "james-davis",
+   "child": "robert-davis",
+   "facts": [
+    [
+     "Home",
+     "Piddletrenthide"
+    ]
+   ],
+   "note": ""
+  },
+  "john-pitman-1763": {
+   "id": "john-pitman-1763",
+   "name": "John Pitman",
+   "short": "John",
+   "sex": "m",
+   "by": 1763,
+   "years": "born 1763",
+   "born": "baptised 24 February 1763, Winterborne Stickland",
+   "rel": "Martha's brother",
+   "relBrad": "Paul's 6x great-uncle",
+   "sure": "proven",
+   "sibOf": "martha-pitman",
+   "story": [
+    "John was the eldest child of Melchisedec and Jane, baptised about seven months after their wedding. Nothing more has been found about him yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "melchisedec-pitman",
+    "jane-ellis"
+   ]
+  },
+  "thomas-pitman-1769": {
+   "id": "thomas-pitman-1769",
+   "name": "Thomas Pitman",
+   "short": "Thomas",
+   "sex": "m",
+   "by": 1769,
+   "years": "born 1769",
+   "born": "baptised 12 June 1769, Winterborne Stickland",
+   "rel": "Martha's brother",
+   "relBrad": "Paul's 6x great-uncle",
+   "sure": "proven",
+   "sibOf": "martha-pitman",
+   "story": [
+    "Thomas was baptised at Stickland in June 1769. He shared his name with Martha's son, Thomas, born in 1800. Nothing more has been found about him yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "melchisedec-pitman",
+    "jane-ellis"
+   ]
+  },
+  "jane-pitman-1774": {
+   "id": "jane-pitman-1774",
+   "name": "Jane Pitman",
+   "short": "Jane",
+   "sex": "f",
+   "by": 1774,
+   "years": "born 1774",
+   "born": "born 5 September 1774, Winterborne Stickland",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 6x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha-pitman",
+   "story": [
+    "Jane was born on 5 September 1774 and baptised the next day. She was named after her mother. Nothing more has been found about her yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "melchisedec-pitman",
+    "jane-ellis"
+   ]
+  },
+  "betty-pitman-1777": {
+   "id": "betty-pitman-1777",
+   "name": "Betty Pitman",
+   "short": "Betty",
+   "sex": "f",
+   "by": 1777,
+   "years": "1777 to 1778?",
+   "born": "born 11 January 1777, Winterborne Stickland",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 6x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha-pitman",
+   "story": [
+    "Betty was born on 11 January 1777 and baptised the next day. A Betty Pitman was buried at Stickland in 1778, and the next baby girl, born that December, was also named Betty, so this first Betty probably died as a baby."
+   ],
+   "facts": [],
+   "x": "probably died as a baby",
+   "direct": false,
+   "parents": [
+    "melchisedec-pitman",
+    "jane-ellis"
+   ]
+  },
+  "betty-pitman-1778": {
+   "id": "betty-pitman-1778",
+   "name": "Betty Pitman",
+   "short": "Betty",
+   "sex": "f",
+   "by": 1778,
+   "years": "born 1778",
+   "born": "born 11 December 1778, Winterborne Stickland",
+   "rel": "Martha's sister",
+   "relBrad": "Paul's 6x great-aunt",
+   "sure": "proven",
+   "sibOf": "martha-pitman",
+   "story": [
+    "This second Betty was born on 11 December 1778 and baptised two days later. Families often gave a new baby the name of a child who had died. Nothing more has been found about her yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "melchisedec-pitman",
+    "jane-ellis"
+   ]
+  },
+  "william-pitman-1781": {
+   "id": "william-pitman-1781",
+   "name": "William Pitman",
+   "short": "William",
+   "sex": "m",
+   "by": 1781,
+   "years": "born 1781",
+   "born": "baptised 25 November 1781, Winterborne Stickland",
+   "rel": "Martha's brother",
+   "relBrad": "Paul's 6x great-uncle",
+   "sure": "proven",
+   "sibOf": "martha-pitman",
+   "story": [
+    "William was the youngest child found, baptised in November 1781. Nothing more has been found about him yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "melchisedec-pitman",
+    "jane-ellis"
+   ]
+  },
+  "ann-pitman-1738": {
+   "id": "ann-pitman-1738",
+   "name": "Ann Pitman",
+   "short": "Ann",
+   "sex": "f",
+   "by": 1738,
+   "years": "baptised 1738",
+   "born": "baptised 1738, Charlton Marshall",
+   "rel": "Melchisedec's sister",
+   "relBrad": "Paul's 7x great-aunt",
+   "sure": "proven",
+   "sibOf": "melchisedec-pitman",
+   "story": [
+    "Ann was the first child of Robert and Mary, baptised at Charlton Marshall in 1738. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "robert-pitman",
+    "mary-jones"
+   ]
+  },
+  "matthew-pitman-1745": {
+   "id": "matthew-pitman-1745",
+   "name": "Matthew Pitman",
+   "short": "Matthew",
+   "sex": "m",
+   "by": 1745,
+   "years": "baptised 1745",
+   "born": "baptised 1745, Charlton Marshall",
+   "rel": "Melchisedec's brother",
+   "relBrad": "Paul's 7x great-uncle",
+   "sure": "proven",
+   "sibOf": "melchisedec-pitman",
+   "story": [
+    "Matthew was baptised at Charlton Marshall in 1745. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "robert-pitman",
+    "mary-jones"
+   ]
+  },
+  "martha-pitman-1747": {
+   "id": "martha-pitman-1747",
+   "name": "Martha Pitman",
+   "short": "Martha",
+   "sex": "f",
+   "by": 1747,
+   "years": "baptised 1747",
+   "born": "baptised 1747, Charlton Marshall",
+   "rel": "Melchisedec's sister",
+   "relBrad": "Paul's 7x great-aunt",
+   "sure": "proven",
+   "sibOf": "melchisedec-pitman",
+   "story": [
+    "Martha was baptised at Charlton Marshall in 1747. A Martha Pitman was buried there in 1772, which may be her. Melchisedec named his own daughter Martha in 1771. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "robert-pitman",
+    "mary-jones"
+   ]
+  },
+  "john-riggs-1752": {
+   "id": "john-riggs-1752",
+   "name": "John Riggs",
+   "short": "John",
+   "sex": "m",
+   "by": 1752,
+   "years": "baptised 1752",
+   "born": "baptised 1752, Winterborne Stickland",
+   "rel": "Andrew's brother",
+   "relBrad": "Paul's 6x great-uncle",
+   "sure": "possible",
+   "sibOf": "andrew-riggs",
+   "story": [
+    "John was the eldest child of Joseph and Mary Riggs, baptised at Winterborne Stickland in 1752. Nothing more has been found yet. Like Andrew's link to Joseph and Mary, this is only possible."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "joseph-riggs",
+    "mary-carely"
+   ],
+   "parentsText": ""
+  },
+  "joseph-riggs-1754": {
+   "id": "joseph-riggs-1754",
+   "name": "Joseph Riggs",
+   "short": "Joseph",
+   "sex": "m",
+   "by": 1754,
+   "years": "baptised 1754",
+   "born": "baptised 1754, Winterborne Stickland",
+   "rel": "Andrew's brother",
+   "relBrad": "Paul's 6x great-uncle",
+   "sure": "possible",
+   "sibOf": "andrew-riggs",
+   "story": [
+    "Joseph was baptised at Winterborne Stickland in 1754 and named after his father. Nothing more has been found yet. Like Andrew's link to Joseph and Mary, this is only possible."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "joseph-riggs",
+    "mary-carely"
+   ],
+   "parentsText": ""
+  },
+  "elizabeth-riggs-1757": {
+   "id": "elizabeth-riggs-1757",
+   "name": "Elizabeth Riggs",
+   "short": "Elizabeth",
+   "sex": "f",
+   "by": 1757,
+   "years": "baptised 1757",
+   "born": "baptised 1757, Winterborne Stickland",
+   "rel": "Andrew's sister",
+   "relBrad": "Paul's 6x great-aunt",
+   "sure": "possible",
+   "sibOf": "andrew-riggs",
+   "story": [
+    "Elizabeth was baptised at Winterborne Stickland in 1757. Nothing more has been found yet. Like Andrew's link to Joseph and Mary, this is only possible."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "joseph-riggs",
+    "mary-carely"
+   ],
+   "parentsText": ""
+  },
+  "henry-hathaway-1748": {
+   "id": "henry-hathaway-1748",
+   "name": "Henry Hathaway",
+   "short": "Henry",
+   "sex": "m",
+   "by": 1748,
+   "years": "baptised 1748",
+   "born": "baptised 1748, Shapwick",
+   "rel": "Ann's brother",
+   "relBrad": "Paul's 6x great-uncle",
+   "sure": "likely",
+   "sibOf": "ann-hathaway",
+   "story": [
+    "Henry was baptised at Shapwick in 1748. His father is written as Joshua. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "joshua-hathaway",
+    "hannah-french"
+   ]
+  },
+  "joseph-hathaway-1755": {
+   "id": "joseph-hathaway-1755",
+   "name": "Joseph Hathaway",
+   "short": "Joseph",
+   "sex": "m",
+   "by": 1755,
+   "years": "baptised 1755",
+   "born": "baptised 1755, Shapwick",
+   "rel": "Ann's brother",
+   "relBrad": "Paul's 6x great-uncle",
+   "sure": "likely",
+   "sibOf": "ann-hathaway",
+   "story": [
+    "Joseph was baptised at Shapwick in 1755, son of Joseph and Hannah. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "joshua-hathaway",
+    "hannah-french"
+   ]
+  },
+  "eliza-short-c1842": {
+   "id": "eliza-short-c1842",
+   "name": "Eliza Short",
+   "short": "Eliza",
+   "sex": "f",
+   "by": 1842,
+   "years": "born about 1842",
+   "born": "born about 1842",
+   "rel": "William's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "likely",
+   "sibOf": "william-short",
+   "story": [
+    "Eliza was a child of William and Priscilla Short, found in the 1861 or 1881 census. Because William and Priscilla are only probably Beatrice's grandparents, this is marked \"likely\"."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-short-sr",
+    "priscilla-short"
+   ]
+  },
+  "louisa-short-c1846": {
+   "id": "louisa-short-c1846",
+   "name": "Louisa Short",
+   "short": "Louisa",
+   "sex": "f",
+   "by": 1846,
+   "years": "born about 1846",
+   "born": "born about 1846",
+   "rel": "William's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "likely",
+   "sibOf": "william-short",
+   "story": [
+    "Louisa was a child of William and Priscilla Short, found in the 1861 or 1881 census. In 1881 she was a widow and a glover, back living with her parents at Hinton St Mary. Because William and Priscilla are only probably Beatrice's grandparents, this is marked \"likely\"."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-short-sr",
+    "priscilla-short"
+   ]
+  },
+  "phoebe-short-c1852": {
+   "id": "phoebe-short-c1852",
+   "name": "Phoebe Short",
+   "short": "Phoebe",
+   "sex": "f",
+   "by": 1852,
+   "years": "born about 1852",
+   "born": "born about 1852",
+   "rel": "William's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "likely",
+   "sibOf": "william-short",
+   "story": [
+    "Phoebe was a child of William and Priscilla Short, found in the 1861 or 1881 census. In 1881 she was 29, single and a glover. Because William and Priscilla are only probably Beatrice's grandparents, this is marked \"likely\"."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-short-sr",
+    "priscilla-short"
+   ]
+  },
+  "joseph-short-c1853": {
+   "id": "joseph-short-c1853",
+   "name": "Joseph Short",
+   "short": "Joseph",
+   "sex": "m",
+   "by": 1853,
+   "years": "born about 1853",
+   "born": "born about 1853",
+   "rel": "William's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "likely",
+   "sibOf": "william-short",
+   "story": [
+    "Joseph was a child of William and Priscilla Short, found in the 1861 or 1881 census. Because William and Priscilla are only probably Beatrice's grandparents, this is marked \"likely\"."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-short-sr",
+    "priscilla-short"
+   ]
+  },
+  "elizabeth-short-c1860": {
+   "id": "elizabeth-short-c1860",
+   "name": "Elizabeth Short",
+   "short": "Elizabeth",
+   "sex": "f",
+   "by": 1860,
+   "years": "born about 1860",
+   "born": "born about 1860",
+   "rel": "William's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "likely",
+   "sibOf": "william-short",
+   "story": [
+    "Elizabeth was a child of William and Priscilla Short, found in the 1861 or 1881 census. Because William and Priscilla are only probably Beatrice's grandparents, this is marked \"likely\"."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-short-sr",
+    "priscilla-short"
+   ]
+  },
+  "jesse-short-c1865": {
+   "id": "jesse-short-c1865",
+   "name": "Jesse Short",
+   "short": "Jesse",
+   "sex": "m",
+   "by": 1865,
+   "years": "born about 1865",
+   "born": "born about 1865",
+   "rel": "William's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "likely",
+   "sibOf": "william-short",
+   "story": [
+    "Jesse was a child of William and Priscilla Short, found in the 1861 or 1881 census. In 1881 he was 16 and a labourer. Because William and Priscilla are only probably Beatrice's grandparents, this is marked \"likely\"."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-short-sr",
+    "priscilla-short"
+   ]
+  },
+  "james-newman-c1860": {
+   "id": "james-newman-c1860",
+   "name": "James Newman",
+   "short": "James",
+   "sex": "m",
+   "by": 1860,
+   "years": "born about 1860",
+   "born": "born about 1860, Hinton St Mary",
+   "rel": "Mary's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "proven",
+   "sibOf": "mary-jane-newman",
+   "story": [
+    "James was a younger brother of Mary Jane, at home with the family at Hinton St Mary in 1871. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-newman",
+    "elizabeth-newman"
+   ]
+  },
+  "susan-newman-c1863": {
+   "id": "susan-newman-c1863",
+   "name": "Susan Newman",
+   "short": "Susan",
+   "sex": "f",
+   "by": 1863,
+   "years": "born about 1863",
+   "born": "born about 1863, Hinton St Mary",
+   "rel": "Mary's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "mary-jane-newman",
+   "story": [
+    "Susan was a younger sister of Mary Jane, at home with the family at Hinton St Mary in 1871. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-newman",
+    "elizabeth-newman"
+   ]
+  },
+  "lucy-newman-c1866": {
+   "id": "lucy-newman-c1866",
+   "name": "Lucy Newman",
+   "short": "Lucy",
+   "sex": "f",
+   "by": 1866,
+   "years": "born about 1866",
+   "born": "born about 1866, Hinton St Mary",
+   "rel": "Mary's sister",
+   "relBrad": "Paul's 3x great-aunt",
+   "sure": "proven",
+   "sibOf": "mary-jane-newman",
+   "story": [
+    "Lucy was a younger sister of Mary Jane, at home with the family at Hinton St Mary in 1871. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-newman",
+    "elizabeth-newman"
+   ]
+  },
+  "john-newman-c1868": {
+   "id": "john-newman-c1868",
+   "name": "John Newman",
+   "short": "John",
+   "sex": "m",
+   "by": 1868,
+   "years": "born about 1868",
+   "born": "born about 1868, Hinton St Mary",
+   "rel": "Mary's brother",
+   "relBrad": "Paul's 3x great-uncle",
+   "sure": "proven",
+   "sibOf": "mary-jane-newman",
+   "story": [
+    "John was a younger brother of Mary Jane, at home with the family at Hinton St Mary in 1871. Nothing more has been found yet."
+   ],
+   "facts": [],
+   "x": "",
+   "direct": false,
+   "parents": [
+    "william-newman",
+    "elizabeth-newman"
+   ]
+  }
+ },
+ "tree": [
+  {
+   "id": "c-brad",
+   "gen": 1,
+   "a": "brad",
+   "ap": "c-dad"
+  },
+  {
+   "id": "c-dad",
+   "gen": 2,
+   "a": "dad",
+   "b": "mum",
+   "ap": "c-nan"
+  },
+  {
+   "id": "c-nan",
+   "gen": 3,
+   "a": {
+    "u": "Paul's birth father: not known yet"
+   },
+   "b": "vera",
+   "bp": "c-leonard"
+  },
+  {
+   "id": "c-leonard",
+   "gen": 4,
+   "a": "leonard",
+   "b": "elsie",
+   "ap": "c-aj",
+   "bp": "c-florence"
+  },
+  {
+   "id": "c-aj",
+   "gen": 5,
+   "a": "andrew-james",
+   "b": "beatrice",
+   "ap": "c-andrew",
+   "bp": "c-short"
+  },
+  {
+   "id": "c-florence",
+   "gen": 5,
+   "a": {
+    "u": "Father not named"
+   },
+   "b": "florence",
+   "bp": "c-legg"
+  },
+  {
+   "id": "c-andrew",
+   "gen": 6,
+   "a": "andrew",
+   "b": "martha",
+   "ap": "c-elisha",
+   "bp": "c-butt"
+  },
+  {
+   "id": "c-short",
+   "gen": 6,
+   "a": "william-short",
+   "b": "mary-jane-newman",
+   "ap": "c-short2",
+   "bp": "c-newman",
+   "dash": "ap"
+  },
+  {
+   "id": "c-legg",
+   "gen": 6,
+   "a": "john-legg",
+   "b": "ann-emily",
+   "bp": "c-davis",
+   "step": "robert-collins"
+  },
+  {
+   "id": "c-elisha",
+   "gen": 7,
+   "a": "elisha",
+   "b": "louisa",
+   "ap": "c-thomas",
+   "bp": "c-cox"
+  },
+  {
+   "id": "c-butt",
+   "gen": 7,
+   "a": "george-butt",
+   "b": "eliza-kail"
+  },
+  {
+   "id": "c-short2",
+   "gen": 7,
+   "a": "william-short-sr",
+   "b": "priscilla-short"
+  },
+  {
+   "id": "c-newman",
+   "gen": 7,
+   "a": "william-newman",
+   "b": "elizabeth-newman"
+  },
+  {
+   "id": "c-davis",
+   "gen": 7,
+   "a": "robert-davis",
+   "b": "edith-davis",
+   "ap": "c-davis2"
+  },
+  {
+   "id": "c-thomas",
+   "gen": 8,
+   "a": "thomas",
+   "b": "mary-anne",
+   "ap": "c-martha",
+   "bp": "c-riggs"
+  },
+  {
+   "id": "c-cox",
+   "gen": 8,
+   "a": "richard-cox",
+   "b": "elizabeth-eyres"
+  },
+  {
+   "id": "c-davis2",
+   "gen": 8,
+   "a": "james-davis",
+   "b": "mary-davis"
+  },
+  {
+   "id": "c-martha",
+   "gen": 9,
+   "a": {
+    "u": "Father not named"
+   },
+   "b": "martha-pitman",
+   "bp": "c-melch"
+  },
+  {
+   "id": "c-riggs",
+   "gen": 9,
+   "a": "andrew-riggs",
+   "b": "ann-hathaway",
+   "ap": "c-riggs2",
+   "bp": "c-hath",
+   "dash": "ap"
+  },
+  {
+   "id": "c-melch",
+   "gen": 10,
+   "a": "melchisedec-pitman",
+   "b": "jane-ellis",
+   "ap": "c-robert"
+  },
+  {
+   "id": "c-riggs2",
+   "gen": 10,
+   "a": "joseph-riggs",
+   "b": "mary-carely"
+  },
+  {
+   "id": "c-hath",
+   "gen": 10,
+   "a": "joshua-hathaway",
+   "b": "hannah-french"
+  },
+  {
+   "id": "c-robert",
+   "gen": 11,
+   "a": "robert-pitman",
+   "b": "mary-jones"
+  }
+ ],
+ "earlier": {
+  "title": "Further back: the families before",
+  "intro": "The book's chapters start with Thomas and Mary Anne in 1821. These pages go further back, and fill in the parents of the wives who married into the family. The oldest couple found so far married in 1737, nearly 290 years ago. Each part says how sure we can be: proven, likely or possible.",
+  "sections": [
+   {
+    "id": "martha",
+    "h": "Martha Pitman, Thomas's mother",
+    "gen": 9,
+    "who": [
+     "martha-pitman"
+    ],
+    "ps": [
+     "Thomas Pitman's baptism in 1800 names only his mother, Martha Pitman. No father is written down, which usually meant that the parents were not married.",
+     "Only one Martha Pitman was baptised anywhere in Dorset between the 1760s and the 1780s, and she was baptised in Winterborne Stickland itself. She was born on 28 September 1771 and baptised two days later, on 30 September, the daughter of Melchisedec and Jane Pitman. She would have been 28 or 29 when Thomas was born.",
+     "No single document names Martha as both the 1771 baby and Thomas's mother, so this link is marked \"likely\". But the name, the village and her age all fit.",
+     "Martha grew up with brothers and sisters: John (1763), Thomas (1769), Jane (1774), two girls called Betty (1777 and 1778) and William (1781). A Betty Pitman was buried at Stickland in 1778, so the first Betty probably died as a baby, and the next girl was given the same name.",
+     "In 1851 an unmarried Elizabeth Pitman, aged 56, was living in Stickland with Thomas's son Henry, and the census calls her Henry's aunt. She may have been Martha's daughter, born about 1795, which would make her Thomas's older sister. When Martha died has not been found yet."
+    ]
+   },
+   {
+    "id": "melch",
+    "h": "Melchisedec Pitman and Jane Ellis",
+    "gen": 10,
+    "who": [
+     "melchisedec-pitman",
+     "jane-ellis"
+    ],
+    "ps": [
+     "Martha's father had the most unusual name in the whole family tree. Melchisedec is a priest-king in the Bible. The clerks spelled it in different ways, Melchizedek, Melchissedee and even \"Melcheredech\", but there was only one man of that name, which makes him easier to follow.",
+     "He was baptised at Charlton Marshall, a village on the River Stour just south of Blandford, in January 1740, the son of Robert and Mary Pitman. One index says 1 January 1740 and another 7 January 1739. Both can be right in a way: until 1752 the new year in England began on 25 March, so January 1739 written at the time is January 1740 in today's calendar.",
+     "On 2 July 1762 Melchizedek Pitman married Jane Ellis at Winterborne Stickland. The witnesses were Thomas Spinney and Elizabeth Satchell, who signed with a cross. Their first son, John, was baptised in Stickland the following February, and six more children followed over the next twenty years, the last, William, in 1781. Martha, born in 1771, was the third.",
+     "The link between the baby at Charlton Marshall and the bridegroom at Stickland is not written in one document. But it is the only baptism of a Melchisedec Pitman in Dorset, and Charlton Marshall is only about five miles from Stickland, so it is marked \"likely\". Where Jane Ellis came from, and when she and Melchisedec died, has not been found yet."
+    ]
+   },
+   {
+    "id": "robert",
+    "h": "Robert Pitman and Mary Jones, the oldest couple found",
+    "gen": 11,
+    "who": [
+     "robert-pitman",
+     "mary-jones"
+    ],
+    "ps": [
+     "Robert Pitman married Mary Jones on 24 April 1737 at Spetisbury, the next village down the Stour from Charlton Marshall. The register says Mary was from \"Charleton\", meaning Charlton Marshall. A second index gives the year as 1739, but their first child was baptised in 1738, so 1737 fits better.",
+     "Their children were baptised at Charlton Marshall: Ann (1738), Melchisedec (January 1740), Matthew (1745) and Martha (1747). A Mary Pitman was buried at Charlton Marshall in 1769 and a Martha Pitman in 1772. They may be the mother and the daughter, but the burial index does not say.",
+     "Robert and Mary are Paul's 7x great-grandparents, nine generations back from Paul. Where Robert was born has not been found yet."
+    ]
+   },
+   {
+    "id": "riggs",
+    "h": "Andrew Riggs and Ann Hathaway, Mary Anne's parents",
+    "gen": 9,
+    "who": [
+     "andrew-riggs",
+     "ann-hathaway"
+    ],
+    "ps": [
+     "Mary Anne Riggs, Thomas's wife, was baptised at Alton Pancras in 1796, the daughter of Andrew and Ann. Her parents married on 6 July 1780 at Shapwick, a village on the Stour below Blandford. Andrew Riggs came from Tarrant Rawston, and his bride was Ann Hathaway. The witnesses were Ann Cater and Henry White.",
+     "The best clue that this is the right couple comes from the Pitmans themselves. When Thomas and Mary Anne baptised a daughter in 1829, they named her Ann Hathaway Riggs Pitman: Mary Anne's mother's maiden name, then Mary Anne's own.",
+     "Andrew and Ann seem to have moved about for work. Children of an Andrew and Ann Riggs were baptised at Blandford Forum (Henry in 1783 and John in 1785) and at Child Okeford (William in 1787), and Mary Anne followed at Alton Pancras in 1796. The three boys are very likely Mary Anne's older brothers.",
+     "Ann Hathaway was baptised at Shapwick on 10 March 1758, the daughter of Joseph and Hannah Hathaway, so she was 22 when she married."
+    ]
+   },
+   {
+    "id": "riggs2",
+    "h": "Joseph Riggs and Mary Carely (possible)",
+    "gen": 10,
+    "who": [
+     "joseph-riggs",
+     "mary-carely"
+    ],
+    "ps": [
+     "Andrew Riggs may be the boy baptised at Winterborne Stickland on 25 February 1759, the son of Joseph and Mary Riggs. It is the only baptism of an Andrew Riggs found in Dorset in those years. But another Andrew Riggs married a Mary at Morden in 1782, so there were at least two men of that name, and this link is only marked \"possible\".",
+     "Joseph Riggs and Mary Carely, both of Stickland, married on 11 April 1748 at Winterborne Whitchurch, a few miles south. Their children were baptised at Stickland: John (1752), Joseph (1754), Elizabeth (1757) and Andrew (1759).",
+     "If this is right, Mary Anne was marrying in her father's home village when she married Thomas at Stickland in 1821."
+    ]
+   },
+   {
+    "id": "hath",
+    "h": "Joshua Hathaway and Hannah French",
+    "gen": 10,
+    "who": [
+     "joshua-hathaway",
+     "hannah-french"
+    ],
+    "ps": [
+     "Joshua Hathaway married Hannah French at Shapwick on 13 April 1737. Their children baptised at Shapwick include Henry (1748), Joseph (1755) and Ann (1758).",
+     "At Henry's baptism the father is written as Joshua, and at Ann's as Joseph. With the same mother's name and the same small parish, they are very likely one man whose name was misheard or misread. That is why this couple is marked \"likely\" and not \"proven\".",
+     "By chance, two couples on this side of the family married in the same spring of 1737 in neighbouring villages: Joshua and Hannah at Shapwick on 13 April, and Robert Pitman and Mary Jones at Spetisbury eleven days later."
+    ]
+   },
+   {
+    "id": "cox",
+    "h": "Richard Cox and Elizabeth Eyres, Louisa's parents",
+    "gen": 8,
+    "who": [
+     "richard-cox",
+     "elizabeth-eyres"
+    ],
+    "ps": [
+     "Louisa Cox's parents were Richard and Elizabeth Cox of Stickland. On 21 April 1812 Richard Cox, of Winterborne Stickland, married Elizabeth Eyres by banns at Okeford Fitzpaine, a few miles to the west.",
+     "Their children Maria (1816), James (1820), Charlotte (1823) and Louisa (1828) were all baptised at Stickland, with the parents written as Richard and Elizabeth. In 1841 Richard was a farm labourer, sharing a building with the Pitmans (Chapter 1).",
+     "There was another Richard Cox in Stickland, who married Jane Lane there in 1810. Because Louisa's mother was called Elizabeth, the 1812 marriage is the one that fits, so it is marked \"likely\"."
+    ]
+   },
+   {
+    "id": "butt",
+    "h": "George Butt and Eliza Kail, Martha's parents",
+    "gen": 7,
+    "who": [
+     "george-butt",
+     "eliza-kail"
+    ],
+    "ps": [
+     "Martha Butt's parents were George and Eliza Butt of Blandford. A George Butt married Elizabeth Kail at Blandford Forum in July 1826 (the two indexes give different days, the 9th and the 23rd). The baptisms of their first two children, Eliza (1828) and Jane (1831), name the mother as Elizabeth; later ones use Eliza, the short form.",
+     "In 1861 George was 54, an agricultural labourer born in Blandford, and Eliza was 57. In 1851 her birthplace was written as Long Crichel, a small village north-east of Blandford.",
+     "Life was hard for them. In 1851 Eliza and the younger children were in the Blandford workhouse (Chapter 3). George's own baptism is not certain, because several George Butts were born in and around Blandford between 1802 and 1809, and Eliza's baptism has not been found yet."
+    ]
+   },
+   {
+    "id": "short",
+    "h": "William Short and Mary Jane Newman, Beatrice's parents",
+    "gen": 6,
+    "who": [
+     "william-short",
+     "mary-jane-newman"
+    ],
+    "ps": [
+     "Beatrice Louise Short's parents married in the Sturminster district in the spring of 1881. William Short was born about 1855 in Sturminster Newton and worked all his life with wood and on the land: a \"laborer woodman\" in 1881, a wood labourer in 1891 and a farm labourer in 1911. By 1921 he had a small holding at Glue Hill, on the edge of Sturminster Newton, where his son Walter worked for him.",
+     "Mary Jane Newman was baptised at Hinton St Mary on 27 September 1857, the daughter of William Newman, a farm labourer, and his wife Elizabeth, who made gloves. In 1871, aged 13, Mary Jane was already a glover too.",
+     "William and Mary Jane had three children: Beatrice (1881), William John (1883) and Walter (1885). Their grandson Leonard Pitman was staying with them in 1911, aged 4, and was living with them again at Glue Hill in 1921. When William and Mary Jane died has not been checked yet."
+    ]
+   },
+   {
+    "id": "short2",
+    "h": "William and Priscilla Short (likely)",
+    "gen": 7,
+    "who": [
+     "william-short-sr",
+     "priscilla-short"
+    ],
+    "ps": [
+     "Two William Shorts were born around 1855 near Sturminster Newton, so care is needed. One was a grandson of Charles and Elizabeth Short, born at Hinton St Mary. The other was the son of William and Priscilla Short, who in 1861 lived at \"Glow Hill\", which is Glue Hill in Sturminster Newton.",
+     "Beatrice's father said he was born in Sturminster, not Hinton St Mary, and he later lived at Glue Hill himself. In 1881 the son of William and Priscilla was 26, single and a \"laborer woodman\", the same work Beatrice's father did. So William and Priscilla are probably Beatrice's grandparents. This is marked \"likely\".",
+     "In 1861 William senior was 41 and a farm labourer, and Priscilla was 36. Their children at home were Eliza, Louisa, Phoebe, Joseph, William and baby Elizabeth. By 1881 they lived at Hinton St Mary, where William, 61, was a carter, with several of their children and grandchildren."
+    ]
+   },
+   {
+    "id": "newman",
+    "h": "William and Elizabeth Newman, Mary Jane's parents",
+    "gen": 7,
+    "who": [
+     "william-newman",
+     "elizabeth-newman"
+    ],
+    "ps": [
+     "In 1871 the Newmans lived at Hinton St Mary. William Newman, 44, was a farm labourer, born in Sturminster Newton. Elizabeth, 34, was a glover, born at Marnhull. Their children at home were Mary Jane (13), James (11), Susan (8), Lucy (5) and John (3).",
+     "Glove making was common work for Dorset women and girls, sewing leather gloves at home. Mary Jane learned it from her mother. William and Elizabeth's own marriage and baptisms have not been searched for yet."
+    ]
+   },
+   {
+    "id": "davis",
+    "h": "Robert and Edith Davis, Ann Emily's parents",
+    "gen": 7,
+    "who": [
+     "robert-davis",
+     "edith-davis"
+    ],
+    "ps": [
+     "Ann Emily Davis's parents were Robert and Edith Davis of Piddletrenthide (Chapter 6). Robert was baptised at All Saints, Piddletrenthide, on 27 September 1826, the son of James and Mary Davis. His father was a labourer.",
+     "A Robert Davis married an Edith Eastmeat, as the index spells it, in the Dorchester district early in 1850. Piddletrenthide is in that district, and Edith was about 22, so it may be the right wedding, but it has not been checked against a certificate. Her maiden name is marked \"possible\".",
+     "In 1861 Robert, 35, was a farm labourer at Piddletrenthide, living with Edith (33), Charles and baby Ann Emily. In 1881 a Robert Davis, 56, born at Piddletrenthide, was a groom at Winterborne St Martin, in the same house where Ann was a servant."
+    ]
+   },
+   {
+    "id": "davis2",
+    "h": "James and Mary Davis, Robert's parents",
+    "gen": 8,
+    "who": [
+     "james-davis",
+     "mary-davis"
+    ],
+    "ps": [
+     "James and Mary Davis are named as Robert's parents at his baptism at Piddletrenthide in 1826, when James was a labourer. Robert's is the only baptism of a Robert Davis at Piddletrenthide in those years, so they are marked \"likely\". Nothing more has been searched for yet."
+    ]
+   }
+  ]
+ },
+ "mum": {
+  "name": "Nicola Pitman",
+  "first": "Nicola",
+  "maiden": "Bourne"
+ },
+ "military": [
+  {
+   "id": "andrew-james",
+   "name": "Andrew James Pitman",
+   "rel": "Paul's great-grandfather",
+   "war": "First World War, 1914 to 1915",
+   "sure": "proven",
+   "facts": [
+    [
+     "Regiment",
+     "5th (Service) Battalion, Dorsetshire Regiment, C Company"
+    ],
+    [
+     "Number and rank",
+     "12581, Lance-Corporal"
+    ],
+    [
+     "Joined",
+     "7 December 1914 at Sturminster Newton, aged 34, as a volunteer"
+    ],
+    [
+     "Went to",
+     "Gallipoli, Turkey: landed at Suvla Bay on 6 August 1915"
+    ],
+    [
+     "What happened",
+     "Wounded and missing in the attack on 21 August 1915. He was never found."
+    ],
+    [
+     "Remembered",
+     "Helles Memorial, Gallipoli. Medals: 1914–15 Star, British War Medal, Victory Medal"
+    ]
+   ],
+   "story": [
+    "Nobody made Andrew James go: he was 34, married with five children, and conscription didn't start until 1916. He signed up anyway, and the local paper reported it. Eight months later he was in the heat and flies of Gallipoli.",
+    "After he went missing, Beatrice waited months for news that never came. In 1921 she filled in the Army's medal form and wrote \"Wife now Widow\" in her own hand."
+   ],
+   "photos": [
+    "andrew-james-uniform",
+    "andrew-james-1915",
+    "attestation-1914",
+    "descriptive-report-1914",
+    "beatrice-wife-now-widow-1921"
+   ],
+   "more": [
+    "#story-andrew-james-beatrice",
+    "Read his chapter in The Pitman Book"
+   ]
+  },
+  {
+   "id": "charles-pitman-1876",
+   "name": "Charles Pitman",
+   "rel": "Andrew James's big brother, Paul's 2x great-uncle",
+   "war": "Regular Army, 1896 to 1908",
+   "sure": "likely",
+   "facts": [
+    [
+     "Regiment",
+     "Dorsetshire Regiment (2nd, then 1st Battalion)"
+    ],
+    [
+     "Number and rank",
+     "5151, Private (Lance-Corporal 1901 to 1902)"
+    ],
+    [
+     "Joined",
+     "27 October 1896 at Dorchester, aged 20, a carter"
+    ],
+    [
+     "Went to",
+     "Malta (1897 to 1898) and India (1898 to 1905)"
+    ],
+    [
+     "Left",
+     "Army Reserve 1905; his 12 years ended 26 October 1908"
+    ],
+    [
+     "Looks",
+     "5 ft 11, fresh complexion, hazel eyes, brown hair"
+    ]
+   ],
+   "story": [
+    "Charles joined up 18 years before his little brother, as a full-time soldier in peacetime. He spent eight years overseas, mostly in India, and came home in 1905.",
+    "How sure: Likely. He's the only Charles Pitman born in Blandford around 1876, and the age and job fit, but the papers don't name his parents."
+   ],
+   "photos": [
+    "charles-attestation-1896",
+    "charles-description-1896",
+    "charles-service-1896"
+   ],
+   "more": [
+    "#kin-charles-pitman-1876",
+    "Read Charles's page"
+   ]
+  }
+ ],
+ "militaryChecks": [
+  {
+   "id": "walter-short-1885",
+   "name": "Walter Short (Beatrice's brother)",
+   "t": "A Walter Short of East Stour, near Gillingham, joined the Royal Garrison Artillery during the First World War (number 78351). But that man was a stockman and shepherd, while our Walter was a blacksmith's striker in 1911, so it is probably a different Walter. His papers were badly burnt."
+  },
+  {
+   "id": "william-john-short-1883",
+   "name": "William John Short (Beatrice's brother)",
+   "t": "Not found in the Army records yet."
+  },
+  {
+   "id": "sidney-pitman-1874",
+   "name": "Sidney Pitman (Andrew's brother)",
+   "t": "Not found in the Army records yet."
+  },
+  {
+   "id": "leonard",
+   "name": "Leonard Pitman and his brothers Philip, Harold and Percy",
+   "t": "The right age for the Second World War. No sign yet that they served. Second World War service papers aren't online, so a family member would need to ask the Ministry of Defence."
+  },
+  {
+   "id": "alfred-james-collins-c1892",
+   "name": "William and Alfred James Collins (Florence's half-brothers)",
+   "t": "The right age for the First World War. Not checked yet."
+  }
+ ],
+ "album": [
+  {
+   "src": "vera-kenneth-wedding-1",
+   "caption": "Vera marries Kenneth Mahoney outside a stone church. The bride bends down to a little girl, with the groom behind and family looking on. The family says Elsie May Pitman is at this wedding. Which one is Elsie, and the date and church, are still to add. Family photograph."
+  },
+  {
+   "src": "vera-kenneth-wedding-2",
+   "caption": "Another moment from Vera and Kenneth Mahoney's wedding: the bride holds hands with a little boy in a knitted cardigan. Who the children are is still to add. Family photograph."
+  },
+  {
+   "src": "album-paul-kenneth",
+   "caption": "Paul on his wedding day, with his stepdad Kenneth Mahoney (in the light suit). Family photograph."
+  },
+  {
+   "src": "album-wedding-inside",
+   "caption": "Paul and Nicky on their wedding day, at the register office, with a little bridesmaid in front. Family photograph; date not known yet."
+  },
+  {
+   "src": "album-wedding-outside",
+   "caption": "Outside the register office after Nicky and Paul's wedding. Paul holds a baby. Who the baby is: still to add. Family photograph."
+  },
+  {
+   "src": "album-wedding-group",
+   "caption": "The wedding group outside the register office. Vera is in this photo, with family from both sides. Names, left to right, still to add. Family photograph."
+  },
+  {
+   "src": "album-paul-nicky-young",
+   "caption": "Paul and Nicky when they were young, by a white van. Family photograph; date not known."
+  },
+  {
+   "src": "album-paul-dog",
+   "caption": "Paul sitting on some steps with a big shaggy dog. Family photograph; date not known."
+  },
+  {
+   "src": "album-paul-nicky-baby",
+   "caption": "Paul and Nicky holding a baby, by a brick wall. Who the baby is: still to add. Family photograph."
+  },
+  {
+   "src": "album-paul-baby-2006",
+   "caption": "Paul holding a baby. The date printed on the photo is 10/11/2006 (10 November 2006). Family photograph."
+  },
+  {
+   "src": "album-patricia",
+   "caption": "Patricia Ruth (born Pitman), known in the family as Ruth, with her dog. Family photograph; date not known."
+  },
+  {
+   "src": "album-paul-peter",
+   "caption": "Paul with his brother Peter Mahoney. Family photograph; date not known."
+  },
+  {
+   "src": "album-nicky-paul-portrait",
+   "caption": "Nicky and Paul: a portrait print made from a photo of them. Family picture; date not known."
+  }
+ ]
+}
