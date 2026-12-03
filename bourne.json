@@ -3630,7 +3630,7 @@
    "face": "face-vanessa",
    "years": "born 1986",
    "side": "both",
-   "bio": "Nicky and Paul's daughter, born 1986. Engaged to Micheal Walford Edge.",
+   "bio": "Nicky and Paul's daughter, born 1986. Married to Micheal Walford Edge.",
    "parents": [
     "nicky",
     "paul"
@@ -3642,8 +3642,7 @@
     "bradley"
    ],
    "sibLabel": "Brothers and sisters",
-   "partnerLabel": "Engaged to",
-   "partner": "Micheal Walford Edge",
+   "spouseId": "micheal-we",
    "childIds": [
     "thomas-we",
     "daniel-we",
@@ -3670,8 +3669,7 @@
     "bradley"
    ],
    "sibLabel": "Brothers and sisters",
-   "partnerLabel": "Married to",
-   "partner": "Sarah Pitman",
+   "spouseId": "sarah-pitman",
    "childIds": [
     "jasper",
     "elizabeth-rose"
@@ -3718,8 +3716,56 @@
     "bradley"
    ],
    "sibLabel": "Brothers and sisters",
-   "partnerLabel": "Married to",
-   "partner": "Leonie Pitman",
+   "spouseId": "leonie-pitman",
+   "childIds": [
+    "maddison",
+    "ernie"
+   ]
+  },
+  {
+   "id": "micheal-we",
+   "name": "Micheal Walford Edge",
+   "short": "Micheal",
+   "rel": "Vanessa's husband",
+   "face": "face-micheal",
+   "years": "",
+   "side": "both",
+   "sex": "m",
+   "bio": "Vanessa's husband, and the dad of Thomas, Daniel and Emily.",
+   "spouseId": "vanessa",
+   "childIds": [
+    "thomas-we",
+    "daniel-we",
+    "emily-we"
+   ]
+  },
+  {
+   "id": "sarah-pitman",
+   "name": "Sarah Pitman",
+   "short": "Sarah",
+   "rel": "Kenny's wife",
+   "face": "face-sarah",
+   "years": "",
+   "side": "both",
+   "sex": "f",
+   "bio": "Kenny's wife, and the mum of Jasper and Elizabeth.",
+   "spouseId": "kenny",
+   "childIds": [
+    "jasper",
+    "elizabeth-rose"
+   ]
+  },
+  {
+   "id": "leonie-pitman",
+   "name": "Leonie Pitman",
+   "short": "Leonie",
+   "rel": "Jamie's wife",
+   "face": "face-leonie",
+   "years": "",
+   "side": "both",
+   "sex": "f",
+   "bio": "Jamie's wife, and the mum of Maddison and Ernie.",
+   "spouseId": "jamie",
    "childIds": [
     "maddison",
     "ernie"
@@ -3755,9 +3801,10 @@
    "years": "born 2009",
    "side": "both",
    "grand": true,
-   "bio": "Vanessa's son, Nicky and Paul's grandson. Born in 2009.",
+   "bio": "Vanessa and Micheal's son, Nicky and Paul's grandson. Born in 2009.",
    "parents": [
-    "vanessa"
+    "vanessa",
+    "micheal-we"
    ],
    "sibIds": [
     "daniel-we",
@@ -3774,9 +3821,10 @@
    "years": "born 2010",
    "side": "both",
    "grand": true,
-   "bio": "Vanessa's son, Nicky and Paul's grandson. Born in 2010.",
+   "bio": "Vanessa and Micheal's son, Nicky and Paul's grandson. Born in 2010.",
    "parents": [
-    "vanessa"
+    "vanessa",
+    "micheal-we"
    ],
    "sibIds": [
     "thomas-we",
@@ -3793,9 +3841,10 @@
    "years": "born 2015",
    "side": "both",
    "grand": true,
-   "bio": "Vanessa's daughter, Nicky and Paul's granddaughter. Born in 2015.",
+   "bio": "Vanessa and Micheal's daughter, Nicky and Paul's granddaughter. Born in 2015.",
    "parents": [
-    "vanessa"
+    "vanessa",
+    "micheal-we"
    ],
    "sibIds": [
     "thomas-we",
@@ -3812,9 +3861,10 @@
    "years": "born 2014",
    "side": "both",
    "grand": true,
-   "bio": "Jamie's daughter, Nicky and Paul's granddaughter. Born in 2014.",
+   "bio": "Jamie and Leonie's daughter, Nicky and Paul's granddaughter. Born in 2014.",
    "parents": [
-    "jamie"
+    "jamie",
+    "leonie-pitman"
    ],
    "sibIds": [
     "ernie"
@@ -3830,9 +3880,10 @@
    "years": "born 2018",
    "side": "both",
    "grand": true,
-   "bio": "Jamie's son, Nicky and Paul's grandson. Born in 2018.",
+   "bio": "Jamie and Leonie's son, Nicky and Paul's grandson. Born in 2018.",
    "parents": [
-    "jamie"
+    "jamie",
+    "leonie-pitman"
    ],
    "sibIds": [
     "maddison"
@@ -3848,9 +3899,10 @@
    "years": "born 2021",
    "side": "both",
    "grand": true,
-   "bio": "Kenny's son, Nicky and Paul's grandson. Born in 2021.",
+   "bio": "Kenny and Sarah's son, Nicky and Paul's grandson. Born in 2021.",
    "parents": [
-    "kenny"
+    "kenny",
+    "sarah-pitman"
    ],
    "sibIds": [
     "elizabeth-rose"
@@ -3866,9 +3918,10 @@
    "years": "born 2024",
    "side": "both",
    "grand": true,
-   "bio": "Kenny's daughter, Nicky and Paul's granddaughter. Born in 2024.",
+   "bio": "Kenny and Sarah's daughter, Nicky and Paul's granddaughter. Born in 2024.",
    "parents": [
-    "kenny"
+    "kenny",
+    "sarah-pitman"
    ],
    "sibIds": [
     "jasper"

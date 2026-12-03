@@ -1076,7 +1076,7 @@ function mPerson(id){
 /* ---------- living family pages (both sides) ---------- */
 const sisKids=()=>['corinna','sandra','tracy'].filter(id=>MP[id]&&(MP[id].childIds||[]).some(x=>MP[x])).map(id=>`<div class="genrow"><h2>${esc(MP[id].short)}'s children</h2><div class="pgrid">${MP[id].childIds.filter(x=>MP[x]).map(x=>mPcard(MP[x])).join('')}</div></div>`+MP[id].childIds.filter(x=>MP[x]&&(MP[x].childIds||[]).some(y=>MP[y])).map(x=>`<div class="genrow"><h2>${esc(MP[x].short)}'s children</h2><div class="pgrid">${MP[x].childIds.filter(y=>MP[y]).map(y=>mPcard(MP[y])).join('')}</div></div>`).join('')).join('');
 const MUMLIV=new Set(['nicky','tracy','corinna','sandra','danny-skipp','billy-skipp','sam-skipp','jasmine-skipp','ruby-skipp']);
-const YEO=['vera','kenneth','paul','nicky','vanessa','kenny','shirrelle','jamie','bradley','thomas-we','daniel-we','emily-we','maddison','ernie','jasper','elizabeth-rose'];
+const YEO=['vera','kenneth','paul','nicky','vanessa','kenny','shirrelle','jamie','leonie-pitman','sarah-pitman','micheal-we','bradley','thomas-we','daniel-we','emily-we','maddison','ernie','jasper','elizabeth-rose'];
 function whoPage(id){
   const l=MP[id];if(!l||!mIsLiving(id))return home();
   const srcs=photos.map((p,k)=>({p,k})).filter(({p})=>(p.mum?(p.people||[]):(F.photoPeople[p.src]||[])).includes(id)||(id==='paul'&&/^album-(paul|wedding|nicky)/.test(p.src)&&!p.mum)||(id==='nicky'&&/^album-(wedding|paul-nicky|nicky)/.test(p.src)&&!p.mum)||((id==='vera'||id==='kenneth')&&/^vera-kenneth/.test(p.src)));
@@ -1094,7 +1094,7 @@ function mWho(slot){
   if(slot&&slot.u)return `<div class="who"><span class="tf mono"></span><span class="u">${esc(slot.u)}</span></div>`;
   if(slot==='brad')return `<div class="who"><span class="tf mono"><i>B</i></span><span><span class="nm">Bradley Pitman (Brad)</span><small>Family historian</small></span></div>`;
   const p=MP[slot];
-  const rel=RL(slot,mIsLiving(slot)?((slot==='nicky'||slot==='paul')?p.rel:''):(p.relN||'').replace(/^(Probably|Possibly) /,''));
+  const rel=RL(slot,mIsLiving(slot)?((slot==='nicky'||slot==='paul'||/(wife|husband)$/.test(p.rel||''))?p.rel:''):(p.relN||'').replace(/^(Probably|Possibly) /,''));
   const tag=p.sure&&p.sure!=='proven'?` · ${SURE[p.sure].toLowerCase()}`:'';
   return `<div class="who"><a class="tf" href="${mHref(slot)}" tabindex="-1" aria-hidden="true">${p.face?`<img src="${IMG(p.face)}" alt="">`:`<i>${esc(initials(p.name.replace(/'s.*/,'')))}</i>`}</a><span><a href="${mHref(slot)}">${esc(p.name)}</a><small>${[rel,p.years].filter(Boolean).map(esc).join(' · ')}${tag}</small>${slot==='nicky'||slot==='paul'?sibLine(slot):''}</span></div>`;
 }
@@ -1111,7 +1111,7 @@ const descTree=(PAD,W,G,RH,TOP,npY)=>{let r=0;const boxes=[],lines=[];const kids
   const ln=(x1,y1,x2,y2)=>`<path d="M${x1},${y1}H${x1+G/2}V${y2}H${x2}" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-opacity=".7"/>`;
   for(const c of kids){const p=MP[c];if(!p)continue;const g=(p.childIds||[]).filter(x=>MP[x]);const cr=r;
     g.forEach((x,i)=>{boxes.push(bx(0,r+i,mWho(x)));lines.push(ln(PAD+W,TOP+(r+i)*RH+RH/2,PAD+W+G,TOP+cr*RH+RH/2))});
-    boxes.push(bx(1,cr,mWho(c)+(p.partner?`<div class="kidsl"><b>${esc(p.partnerLabel)}:</b> ${esc(p.partner)}</div>`:'')));
+    boxes.push(bx(1,cr,mWho(c)+(p.spouseId&&MP[p.spouseId]?mWho(p.spouseId):'')+(p.partner?`<div class="kidsl"><b>${esc(p.partnerLabel)}:</b> ${esc(p.partner)}</div>`:'')));
     lines.push(ln(PAD+2*W+G,TOP+cr*RH+RH/2,PAD+2*(W+G),npY));
     r+=Math.max(g.length,1);}
   return {boxes:boxes.join(''),lines:lines.join(''),rows:r};};
@@ -1119,8 +1119,8 @@ const descTree=(PAD,W,G,RH,TOP,npY)=>{let r=0;const boxes=[],lines=[];const kids
 
 /* ---------- "Who are you?": every label worked out from the person using the site ---------- */
 let YOU=null;try{YOU=localStorage.getItem('me')||null}catch(e){}
-const ME_LIST=[["Nicky and Paul",['nicky','paul']],["Their children",['vanessa','kenny','shirrelle','jamie','bradley']],["Their grandchildren",['thomas-we','daniel-we','emily-we','jasper','elizabeth-rose','maddison','ernie']],["Nicky's sisters and auntie",['corinna','sandra','tracy','hev','danny-skipp','billy-skipp','sam-skipp','jasmine-skipp','ruby-skipp']]];
-const LSEX={nicky:'f',paul:'m',vera:'f',kenneth:'m',vanessa:'f',kenny:'m',shirrelle:'f',jamie:'m',bradley:'m','thomas-we':'m','daniel-we':'m','emily-we':'f',maddison:'f',ernie:'m',jasper:'m','elizabeth-rose':'f','tracey-wallbridge':'f','daryl-mahoney':'m','leon-mahoney':'m','ross-mahoney':'m',hev:'f',tracy:'f',corinna:'f',sandra:'f','peter-mahoney':'m','lee-mahoney':'m'};
+const ME_LIST=[["Nicky and Paul",['nicky','paul']],["Their children",['vanessa','kenny','shirrelle','jamie','bradley','leonie-pitman','sarah-pitman','micheal-we']],["Their grandchildren",['thomas-we','daniel-we','emily-we','jasper','elizabeth-rose','maddison','ernie']],["Nicky's sisters and auntie",['corinna','sandra','tracy','hev','danny-skipp','billy-skipp','sam-skipp','jasmine-skipp','ruby-skipp']]];
+const LSEX={'micheal-we':'m','sarah-pitman':'f','leonie-pitman':'f',nicky:'f',paul:'m',vera:'f',kenneth:'m',vanessa:'f',kenny:'m',shirrelle:'f',jamie:'m',bradley:'m','thomas-we':'m','daniel-we':'m','emily-we':'f',maddison:'f',ernie:'m',jasper:'m','elizabeth-rose':'f','tracey-wallbridge':'f','daryl-mahoney':'m','leon-mahoney':'m','ross-mahoney':'m',hev:'f',tracy:'f',corinna:'f',sandra:'f','peter-mahoney':'m','lee-mahoney':'m'};
 let RG=null,RC=null;
 function relGraph(){if(RG)return RG;const P={},S={},X={},N={},add=(a,b)=>{if(!a||!b||a===b)return;(S[a]=S[a]||new Set).add(b);(S[b]=S[b]||new Set).add(a)};
   for(const p of F.people){P[p.id]=[...(p.parents||[]),...(p.parentsKin||[])];(p.spouse||[]).forEach(x=>add(p.id,x));N[p.id]=p.short||p.name;X[p.id]=/(father|grandad|son|brother|husband|uncle)\b/i.test(p.rel||'')?'m':/(mother|nan|daughter|sister|wife|aunt)\b/i.test(p.rel||'')?'f':null}
@@ -1217,7 +1217,7 @@ function vTree(o){
   let slot=0;const kids=o.only?[]:(MP.nicky&&MP.nicky.childIds)||[];
   for(const c of kids){const p=MP[c];if(!p)continue;const g=(p.childIds||[]).filter(x=>MP[x]);
     const n=Math.max(g.length,1),cx=SX(slot)+((n-1)*(W+G))/2+W/2;
-    rowAdd(1,c);g.forEach(x=>rowAdd(0,x));const ci=box(cx-W/2,1,mWho(c)+(p.partner?`<div class="kidsl"><b>${esc(p.partnerLabel)}:</b> ${esc(p.partner)}</div>`:''));
+    rowAdd(1,c);g.forEach(x=>rowAdd(0,x));const ci=box(cx-W/2,1,mWho(c)+(p.spouseId&&MP[p.spouseId]?mWho(p.spouseId):'')+(p.partner?`<div class="kidsl"><b>${esc(p.partnerLabel)}:</b> ${esc(p.partner)}</div>`:''));
     E.push({c:ci,p:ri,x1:cx,x2:rcx});
     g.forEach((x,i)=>{const gi=box(SX(slot+i),0,mWho(x));E.push({c:gi,p:ci,x1:SX(slot+i)+W/2,x2:cx})});slot+=n}
   /* Nicky's sisters who have children, with their children underneath (Bourne and James trees) */
