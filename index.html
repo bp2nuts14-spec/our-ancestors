@@ -714,6 +714,8 @@ a.abtn{text-decoration:none}
 #appdlg .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
 #apptoast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:90;background:#1d3157;color:#fff;font:600 16px/1.35 Figtree,sans-serif;padding:13px 18px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.35);max-width:92vw;text-align:center}
 #apptoast[hidden]{display:none}
+.iosarrow{position:fixed;left:50%;bottom:calc(4px + env(safe-area-inset-bottom));transform:translateX(-50%);font:700 46px/1 Figtree,sans-serif;color:#fff;text-shadow:0 2px 10px #000;animation:iob 1s ease-in-out infinite;pointer-events:none}
+@keyframes iob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
 /* easy mode: big writing, only the main buttons */
 :root.easy{--ts:1.3!important}
 :root.easy :is(.sub,.bigbtns) a[href*="military"],:root.easy :is(.sub,.bigbtns) a[href*="timeline"],:root.easy :is(.sub,.bigbtns) a[href*="further"],:root.easy :is(.sub,.bigbtns) a[href*="todo"],:root.easy :is(.sub,.bigbtns) a[href*="still-to-find"],:root.easy :is(.sub,.bigbtns) a[href="#more"],:root.easy .tsize{display:none!important}
@@ -1736,7 +1738,7 @@ function appBar(){return `<section class="appbar"><div class="wrap"><span class=
   <button type="button" class="abtn p" data-app="share">${IC.share}Share this app</button>
   ${isApp()?'':`<button type="button" class="abtn" data-app="install">${IC.add}Add to home screen</button>`}
   <button type="button" class="abtn" data-app="easy" aria-pressed="${easyOn()}">${IC.easy}Easy mode: ${easyOn()?'on':'off'}</button></div></section>`}
-function appDlg(html){const d=$('#appdlg');d.innerHTML=`<div class="in">${html}<div class="row"><button type="button" class="abtn" data-app="close">Close</button></div></div>`;try{d.showModal()}catch(e){d.setAttribute('open','')}}
+function appDlg(html,own){const d=$('#appdlg');try{d.close()}catch(e){}d.innerHTML=`<div class="in">${html}${own?'':`<div class="row"><button type="button" class="abtn" data-app="close">Close</button></div>`}</div>`;try{d.showModal()}catch(e){d.setAttribute('open','')}}
 function toast(t,ms=3500){const el=$('#apptoast');if(!el)return;el.textContent=t;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>el.hidden=true,ms)}
 function shareApp(){const url=SHARE_URL(),text="Our Ancestors: our family history, all in one app. Tap the link to open it, then pick your name.",msg=text+"\n"+url;
   const sms=isIOS()?'sms:&body=':'sms:?body=';
@@ -1749,12 +1751,27 @@ function shareApp(){const url=SHARE_URL(),text="Our Ancestors: our family histor
     </div>
     <p class="small" style="margin-top:14px">The link: <input id="shareurl" readonly value="${esc(url)}" style="width:100%;font:15px Figtree,sans-serif;padding:10px;margin-top:6px;border:1px solid var(--rule);border-radius:10px;background:var(--card);color:var(--ink)"></p>`)}
 async function shareOther(){const url=SHARE_URL();try{await navigator.share({text:"Our Ancestors: our family history, all in one app. Tap the link to open it, then pick your name.\n"+url})}catch(e){}}
+/* pops up by itself when the app is opened in a browser (not yet on the home screen) */
+/* Android steps for the browser in use: Samsung Internet, Firefox, Edge, Opera, or Chrome (Pixel, Motorola, Xiaomi, OnePlus...) */
+function andSteps(){const ua=navigator.userAgent,L=x=>`<ol style="font-size:19px">${x.map(t=>`<li>${t}</li>`).join('')}</ol>`;
+  if(/SamsungBrowser/i.test(ua))return L(['Tap the menu button <span class="k">&#9776;</span> at the bottom right.','Tap <span class="k">Add page to</span> (or <span class="k">Add to</span>).','Tap <span class="k">Home screen</span>, then <span class="k">Add</span>. Done!']);
+  if(/Firefox/i.test(ua))return L(['Tap the three dots <span class="k">&#8942;</span>.','Tap <span class="k">Add app to Home screen</span> or <span class="k">Install</span>.','Tap <span class="k">Add</span>. Done!']);
+  if(/EdgA/i.test(ua))return L(['Tap the menu <span class="k">&#8943;</span> at the bottom.','Tap <span class="k">Add to phone</span> or <span class="k">Install app</span>.','Tap <span class="k">Install</span>. Done!']);
+  return L(['Tap the three dots <span class="k">&#8942;</span> at the top right.','Tap <span class="k">Add to Home screen</span> or <span class="k">Install app</span>.','Tap <span class="k">Install</span>. Done!'])}
+function offerInstall(force){if(isApp())return;let last=0;try{last=+localStorage.getItem('instAsk')||0}catch(e){}
+  if(!force&&Date.now()-last<2*86400000)return;try{localStorage.setItem('instAsk',String(Date.now()))}catch(e){}
+  const ios=isIOS(),and=/android/i.test(navigator.userAgent);if(!ios&&!and&&!instEvt)return;
+  const show=()=>{const big=`<div style="display:flex;gap:14px;align-items:center;margin:0 0 14px"><img src="icons/icon-192.png" alt="" style="width:64px;height:64px;border-radius:14px;flex:none"><div><h2 style="margin:0">Get the app</h2><div class="small">Our Ancestors on your home screen, like any other app</div></div></div>`;
+    if(instEvt){appDlg(`${big}<p>Tap the button, then tap <b>Install</b>.</p><div class="row" style="flex-direction:column;align-items:stretch"><button type="button" class="abtn p" style="justify-content:center;min-height:60px;font-size:20px" data-app="install">Install Our Ancestors</button><button type="button" class="abtn" style="justify-content:center" data-app="close">Not now</button></div>`,true);return}
+    if(ios){appDlg(`${big}<ol style="font-size:19px"><li>Tap the <b>Share</b> button <span class="k">${IC.share.replace('<svg','<svg style="width:18px;height:18px;vertical-align:-3px"')}</span> at the bottom of the screen. (If you can't see it, tap <span class="k">&bull;&bull;&bull;</span> first, then <b>Share</b>.)</li><li>Scroll down and tap <span class="k">Add to Home Screen</span>.</li><li>Tap <span class="k">Add</span>. Done!</li></ol><p class="small">This only works in <b>Safari</b>. If the link opened inside WhatsApp, tap the compass or "Open in Safari" button first.</p><div class="row"><button type="button" class="abtn" data-app="close">Not now</button></div><div class="iosarrow" aria-hidden="true">&#8595;</div>`,true);return}
+    appDlg(`${big}${andSteps()}<p class="small">If the link opened inside WhatsApp, tap <span class="k">&#8942;</span> and <b>Open in browser</b> (or <b>Open in Chrome</b>) first.</p><div class="row"><button type="button" class="abtn" data-app="close">Not now</button></div>`,true)};
+  if(and&&!instEvt){let n=0;const t=setInterval(()=>{if(instEvt||++n>12){clearInterval(t);show()}},250)}else show()}
 function installHelp(){
-  if(instEvt){const e=instEvt;instEvt=null;e.prompt();e.userChoice.then(c=>{if(c&&c.outcome==='accepted')toast('Adding Our Ancestors to your home screen…')}).catch(()=>{});return}
+  if(instEvt){const e=instEvt;instEvt=null;try{$('#appdlg').close()}catch(x){}e.prompt();e.userChoice.then(c=>{if(c&&c.outcome==='accepted')toast('Adding Our Ancestors to your home screen…')}).catch(()=>{});return}
   const ios=isIOS(),and=/android/i.test(navigator.userAgent);
   const iosSteps=`<ol><li>Open this page in <b>Safari</b> (the compass app).</li><li>Tap the <b>Share</b> button <span class="k">${IC.share.replace('<svg','<svg style="width:16px;height:16px;vertical-align:-3px"')}</span> at the bottom (on iPad it's at the top).</li><li>Scroll down and tap <span class="k">Add to Home Screen</span>.</li><li>Tap <span class="k">Add</span>. The Our Ancestors icon is now on your home screen.</li></ol>`;
-  const andSteps=`<ol><li>Open this page in <b>Chrome</b>.</li><li>Tap the three dots <span class="k">&#8942;</span> at the top right.</li><li>Tap <span class="k">Add to Home screen</span> or <span class="k">Install app</span>.</li><li>Tap <span class="k">Install</span> or <span class="k">Add</span>. The Our Ancestors icon is now on your home screen.</li></ol>`;
-  appDlg(`<h2>Put Our Ancestors on your home screen</h2><p>Then it opens like any other app, full screen, with its own icon.</p>${ios?`<h3>On this iPhone or iPad</h3>${iosSteps}`:and?`<h3>On this Android phone</h3>${andSteps}`:`<h3>On an iPhone or iPad</h3>${iosSteps}<h3>On an Android phone</h3>${andSteps}`}`)}
+  const andSt=andSteps();
+  appDlg(`<h2>Put Our Ancestors on your home screen</h2><p>Then it opens like any other app, full screen, with its own icon.</p>${ios?`<h3>On this iPhone or iPad</h3>${iosSteps}`:and?`<h3>On this Android phone</h3>${andSt}`:`<h3>On an iPhone or iPad</h3>${iosSteps}<h3>On an Android phone</h3>${andSt}`}`)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-app]');if(!b)return;const a=b.dataset.app;
   if(a==='share')shareApp();else if(a==='shareother')shareOther();else if(a==='install')installHelp();else if(a==='close'){const d=$('#appdlg');try{d.close()}catch(x){d.removeAttribute('open')}}
   else if(a==='copy'){const i=$('#shareurl');const done=()=>toast('Link copied. Now paste it into a message.');if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(done).catch(()=>{i.select();document.execCommand('copy');done()});else{i.select();document.execCommand('copy');done()}}
@@ -2659,7 +2676,8 @@ Promise.all([fetch('family.json').then(r=>r.json()),fetch('book.json').then(r=>r
   let seen=true;try{seen=!!localStorage.getItem('introSeen');if(!seen)localStorage.setItem('introSeen','1')}catch(e){seen=false}
   let asked=false;try{asked=localStorage.getItem('me')!==null}catch(e){}meBtn();
   /* the intro film always comes first when the app opens on the home page; the 'Who are you?' list comes after it */
-  if(!location.hash||location.hash==='#home'||location.hash==='#'){if(!asked)afterIntro=()=>openMe();openIntro()}else if(!asked)openMe();
+  $('#mepick').addEventListener('close',()=>{const d=$('#mepick'),f=d._after;d._after=null;if(f)setTimeout(f,150)});
+  if(!location.hash||location.hash==='#home'||location.hash==='#'){afterIntro=asked?()=>offerInstall():()=>openMe(()=>offerInstall());openIntro()}else if(!asked)openMe(()=>offerInstall());else offerInstall();
 }).catch(err=>{console.error(err);$('#view').innerHTML='<div class="band"><p>Sorry, the family data didn\'t load. Try refreshing the page.</p></div>'});
 }
 </script>
