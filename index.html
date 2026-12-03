@@ -713,6 +713,17 @@ a.abtn{text-decoration:none}
 #appdlg .k{display:inline-block;border:1px solid var(--rule);border-radius:8px;padding:1px 8px;background:var(--chalk);font:700 15px/1.6 Figtree,sans-serif}
 #appdlg .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
 #apptoast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:90;background:#1d3157;color:#fff;font:600 16px/1.35 Figtree,sans-serif;padding:13px 18px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.35);max-width:92vw;text-align:center}
+/* get-the-app steps */
+#appdlg{max-height:92vh;overflow:auto}
+.glbl{font:600 14px/1.4 Figtree,sans-serif;color:var(--muted);margin:0 0 8px}
+.isteps{list-style:none;padding:0;margin:0 0 14px}
+.istep{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;margin:0 0 16px}
+.istep .n{width:38px;height:38px;border-radius:50%;background:#1d3157;color:#fff;font:700 19px/38px Figtree,sans-serif;text-align:center}
+.istep .t{font-size:18px;line-height:1.45}
+.ipic{display:block;width:100%;max-width:280px;margin:8px 0 0}
+.gother{margin:4px 0 14px;border:1px solid var(--rule);border-radius:12px;background:var(--chalk)}
+.gother summary{cursor:pointer;padding:12px 14px;font:600 16px/1.3 Figtree,sans-serif;min-height:46px}
+.gbtns{display:flex;flex-direction:column;gap:8px;padding:0 12px 12px}.gbtns .abtn{justify-content:center;font-size:15px;min-height:46px}
 #apptoast[hidden]{display:none}
 .iosarrow{position:fixed;left:50%;bottom:calc(4px + env(safe-area-inset-bottom));transform:translateX(-50%);font:700 46px/1 Figtree,sans-serif;color:#fff;text-shadow:0 2px 10px #000;animation:iob 1s ease-in-out infinite;pointer-events:none}
 @keyframes iob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
@@ -1751,27 +1762,91 @@ function shareApp(){const url=SHARE_URL(),text="Our Ancestors: our family histor
     </div>
     <p class="small" style="margin-top:14px">The link: <input id="shareurl" readonly value="${esc(url)}" style="width:100%;font:15px Figtree,sans-serif;padding:10px;margin-top:6px;border:1px solid var(--rule);border-radius:10px;background:var(--card);color:var(--ink)"></p>`)}
 async function shareOther(){const url=SHARE_URL();try{await navigator.share({text:"Our Ancestors: our family history, all in one app. Tap the link to open it, then pick your name.\n"+url})}catch(e){}}
+/* ---------- "Get the app" help: the right steps and pictures for each phone and browser ---------- */
+function devKind(){const ua=navigator.userAgent;
+  if(/FBAN|FBAV|Instagram|Snapchat|Line\/|MicroMessenger|TikTok/i.test(ua))return 'inapp';
+  if(isIOS()){if(/CriOS/i.test(ua))return 'ios-chrome';if(/EdgiOS|FxiOS/i.test(ua))return 'ios-other';return /iPad/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)?'ipad':'iphone'}
+  if(/android/i.test(ua)){if(/SamsungBrowser/i.test(ua))return 'samsung';if(/Firefox/i.test(ua))return 'firefox';if(/EdgA/i.test(ua))return 'edge';return 'android'}
+  return 'computer'}
+/* little drawings of the phone screen, with the button to tap ringed in red */
+const PIC={
+ frame:(inner,top)=>`<svg viewBox="0 0 280 150" class="ipic" aria-hidden="true"><rect x="40" y="4" width="200" height="142" rx="18" fill="#f4f1ea" stroke="#333" stroke-width="3"/><rect x="52" y="${top?42:16}" width="176" height="${top?92:84}" rx="6" fill="#fff" stroke="#ccc"/><text x="140" y="${top?92:62}" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#1d3157">Our Ancestors</text>${inner}</svg>`,
+ ring:(x,y)=>`<circle cx="${x}" cy="${y}" r="17" fill="none" stroke="#e8453c" stroke-width="4"><animate attributeName="r" values="15;20;15" dur="1.2s" repeatCount="indefinite"/></circle>`,
+ share:(x,y)=>`<g transform="translate(${x-10},${y-11})" fill="none" stroke="#1a6fd8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v12M6 6l4-4 4 4"/><path d="M4 10v9h12v-9"/></g>`,
+ iosBottom(){return this.frame(`<rect x="52" y="104" width="176" height="34" fill="#ececec"/><text x="68" y="126" font-size="18" fill="#1a6fd8">&#8249;</text><text x="96" y="126" font-size="18" fill="#bbb">&#8250;</text>${this.share(140,121)}<text x="176" y="126" font-size="16" fill="#1a6fd8">&#9744;</text><text x="206" y="126" font-size="16" fill="#1a6fd8">&#8943;</text>${this.ring(140,121)}`)},
+ iosShareSheet(){return this.frame(`<rect x="52" y="56" width="176" height="82" fill="#fff" stroke="#ddd"/><text x="64" y="78" font-family="Figtree,sans-serif" font-size="11" fill="#555">Copy</text><text x="64" y="98" font-family="Figtree,sans-serif" font-size="11" fill="#555">Add to Favourites</text><rect x="58" y="108" width="164" height="22" rx="6" fill="#fff3d6" stroke="#e8453c" stroke-width="2"/><text x="66" y="123" font-family="Figtree,sans-serif" font-size="11" font-weight="700" fill="#111">Add to Home Screen  &#8862;</text>`)},
+ ipadTop(){return this.frame(`<rect x="52" y="16" width="176" height="24" fill="#ececec"/><rect x="80" y="21" width="100" height="14" rx="7" fill="#fff"/>${this.share(206,28)}${this.ring(206,28)}`,true)},
+ iosChrome(){return this.frame(`<rect x="52" y="16" width="176" height="24" fill="#ececec"/><rect x="60" y="21" width="130" height="14" rx="7" fill="#fff"/>${this.share(208,28)}${this.ring(208,28)}`,true)},
+ andTop(){return this.frame(`<rect x="52" y="16" width="176" height="24" fill="#ececec"/><rect x="60" y="21" width="140" height="14" rx="7" fill="#fff"/><text x="214" y="34" font-size="18" font-weight="700" fill="#333">&#8942;</text>${this.ring(216,28)}`,true)},
+ andMenu(){return this.frame(`<rect x="52" y="16" width="176" height="24" fill="#ececec"/><rect x="110" y="22" width="114" height="110" rx="6" fill="#fff" stroke="#bbb"/><text x="120" y="42" font-family="Figtree,sans-serif" font-size="10" fill="#555">New tab</text><text x="120" y="60" font-family="Figtree,sans-serif" font-size="10" fill="#555">Bookmarks</text><text x="120" y="78" font-family="Figtree,sans-serif" font-size="10" fill="#555">Share…</text><rect x="114" y="88" width="106" height="22" rx="5" fill="#fff3d6" stroke="#e8453c" stroke-width="2"/><text x="119" y="103" font-family="Figtree,sans-serif" font-size="9.5" font-weight="700" fill="#111">Add to Home screen</text>`,true)},
+ samsung(){return this.frame(`<rect x="52" y="104" width="176" height="34" fill="#ececec"/><text x="66" y="126" font-size="16" fill="#555">&#8249;</text><text x="92" y="126" font-size="16" fill="#bbb">&#8250;</text><text x="118" y="126" font-size="14" fill="#555">&#8962;</text><text x="150" y="126" font-size="14" fill="#555">&#9734;</text><text x="200" y="127" font-size="17" font-weight="700" fill="#333">&#9776;</text>${this.ring(206,121)}`)},
+ computer(){return `<svg viewBox="0 0 280 120" class="ipic" aria-hidden="true"><rect x="10" y="8" width="260" height="104" rx="8" fill="#f4f1ea" stroke="#333" stroke-width="3"/><rect x="18" y="16" width="244" height="22" rx="5" fill="#fff" stroke="#ccc"/><text x="28" y="31" font-family="Figtree,sans-serif" font-size="10" fill="#777">bp2nuts14-spec.github.io/our-ancestors</text><g transform="translate(234,19)" fill="none" stroke="#333" stroke-width="1.8"><rect x="1" y="2" width="14" height="11" rx="2"/><path d="M8 5v5M5.5 7.5H10.5"/></g>${this.ring(242,27)}<text x="140" y="80" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#1d3157">Our Ancestors</text></svg>`}
+};
+const STEP=(n,txt,pic)=>`<li class="istep"><div class="n">${n}</div><div><div class="t">${txt}</div>${pic||''}</div></li>`;
+const K=t=>`<span class="k">${t}</span>`;
+const SHI=()=>`<span class="k">${IC.share.replace('<svg','<svg style="width:17px;height:17px;vertical-align:-3px"')}</span>`;
+const GUIDES={
+ iphone:{name:'iPhone',steps:()=>[
+   STEP(1,`Make sure you're in <b>Safari</b> (the blue compass app). If the link opened inside WhatsApp, tap the compass ${K('&#129517;')} or <b>Open in Safari</b> first.`),
+   STEP(2,`Tap the <b>Share</b> button ${SHI()} at the bottom of the screen. If you can't see it, tap ${K('&bull;&bull;&bull;')} first, then <b>Share</b>.`,PIC.iosBottom()),
+   STEP(3,`Scroll down and tap ${K('Add to Home Screen')}. (If it's not there, tap <b>More</b> or <b>Edit Actions</b> at the bottom of the list.)`,PIC.iosShareSheet()),
+   STEP(4,`Tap ${K('Add')} at the top right. Done! The Our Ancestors icon is on your home screen.`)]},
+ ipad:{name:'iPad',steps:()=>[
+   STEP(1,`Make sure you're in <b>Safari</b> (the blue compass app).`),
+   STEP(2,`Tap the <b>Share</b> button ${SHI()} at the <b>top right</b>, next to the web address.`,PIC.ipadTop()),
+   STEP(3,`Scroll down and tap ${K('Add to Home Screen')}.`,PIC.iosShareSheet()),
+   STEP(4,`Tap ${K('Add')}. Done!`)]},
+ 'ios-chrome':{name:'Chrome on iPhone',steps:()=>[
+   STEP(1,`Tap the <b>Share</b> button ${SHI()} at the right of the web address, at the top.`,PIC.iosChrome()),
+   STEP(2,`Scroll down and tap ${K('Add to Home Screen')}.`,PIC.iosShareSheet()),
+   STEP(3,`Tap ${K('Add')}. Done! (If you can't find it, open the link in <b>Safari</b> instead.)`)]},
+ 'ios-other':{name:'Other browser on iPhone',steps:()=>[
+   STEP(1,`Tap the <b>Share</b> button ${SHI()} (in some browsers it's inside the ${K('&#9776;')} or ${K('&bull;&bull;&bull;')} menu).`),
+   STEP(2,`Tap ${K('Add to Home Screen')}, then ${K('Add')}. Done!`,PIC.iosShareSheet()),
+   STEP(3,`Can't find it? Open the link in <b>Safari</b> and follow the iPhone steps.`)]},
+ android:{name:'Android (Pixel, Samsung, Motorola…) in Chrome',steps:()=>[
+   STEP(1,`Make sure you're in <b>Chrome</b>. If the link opened inside WhatsApp, tap ${K('&#8942;')} then <b>Open in Chrome</b> (or <b>Open in browser</b>) first.`),
+   STEP(2,`Tap the three dots ${K('&#8942;')} at the top right.`,PIC.andTop()),
+   STEP(3,`Tap ${K('Add to Home screen')} or ${K('Install app')}.`,PIC.andMenu()),
+   STEP(4,`Tap ${K('Install')} (or ${K('Add')}). Done! The icon is on your home screen.`)]},
+ samsung:{name:'Samsung Internet browser',steps:()=>[
+   STEP(1,`Tap the menu button ${K('&#9776;')} at the <b>bottom right</b>.`,PIC.samsung()),
+   STEP(2,`Tap ${K('Add page to')} (or ${K('Add to')}).`),
+   STEP(3,`Tap ${K('Home screen')}, then ${K('Add')}. Done!`)]},
+ firefox:{name:'Firefox on Android',steps:()=>[
+   STEP(1,`Tap the three dots ${K('&#8942;')}.`,PIC.andTop()),
+   STEP(2,`Tap ${K('Add app to Home screen')} or ${K('Install')}.`),
+   STEP(3,`Tap ${K('Add')}. Done!`)]},
+ edge:{name:'Edge on Android',steps:()=>[
+   STEP(1,`Tap the menu ${K('&#8943;')} at the bottom.`),
+   STEP(2,`Tap ${K('Add to phone')} or ${K('Install app')}.`),
+   STEP(3,`Tap ${K('Install')}. Done!`)]},
+ inapp:{name:'Opened inside another app',steps:()=>[
+   STEP(1,`This page opened inside another app (like Facebook or Instagram), which can't install apps.`),
+   STEP(2,`Tap ${K('&#8942;')} or ${K('&bull;&bull;&bull;')} and choose <b>Open in browser</b> (or <b>Open in Safari</b> / <b>Open in Chrome</b>).`),
+   STEP(3,`Then follow the steps for your phone. Pick it below.`)]},
+ computer:{name:'Computer',steps:()=>[
+   STEP(1,`In <b>Chrome</b> or <b>Edge</b>: click the little install icon at the right of the web address bar, then <b>Install</b>.`,PIC.computer()),
+   STEP(2,`On a <b>Mac with Safari</b>: click <b>File</b>, then <b>Add to Dock</b>.`),
+   STEP(3,`No install button? Just bookmark the page instead.`)]}
+};
+const GORDER=['iphone','ipad','android','samsung','ios-chrome','firefox','edge','computer'];
+function guideHtml(kind,auto){const g=GUIDES[kind]||GUIDES.android;
+  const head=`<div style="display:flex;gap:14px;align-items:center;margin:0 0 12px"><img src="icons/icon-192.png" alt="" style="width:60px;height:60px;border-radius:14px;flex:none"><div><h2 style="margin:0">Get the app</h2><div class="small">Put Our Ancestors on your home screen, like any other app</div></div></div>`;
+  const one=instEvt&&!/^(iphone|ipad|ios-|inapp)/.test(kind)?`<p>Just tap the button, then tap <b>Install</b>.</p><div class="row" style="flex-direction:column;align-items:stretch;margin-bottom:14px"><button type="button" class="abtn p" style="justify-content:center;min-height:60px;font-size:20px" data-app="install">Install Our Ancestors</button></div><p class="small" style="margin:0 0 6px">Button not working? Follow these steps instead:</p>`:'';
+  return `${head}<div class="glbl">${auto?'Steps for this phone: ':'Steps for: '}<b>${esc(g.name)}</b></div>${one}<ol class="isteps">${g.steps().join('')}</ol>
+   <details class="gother"><summary>Different phone or browser? Tap here</summary><div class="gbtns">${GORDER.filter(k=>k!==kind).map(k=>`<button type="button" class="abtn" data-guide="${k}">${esc(GUIDES[k].name)}</button>`).join('')}</div></details>
+   <div class="row"><button type="button" class="abtn" data-app="close">${auto?'Not now':'Close'}</button></div>`}
+function showGuide(kind,auto){appDlg(guideHtml(kind,auto),true);const d=$('#appdlg');if(d)d.scrollTop=0}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-guide]');if(g){showGuide(g.dataset.guide,false)}});
 /* pops up by itself when the app is opened in a browser (not yet on the home screen) */
-/* Android steps for the browser in use: Samsung Internet, Firefox, Edge, Opera, or Chrome (Pixel, Motorola, Xiaomi, OnePlus...) */
-function andSteps(){const ua=navigator.userAgent,L=x=>`<ol style="font-size:19px">${x.map(t=>`<li>${t}</li>`).join('')}</ol>`;
-  if(/SamsungBrowser/i.test(ua))return L(['Tap the menu button <span class="k">&#9776;</span> at the bottom right.','Tap <span class="k">Add page to</span> (or <span class="k">Add to</span>).','Tap <span class="k">Home screen</span>, then <span class="k">Add</span>. Done!']);
-  if(/Firefox/i.test(ua))return L(['Tap the three dots <span class="k">&#8942;</span>.','Tap <span class="k">Add app to Home screen</span> or <span class="k">Install</span>.','Tap <span class="k">Add</span>. Done!']);
-  if(/EdgA/i.test(ua))return L(['Tap the menu <span class="k">&#8943;</span> at the bottom.','Tap <span class="k">Add to phone</span> or <span class="k">Install app</span>.','Tap <span class="k">Install</span>. Done!']);
-  return L(['Tap the three dots <span class="k">&#8942;</span> at the top right.','Tap <span class="k">Add to Home screen</span> or <span class="k">Install app</span>.','Tap <span class="k">Install</span>. Done!'])}
 function offerInstall(force){if(isApp())return;let last=0;try{last=+localStorage.getItem('instAsk')||0}catch(e){}
   if(!force&&Date.now()-last<2*86400000)return;try{localStorage.setItem('instAsk',String(Date.now()))}catch(e){}
-  const ios=isIOS(),and=/android/i.test(navigator.userAgent);if(!ios&&!and&&!instEvt)return;
-  const show=()=>{const big=`<div style="display:flex;gap:14px;align-items:center;margin:0 0 14px"><img src="icons/icon-192.png" alt="" style="width:64px;height:64px;border-radius:14px;flex:none"><div><h2 style="margin:0">Get the app</h2><div class="small">Our Ancestors on your home screen, like any other app</div></div></div>`;
-    if(instEvt){appDlg(`${big}<p>Tap the button, then tap <b>Install</b>.</p><div class="row" style="flex-direction:column;align-items:stretch"><button type="button" class="abtn p" style="justify-content:center;min-height:60px;font-size:20px" data-app="install">Install Our Ancestors</button><button type="button" class="abtn" style="justify-content:center" data-app="close">Not now</button></div>`,true);return}
-    if(ios){appDlg(`${big}<ol style="font-size:19px"><li>Tap the <b>Share</b> button <span class="k">${IC.share.replace('<svg','<svg style="width:18px;height:18px;vertical-align:-3px"')}</span> at the bottom of the screen. (If you can't see it, tap <span class="k">&bull;&bull;&bull;</span> first, then <b>Share</b>.)</li><li>Scroll down and tap <span class="k">Add to Home Screen</span>.</li><li>Tap <span class="k">Add</span>. Done!</li></ol><p class="small">This only works in <b>Safari</b>. If the link opened inside WhatsApp, tap the compass or "Open in Safari" button first.</p><div class="row"><button type="button" class="abtn" data-app="close">Not now</button></div><div class="iosarrow" aria-hidden="true">&#8595;</div>`,true);return}
-    appDlg(`${big}${andSteps()}<p class="small">If the link opened inside WhatsApp, tap <span class="k">&#8942;</span> and <b>Open in browser</b> (or <b>Open in Chrome</b>) first.</p><div class="row"><button type="button" class="abtn" data-app="close">Not now</button></div>`,true)};
-  if(and&&!instEvt){let n=0;const t=setInterval(()=>{if(instEvt||++n>12){clearInterval(t);show()}},250)}else show()}
+  const k=devKind();if(k==='computer'&&!instEvt)return;
+  if(/^(android|samsung|edge)$/.test(k)&&!instEvt){let n=0;const t=setInterval(()=>{if(instEvt||++n>12){clearInterval(t);showGuide(k,true)}},250)}else showGuide(k,true)}
 function installHelp(){
   if(instEvt){const e=instEvt;instEvt=null;try{$('#appdlg').close()}catch(x){}e.prompt();e.userChoice.then(c=>{if(c&&c.outcome==='accepted')toast('Adding Our Ancestors to your home screen…')}).catch(()=>{});return}
-  const ios=isIOS(),and=/android/i.test(navigator.userAgent);
-  const iosSteps=`<ol><li>Open this page in <b>Safari</b> (the compass app).</li><li>Tap the <b>Share</b> button <span class="k">${IC.share.replace('<svg','<svg style="width:16px;height:16px;vertical-align:-3px"')}</span> at the bottom (on iPad it's at the top).</li><li>Scroll down and tap <span class="k">Add to Home Screen</span>.</li><li>Tap <span class="k">Add</span>. The Our Ancestors icon is now on your home screen.</li></ol>`;
-  const andSt=andSteps();
-  appDlg(`<h2>Put Our Ancestors on your home screen</h2><p>Then it opens like any other app, full screen, with its own icon.</p>${ios?`<h3>On this iPhone or iPad</h3>${iosSteps}`:and?`<h3>On this Android phone</h3>${andSt}`:`<h3>On an iPhone or iPad</h3>${iosSteps}<h3>On an Android phone</h3>${andSt}`}`)}
+  showGuide(devKind(),false)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-app]');if(!b)return;const a=b.dataset.app;
   if(a==='share')shareApp();else if(a==='shareother')shareOther();else if(a==='install')installHelp();else if(a==='close'){const d=$('#appdlg');try{d.close()}catch(x){d.removeAttribute('open')}}
   else if(a==='copy'){const i=$('#shareurl');const done=()=>toast('Link copied. Now paste it into a message.');if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(done).catch(()=>{i.select();document.execCommand('copy');done()});else{i.select();document.execCommand('copy');done()}}
