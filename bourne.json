@@ -686,7 +686,24 @@
      "blocks": [
       {
        "t": "p",
-       "html": "New (2 December 2026): the official index of deaths of British forces abroad (GRO Army Deaths, 1966 to 1994) lists Terence John Bourne, born 13 November 1940, who died in 1979 with the British Army of the Rhine, in West Germany. The birthday is exactly Terence's, so this is him. He was 38 or 39, and still in the Army, nearly 23 years after joining at 16. His mum Evelyn died in London in November the same year. GRO reference: Army Deaths 1979, volume F, page 86. The death certificate would give the exact date, the place and the cause of death. <strong>How sure:</strong> Proven (exact name and date of birth)."
+       "html": "Terence died on <strong>25 September 1979</strong>, aged 38, still serving in the Army nearly 23 years after joining at 16. By then he was a <strong>Sergeant in the Royal Corps of Transport</strong> (the RCT, the part of the army that moved troops, food, fuel and supplies; it was formed in 1965 partly from his old corps, the RASC). His unit was the <strong>1st Armoured Division Transport Regiment</strong>, based in West Germany as part of the British Army of the Rhine."
+      },
+      {
+       "t": "p",
+       "html": "He died on the outer edge of <strong>Dennis Barracks in Munster (Lager), near Soltau</strong>, in northern Germany. The cause was <strong>heart failure caused by coronary artery disease</strong> (a heart attack brought on by blocked heart arteries). A fellow soldier from his regiment, Peter John Burtenshaw, was with him when he died. His death was registered at the Army's headquarters in Germany on 29 October 1979. His mum Evelyn died in London two months later, in November 1979."
+      },
+      {
+       "t": "img",
+       "src": "m-terence-death-1979",
+       "caption": "Terence's death certificate, from the register of deaths of British forces in Germany: died 25 September 1979, Sergeant, Royal Corps of Transport. GRO certified copy, issued December 2026."
+      },
+      {
+       "t": "p",
+       "html": "Two small differences with other records: the certificate says he was born in Tidworth, Hampshire, but his birth certificate says Melksham, Wiltshire (his mum lived at North Tidworth, so Tidworth was his home town). The birth certificate is the stronger record. His army number is written 23223723 here but S/23223732 on his 1960 marriage record, so one of them has two numbers swapped."
+      },
+      {
+       "t": "p",
+       "html": "<strong>How sure:</strong> Proven (death certificate, GRO Army Deaths 1979, volume F, page 86)."
       }
      ]
     },
@@ -1197,8 +1214,9 @@
    "years": "1940 to 1979",
    "born": "13 November 1940",
    "bornAt": "Old Cottage Hospital, Melksham, Wiltshire (his mum was living at North Tidworth)",
-   "died": "1979, aged 38 or 39, while serving with the British Army of the Rhine, West Germany (Proven: GRO Army Deaths index, volume F, page 86)",
-   "work": "Soldier from the age of 16: in 1960 a Lance Corporal in the Royal Army Service Corps (RASC), army number S/23223732",
+   "died": "25 September 1979, aged 38, of heart failure caused by coronary artery disease, while serving as a Sergeant in the Army (Proven: death certificate)",
+   "diedAt": "Outer edge of Dennis Barracks, Munster (Lager), near Soltau, West Germany",
+   "work": "Soldier from the age of 16: in 1960 a Lance Corporal in the Royal Army Service Corps (RASC); by 1979 a Sergeant in the Royal Corps of Transport (RCT), 1st Armoured Division Transport Regiment",
    "parents": [
     "edward",
     "evelyn"
@@ -6186,8 +6204,8 @@
   },
   {
    "y": 1979,
-   "d": "1979",
-   "t": "Terence John Bourne dies while serving with the British Army of the Rhine, West Germany",
+   "d": "25 September 1979",
+   "t": "Terence John Bourne, a Sergeant in the Royal Corps of Transport, dies of a heart attack at Dennis Barracks, Munster, near Soltau, West Germany, aged 38",
    "p": [
     "terence"
    ],
