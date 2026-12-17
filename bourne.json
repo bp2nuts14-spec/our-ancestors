@@ -708,31 +708,48 @@
      ]
     },
     {
-     "h": "Did Terence have a brother called Brian?",
+     "h": "Terence's brother Brian",
      "level": 2,
      "blocks": [
       {
        "t": "p",
-       "html": "Short answer: probably, but it is not proven yet. If he did, Brian was Nicky's uncle."
+       "html": "Terence had a younger brother, <strong>Brian Michael Bourne</strong>. His birth certificate arrived in December 2026 and settles it."
       },
       {
        "t": "p",
-       "html": "A Brian M. Bourne was born between July and September 1942 in Hammersmith, mother's maiden name Price (volume 1A, page 361). He was Brian Michael Bourne, born 7 August 1942, who died in East Devon in 2005."
+       "html": "Brian was born on <strong>8 August 1942</strong> at <strong>71 Brackenbury Road, Hammersmith</strong> — round the corner from 2 Brackenbury Gardens, where Edward and Evelyn had been living in 1939. His mother is named as <strong>Evelyn Nora Bourne, formerly Price</strong>: the same mother as Terence. Her job is given as <strong>a packer in a munitions factory</strong>. She registered the birth herself on 22 August 1942, signing as \"E N Bourne, Mother\" of the same address."
+      },
+      {
+       "t": "img",
+       "src": "m-brian-birth-1942",
+       "caption": "Brian Michael Bourne's birth certificate: born 8 August 1942 at 71 Brackenbury Road, Hammersmith, to Evelyn Nora Bourne, formerly Price, a packer in a munitions factory. No father is named, and the margin is marked \"Adopted\". GRO certified copy, issued December 2026."
+      },
+      {
+       "t": "p",
+       "html": "So Brian and Terence are brothers through their mother, and that is now proven. Terence's own birth was registered with the mother's maiden name Price too (Trowbridge, December quarter 1940, volume 5A, page 370), which matches independently."
+      },
+      {
+       "t": "p",
+       "html": "<strong>But two things on the certificate change the story.</strong>"
       },
       {
        "t": "list",
        "items": [
-        "For: born in Hammersmith, where Edward and Evelyn lived; mother's maiden name Price; born about 20 months after Terence.",
-        "Against: the birth index does not name the parents, and at least two other Bourne and Price couples were having children in west London at the same time (John S. Bourne married Elizabeth Price in Kensington in 1934, and a Peter M. Bourne, mother Price, was born in Brentford in 1942)."
+        "<strong>No father is named.</strong> Columns 4 and 6, the father's name and his job, are both struck through. Evelyn was married to Edward at the time, and a married woman's child is normally registered with her husband as the father. In those days a mother could not name a man as the father unless he came in and agreed, so a blank father column usually means the husband was not the father. It does not prove that — Edward was away in the Army, and by late 1942 he was in the Western Desert in Egypt — but it is the usual reason.",
+        "<strong>The margin is marked \"Adopted\"</strong>, signed by T H Beavins, Superintendent Registrar. When a court makes an adoption order, the original birth entry is marked this way and a separate entry is created in the Adopted Children Register under the child's new name. So Brian was adopted at some point after 22 August 1942. The certificate does not say when, or by whom."
        ]
       },
       {
        "t": "p",
-       "html": "How to settle it: order Brian's birth certificate from the General Register Office (Hammersmith, September quarter 1942, volume 1A, page 361). It names both parents. Or ask Nicky whether her dad had a brother called Brian."
+       "html": "That leaves Brian's later life open. A <strong>Brian Michael Bourne died in East Devon in 2005</strong>, and a <strong>Brian M. Bourne married a Miss Barker in Bexley in late 1983</strong> — the only marriage of that name in England and Wales between 1960 and 1995. Neither has been confirmed as him. An adopted child normally takes the adoptive family's surname, so if those records are Brian, he was either adopted by another Bourne or went back to his birth name later."
       },
       {
        "t": "p",
-       "html": "<strong>How sure:</strong> Likely."
+       "html": "A search of every Bourne birth in England and Wales from 1939 to 1956 with the mother's maiden name Price turns up only Terence and Brian for Evelyn. The rest are other families, in Bristol, Bromsgrove, Caerleon, Thanet and elsewhere."
+      },
+      {
+       "t": "p",
+       "html": "<strong>How sure:</strong> Proven (birth certificate, GRO, Hammersmith, September quarter 1942, volume 1A, page 361; application number 18754925-1)."
       }
      ]
     },
@@ -1107,7 +1124,7 @@
   }
  ],
  "todo": [
-  "Brian's birth certificate, to prove whether he is Terence's brother.",
+  "Brian: who adopted him, when, and the name he grew up under. The Adopted Children Register would hold it. Also whether the Brian Michael Bourne who died in East Devon in 2005, and the Brian M. Bourne who married a Miss Barker in Bexley in 1983, are him.",
   "Evelyn's birth: the Aston Evelyn is now ruled out (her father was Joseph). Order the Chorlton Evelyn's birth certificate, and search Scottish and Irish birth records for an Evelyn Nora Price born 11 April 1916.",
   "The Holmes surname on Evelyn's 1939 entry, and Edward and Evelyn's divorce.",
   "William Bourne the Chelsea policeman: his police record, his baptism at Midley in Kent, his wedding to Martha Pearson in 1849 (banns read at Rye, wedding not found yet), and where Martha and young James were in 1861.",
@@ -1247,7 +1264,10 @@
    "keys": [
     "Terence"
    ],
-   "sibs": "Possibly a younger brother, Brian Michael Bourne (born 7 August 1942 in Hammersmith, died 2005). How sure: Likely, not proven.",
+   "sibs": "A younger brother, Brian Michael Bourne, born 8 August 1942 at 71 Brackenbury Road, Hammersmith. They share the same mother, Evelyn, which is proven by both birth records. No father was named on Brian's birth entry, and it is marked \"Adopted\" (Proven: birth certificate).",
+   "sibIds": [
+    "brian"
+   ],
    "direct": true,
    "facts": [],
    "relN": "Nicky's dad",
@@ -1376,7 +1396,7 @@
    "bornAt": "possibly Trealaw, in the Rhondda, Wales (Possible: see Chapter 4)",
    "died": "28 November 1979, aged 63",
    "diedAt": "214 Missenden, Aylesbury Estate, Walworth, London SE17",
-   "work": "Domestic work (1938); housework (1939)",
+   "work": "Domestic work (1938); housework (1939); a packer in a munitions factory (1942)",
    "parents": [
     "james-price"
    ],
@@ -1384,7 +1404,8 @@
     "edward"
    ],
    "children": [
-    "terence"
+    "terence",
+    "brian"
    ],
    "chapter": 4,
    "married": "12 June 1938, to Edward Albert Bourne; in 1967 (Southwark), to Martin O'Callaghan",
@@ -1396,7 +1417,7 @@
     "m-place-inville-road"
    ],
    "later": "Later Evelyn Bourne, then Evelyn O'Callaghan",
-   "bio": "Nicky's nan. A farmer's daughter who married Edward in 1938, later remarried and became Evelyn O'Callaghan. Where she was born is not proven yet, but a strong lead points to Trealaw, in the Rhondda valley in South Wales.",
+   "bio": "Nicky's nan. A farmer's daughter who married Edward in 1938, later remarried and became Evelyn O'Callaghan. She had two sons: Terence in 1940, and Brian in August 1942 at 71 Brackenbury Road, Hammersmith, when she was working as a packer in a munitions factory. She registered Brian herself and no father was named; his birth entry is marked \"Adopted\". Where she was born is not proven yet, but a strong lead points to Trealaw, in the Rhondda valley in South Wales.",
    "keys": [
     "Evelyn"
    ],
@@ -2158,23 +2179,24 @@
    "name": "Brian Michael Bourne",
    "short": "Brian",
    "sex": "m",
-   "sure": "likely",
+   "sure": "proven",
    "by": 1942,
-   "years": "1942 to 2005",
-   "born": "7 August 1942",
-   "bornAt": "Hammersmith",
-   "died": "2005",
-   "diedAt": "East Devon",
+   "years": "born 1942",
+   "born": "8 August 1942 (Proven: birth certificate)",
+   "bornAt": "71 Brackenbury Road, Hammersmith, London W6",
+   "died": "not known yet",
+   "diedAt": "",
    "work": "",
    "parents": [
-    "edward",
     "evelyn"
    ],
-   "relN": "Possibly Nicky's uncle (Terence's little brother)",
+   "chapter": 5,
+   "relN": "Nicky's uncle (Terence's little brother)",
    "relB": "",
-   "bio": "Possibly Terence's little brother: born in Hammersmith in 1942 with mother's maiden name Price. Not proven yet.",
+   "bio": "Terence's little brother, and now proven. His birth certificate names his mother as Evelyn Nora Bourne, formerly Price — Terence's mother. Evelyn registered him herself on 22 August 1942, giving the same address, and no father's name was entered. The entry is marked \"Adopted\", so Brian was adopted at some point afterwards. Who adopted him, when, and the name he grew up under are all still unknown. A Brian Michael Bourne died in East Devon in 2005 and a Brian M. Bourne married a Miss Barker in Bexley in 1983, but neither has been confirmed as him.",
    "keys": [
-    "Brian"
+    "Brian",
+    "Brian Michael Bourne"
    ],
    "direct": false,
    "photos": [],
@@ -4539,9 +4561,10 @@
     "phyllis",
     "derek",
     "annie",
-    "robert-gillard"
+    "robert-gillard",
+    "brian"
    ],
-   "note": "The family's home ground: the grocer's shop at 51 Blythe Road; St Paul's Church (wedding 1909); St Matthew's Church, Sinclair Road (wedding 1938); 2 Brackenbury Gardens (1939); and, for the Gillards, 36 Gorleston Street and 14 Vernon Street.",
+   "note": "The family's home ground: the grocer's shop at 51 Blythe Road; St Paul's Church (wedding 1909); St Matthew's Church, Sinclair Road (wedding 1938); 2 Brackenbury Gardens (1939); 71 Brackenbury Road, round the corner, where Evelyn's son Brian was born in 1942; and, for the Gillards, 36 Gorleston Street and 14 Vernon Street.",
    "keys": [
     "Blythe Road",
     "Hammersmith",
@@ -5970,8 +5993,30 @@
   },
   {
    "y": 1942,
-   "d": "7 August 1942",
-   "t": "Brian Michael Bourne is born in Hammersmith (possibly Terence's little brother)",
+   "d": "8 August 1942",
+   "t": "Brian Michael Bourne, Terence's brother, is born at 71 Brackenbury Road, Hammersmith, to Evelyn; no father is named (Proven: birth certificate)",
+   "p": [
+    "brian",
+    "evelyn"
+   ],
+   "w": false,
+   "side": "B"
+  },
+  {
+   "y": 1942,
+   "d": "22 August 1942",
+   "t": "Evelyn registers Brian's birth herself at South Hammersmith, giving her job as a packer in a munitions factory",
+   "p": [
+    "brian",
+    "evelyn"
+   ],
+   "w": false,
+   "side": "B"
+  },
+  {
+   "y": 1942,
+   "d": "After August 1942",
+   "t": "Brian's birth entry is marked \"Adopted\": he was adopted at some point afterwards, by whom is not known yet",
    "p": [
     "brian"
    ],
